@@ -2,16 +2,16 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-04T11:08:00Z",
-  "sonDurum": "17 arama, 5 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-04T11:00:00Z",
+  "sonDurum": "16 arama, 5 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-04T11:06:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, kişisel verilerin ve kurumsal bilgilerin hem dolandırıcılık hem de istihbarat amaçlı hedeflenmeye devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırılar hükümet ağlarından büyük şirketlere kadar farklı hedeflerde doğrulanmış ihlallere yol açmış; yedekleme sistemleri başta olmak üzere yaygın kullanılan yazılımlardaki kritik açıklar saldırganlarca hızla istismar edilmekte, bazı ülkeler ise kamu kurumlarının fidye ödemesini yasaklamaya yönelmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin önceliklendirilmesi, yedeklerin ana ağdan yalıtılarak düzenli olarak sınanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının hazırlanması önerilmektedir.",
+  "guncellendi": "2026-12-04T10:59:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi tehditlerin sürdüğünü gösterirken, kritik altyapı kuruluşlarına yapay zekâ kullanımı, verilerin yurt içinde tutulması ve düzenli tatbikat konularında yeni yükümlülükler getirmesi öngörülen düzenleme taslağı, kurumlar açısından uyum hazırlığını gündeme taşımaktadır. Küresel ölçekte yapay zekâ destekli saldırılar ve yapay zekâ sistemlerinin kendisini hedef alan istismar girişimleri belirgin biçimde artmakta; yedekleme sistemleri başta olmak üzere yaygın kullanılan yazılımlardaki kritik açıklar saldırganlarca hızla istismar edilmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin önceliklendirilmesi ve şifreleme altyapısının yenilenmesine yönelik bir yol haritası oluşturulması önerilmektedir.",
   "one": [
+   "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "istanbul-42-ilde-siber-suc-agi-50-tutuklama",
-   "mit-siber-casusluk-agi",
-   "yz-sifreleme-uyarisi"
+   "mit-siber-casusluk-agi"
   ]
  },
  "haberler": [
@@ -153,6 +153,154 @@
     }
    ],
    "bulundu": "2026-12-04T11:03:00Z"
+  },
+  {
+   "id": "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
+   "baslik": "Kritik altyapılara yapay zekâ sınırlaması: Veriler yurt dışına çıkarılamayacak",
+   "link": "https://notbir.com.tr/gundem/kritik-altyapilara-yapay-zeka-sinirlamasi-veriler-yurt-disina-cikarilamayacak",
+   "kaynak": "Notbir",
+   "tarih": "2026-12-04",
+   "ozet": "Siber Güvenlik Başkanlığının Siber Dayanıklılık Yönetmeliği taslağına göre kritik altyapı kuruluşları kamuya açık yapay zekâ modellerine veri aktaramayacak, verileri yurt içinde tutacak ve yılda en az bir siber tatbikat yapacak.",
+   "onem": 5,
+   "tur": "mevzuat",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Siber Güvenlik Başkanlığı",
+    "ASELSAN",
+    "ROKETSAN",
+    "TÜBİTAK"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Notbir",
+     "link": "https://notbir.com.tr/gundem/kritik-altyapilara-yapay-zeka-sinirlamasi-veriler-yurt-disina-cikarilamayacak"
+    },
+    {
+     "ad": "T24",
+     "link": "https://t24.com.tr/gundem/kritik-kuruluslara-yapay-zek-sinirlamasi-veri-aktarimi-yasaklanacak-her-yil-siber-tatbikat-yapilacak,1362331"
+    },
+    {
+     "ad": "Türkiye Gazetesi",
+     "link": "https://www.turkiyegazetesi.com.tr/gundem/kritik-kuruluslara-yapay-zeka-yasak-yeni-calisma-ile-siki-tedbirler-getiriliyor-1833452"
+    },
+    {
+     "ad": "Gazete Memur",
+     "link": "https://gazetememur.com/gundem/aselsan-roketsan-ve-tubitak-verileri-yapay-zekaya-aktarilamayacak,D3LlQZAsqUOi1hjR3gKwbw"
+    }
+   ],
+   "bulundu": "2026-12-04T10:58:00Z"
+  },
+  {
+   "id": "jera-japonya-enerji-veri-sizintisi",
+   "baslik": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-01",
+   "ozet": "Japonya'nın en büyük elektrik üreticisi JERA, ele geçirilen bir sistemden e-posta adresleri ve iş ortağı bilgileri içerebilen 400'ü aşkın kaydın çalındığını, elektrik arzının etkilenmediğini açıkladı.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "JERA"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    }
+   ],
+   "bulundu": "2026-12-04T10:58:00Z"
+  },
+  {
+   "id": "hugging-face-github-sahte-oyun-hilesi-zararli",
+   "baslik": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-01",
+   "ozet": "Saldırganlar, Hugging Face ve GitHub'da 5.000'i aşkın sahte oyun hilesi sayfası oluşturarak kullanıcıları tarayıcı verilerini çalan bir Windows zararlısını çalıştırmaya yönlendiriyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Hugging Face",
+    "GitHub",
+    "JFrog"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    }
+   ],
+   "bulundu": "2026-12-04T10:58:00Z"
+  },
+  {
+   "id": "anthropic-yz-hata-testleri-macos-linux-rust",
+   "baslik": "Anthropic's AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+   "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-04",
+   "ozet": "Anthropic'in yapay zekâ destekli yazılım testleri, macOS, Linux ve Rust'ta daha önce bilinmeyen mantık hatalarını ortaya çıkardı; bulgular, yapay zekânın açık keşfindeki artan rolüne işaret ediyor.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic",
+    "Linux",
+    "Rust"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/"
+    }
+   ],
+   "bulundu": "2026-12-04T10:58:00Z"
+  },
+  {
+   "id": "aws-yz-sistemlerine-saldiri-yuzde-800",
+   "baslik": "Yapay zeka sistemlerini hedef alan siber saldırılar yüzde 800 arttı",
+   "link": "https://www.foreks.com/haber/detay/6b126bec176c482ec21b3ce1/PICNEWS/tr/yapay-zeka-sistemlerini-hedef-alan-siber-saldirilar-yuzde-800-artti-04-12-26/",
+   "kaynak": "ForInvest",
+   "tarih": "2026-12-04",
+   "ozet": "AWS'nin tehdit istihbaratı verilerine göre yapay zekâ sistemlerindeki açıkları istismar girişimleri, 2026'nın ilk ve üçüncü çeyreği arasında yaklaşık yüzde 800 artarak 6,2 milyona ulaştı.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "AWS",
+    "MadPot"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "ForInvest",
+     "link": "https://www.foreks.com/haber/detay/6b126bec176c482ec21b3ce1/PICNEWS/tr/yapay-zeka-sistemlerini-hedef-alan-siber-saldirilar-yuzde-800-artti-04-12-26/"
+    }
+   ],
+   "bulundu": "2026-12-04T10:58:00Z"
   },
   {
    "id": "linux-cekirdegi-21-yillik-ipv6-acigi",
