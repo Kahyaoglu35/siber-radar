@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-04T12:08:00Z",
-  "sonDurum": "18 arama, 4 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-04T14:27:00Z",
+  "sonDurum": "22 arama, 1 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-04T12:06:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları, sızdırılmış kişisel verilerin yasa dışı yollarla sorgulatıldığı sistemlerin ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi tehditlerin sürdüğünü göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı, verilerin yurt içinde tutulması ve düzenli tatbikat konularında yeni yükümlülükler getirmesi öngörülen düzenleme taslağı ise kurumlar açısından uyum hazırlığını gündeme taşımaktadır. Küresel ölçekte yapay zekâ destekli saldırılar ve yapay zekâ sistemlerinin kendisini hedef alan istismar girişimleri belirgin biçimde artmakta, yedekleme sistemleri başta olmak üzere yaygın kullanılan yazılımlardaki kritik açıklar saldırganlarca hızla istismar edilmekte, hizmet sağlayıcılar üzerinden müşteri verilerine ulaşılan ihlaller de sıklaşmaktadır. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin önceliklendirilmesi ve hizmet sağlayıcılarla paylaşılan erişim bilgilerinin düzenli olarak yenilenmesi önerilmektedir.",
+  "guncellendi": "2026-12-04T14:24:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları, sızdırılmış kişisel verilerin yasa dışı yollarla sorgulatıldığı sistemlerin ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi tehditlerin sürdüğünü göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını gündeme taşımaktadır. Küresel ölçekte yapay zekâ destekli saldırılar belirgin biçimde artmakta, yedekleme ve yazılım geliştirme sistemlerindeki kritik açıklar duyurulduktan kısa süre sonra istismar edilmekte, kurumsal bulut hesaplarına sahte cihaz kaydı yoluyla kalıcı erişim sağlanan oltalama kampanyaları da yaygınlaşmaktadır. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve kurumsal hesaplara bağlı cihazlar ile erişim yetkilerinin düzenli olarak denetlenmesi önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "istanbul-5-ilde-yasa-disi-sorgu-sistemi-12-gozalti",
@@ -15,6 +15,32 @@
   ]
  },
  "haberler": [
+  {
+   "id": "microsoft-entra-id-305-kurulusa-sahte-cihaz-kaydi",
+   "baslik": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+   "link": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-04",
+   "ozet": "Huntress, cihaz kodu oltalamasıyla 305 kuruluşun Microsoft Entra ID ortamına saldırganlarca 468 sahte Windows cihazı kaydedildiğini ve hesaplara kalıcı erişim sağlandığını açıkladı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Huntress",
+    "Entra ID"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
+    }
+   ],
+   "bulundu": "2026-12-04T14:22:00Z"
+  },
   {
    "id": "bilecik-6-ilde-siber-dolandiricilik-19-milyon",
    "baslik": "6 İlde Eş Zamanlı Operasyon: 19 Milyon Liralık İşlem Hacmi Ortaya Çıktı",
@@ -193,8 +219,8 @@
    "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
    "kaynak": "Cybersecurity News",
    "tarih": "2026-12-04",
-   "ozet": "Veeam, Backup & Replication yazılımına ilişkin uyarısını yedisi kritik 24 açığa genişletti; açıklar yedekleme sunucularında yönetici yetkisi ele geçirilmesine ve kod çalıştırılmasına yol açabiliyor.",
-   "onem": 3,
+   "ozet": "Veeam Backup & Replication yazılımında ağustosta yamalanan kritik açıkların artık saldırganlarca aktif olarak istismar edildiği bildirildi; yamasız yedekleme sunucularının ele geçirilme riski yükseldi.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
     "siber"
@@ -208,6 +234,10 @@
     {
      "ad": "Cybersecurity News",
      "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
     }
    ],
    "bulundu": "2026-12-04T11:03:00Z"
@@ -824,8 +854,8 @@
    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-03",
-   "ozet": "TeamCity'deki kritik açık, kimlik doğrulamasız saldırganların derleme ajanı gibi davranıp gizli anahtarları ele geçirmesine imkân veriyor; JetBrains yamayı yayımladı.",
-   "onem": 3,
+   "ozet": "TeamCity'deki kritik açık, duyurulmasından bir gün sonra istismar edilmeye başlandı; kimlik doğrulamasız saldırganlar derleme ajanı gibi davranıp gizli anahtarları ele geçirebiliyor.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
     "siber"
@@ -844,6 +874,10 @@
     {
      "ad": "Help Net Security",
      "link": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
     }
    ],
    "bulundu": "2026-12-04T06:42:00Z"
@@ -1180,6 +1214,10 @@
     {
      "ad": "Avrupa Gazete",
      "link": "https://www.avrupagazete.co.uk/doordashe-yapay-zeka-destekli-siber-saldiri-kullanicilarin-kisisel-verileri-ele-gecirildi"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
     }
    ],
    "bulundu": "2026-12-04T06:13:30Z"
