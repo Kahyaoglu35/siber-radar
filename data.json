@@ -2,19 +2,165 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-04T14:27:00Z",
-  "sonDurum": "22 arama, 1 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-05T06:12:21Z",
+  "sonDurum": "18 arama, 5 yeni, 3 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-04T14:24:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları, sızdırılmış kişisel verilerin yasa dışı yollarla sorgulatıldığı sistemlerin ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi tehditlerin sürdüğünü göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını gündeme taşımaktadır. Küresel ölçekte yapay zekâ destekli saldırılar belirgin biçimde artmakta, yedekleme ve yazılım geliştirme sistemlerindeki kritik açıklar duyurulduktan kısa süre sonra istismar edilmekte, kurumsal bulut hesaplarına sahte cihaz kaydı yoluyla kalıcı erişim sağlanan oltalama kampanyaları da yaygınlaşmaktadır. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve kurumsal hesaplara bağlı cihazlar ile erişim yetkilerinin düzenli olarak denetlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-05T06:13:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, dolandırıcılık ile kişisel verilerin kötüye kullanımına dayalı tehditlerin yoğunluğunu koruduğunu göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme de kurumlar açısından uyum hazırlığını öne çıkarmaktadır. Küresel ölçekte yapay zekâ destekli saldırılar belirgin biçimde artmakta, kimlik yönetimi, bulut ve yedekleme sistemlerindeki kritik açıklar duyurulduktan kısa süre sonra istismar edilmekte ve bu açıkların enerji gibi kritik sektörleri hedef alan saldırılarda kullanıldığı görülmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
-   "istanbul-5-ilde-yasa-disi-sorgu-sistemi-12-gozalti",
-   "istanbul-42-ilde-siber-suc-agi-50-tutuklama"
+   "12-ilde-siber-suc-operasyonu-167-supheli",
+   "istanbul-5-ilde-yasa-disi-sorgu-sistemi-12-gozalti"
   ]
  },
  "haberler": [
+  {
+   "id": "cisa-kev-pingidm-azure-api-management",
+   "baslik": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-05",
+   "ozet": "CISA, PingIDM ve Azure API Management'taki üç kritik açığı aktif istismar listesine ekledi; Azure açığının Norveç'teki enerji şirketlerine yönelik saldırılarda kullanıldığı bildirildi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CISA",
+    "Ping Identity",
+    "Microsoft",
+    "CVE-2026-139934"
+   ],
+   "ulkeler": [
+    "NO",
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "bulundu": "2026-12-05T06:11:00Z"
+  },
+  {
+   "id": "eagerbee-arka-kapisi-rusya-belarus",
+   "baslik": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-04",
+   "ozet": "Rusya ve Belarus'taki hedeflere, 52 komutlu casusluk eklentisi içeren gelişmiş bir arka kapı yazılımıyla siber casusluk saldırıları düzenlendiği tespit edildi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "EAGERBEE",
+    "Rusya",
+    "Belarus"
+   ],
+   "ulkeler": [
+    "RU",
+    "BY"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    }
+   ],
+   "bulundu": "2026-12-05T06:11:00Z"
+  },
+  {
+   "id": "github-commit-gecmisi-cince-konusan-hackerlar",
+   "baslik": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-04",
+   "ozet": "Çince konuşan bir tehdit grubunun GitHub'daki kayıt geçmişi incelendi; casusluk faaliyetlerine ait 80 binden fazla komut gün yüzüne çıktı.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "GitHub",
+    "Çin"
+   ],
+   "ulkeler": [
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    }
+   ],
+   "bulundu": "2026-12-05T06:11:00Z"
+  },
+  {
+   "id": "gskill-resmi-sitesi-zararli-yazilim",
+   "baslik": "G.SKILL's Official Website Hacked to Deliver Windows Malware Via Software Downloads",
+   "link": "https://cybersecuritynews.com/g-skills-official-website-hacked",
+   "kaynak": "Cybersecurity News",
+   "tarih": "",
+   "ozet": "Bellek üreticisi G.SKILL'in resmî internet sitesi ele geçirildi; yazılım indirme bağlantıları üzerinden kullanıcılara Windows zararlı yazılımı dağıtıldı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "G.SKILL"
+   ],
+   "ulkeler": [
+    "TW"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cybersecurity News",
+     "link": "https://cybersecuritynews.com/g-skills-official-website-hacked"
+    }
+   ],
+   "bulundu": "2026-12-05T06:11:00Z"
+  },
+  {
+   "id": "microsoft-cyberstrikeai-linux-sunucular",
+   "baslik": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
+   "link": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/",
+   "kaynak": "Cybersecurity News",
+   "tarih": "",
+   "ozet": "Microsoft, yapay zekâ ile yönetilen bir saldırı aracının Linux sunuculara sızmak ve müşteri verilerine erişmek için kullanıldığı konusunda kurumları uyardı.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "CyberStrikeAI"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cybersecurity News",
+     "link": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/"
+    },
+    {
+     "ad": "Microsoft Tech Community",
+     "link": "https://techcommunity.microsoft.com/blog/MicrosoftDefenderATPBlog/defending-linux-in-the-age-of-ai-operated-attacks/4557210"
+    }
+   ],
+   "bulundu": "2026-12-05T06:11:00Z"
+  },
   {
    "id": "microsoft-entra-id-305-kurulusa-sahte-cihaz-kaydi",
    "baslik": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
@@ -65,6 +211,14 @@
     {
      "ad": "Memurlar.net",
      "link": "https://www.memurlar.net/haber/1186108/6-ilde-es-zamanli-operasyon-19-milyon-liralik-islem-hacmi-ortaya-cikti.html"
+    },
+    {
+     "ad": "Bilecik Yarın",
+     "link": "https://www.yarin11.com/bilecik-merkezli-5-ilde-siber-dolandiricilik-operasyonu-4-supheli-tutuklandi"
+    },
+    {
+     "ad": "Kamu Haber",
+     "link": "https://www.kamu3.com/bilecik-merkezli-5-ilde-siber-dolandiricilik-operasyonu-4-tutuklama/1404310"
     }
    ],
    "bulundu": "2026-12-04T12:05:00Z"
@@ -678,8 +832,8 @@
    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
    "kaynak": "The Hacker News",
    "tarih": "",
-   "ozet": "Saldırganlar, cPanel ve WHM için Acronis yedekleme eklentisindeki ikinci bir sıfırıncı gün açığını da aktif olarak istismar ediyor; yamasız barındırma sunucuları risk altında.",
-   "onem": 3,
+   "ozet": "Saldırganlar, cPanel ve WHM için Acronis yedekleme eklentisindeki ikinci bir sıfırıncı gün açığını aktif olarak istismar ediyor; CISA açığı aktif istismar listesine ekledi.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
     "siber"
@@ -1550,7 +1704,7 @@
    "link": "https://www.megabayt.com/teknoloji/teknoloji-devlerinden-kritik-uyari-sifreleme-sistemlerinizi-hemen-guncelleyin/104579",
    "kaynak": "Megabayt",
    "tarih": "2026-12-03",
-   "ozet": "NSA'nın acil kuantum sonrası şifrelemeye geçiş çağrısını teknoloji devleri destekledi; İngiltere NCSC yeni bir tehdidi doğruladı, bankalar şifreleme altyapısını hızla yenilemek için yüksek maliyete hazırlanıyor.",
+   "ozet": "NSA'nın kuantum sonrası şifrelemeye acil geçiş çağrısını teknoloji devleri destekledi; Google Chrome da Mart 2027'den itibaren P-256 sertifika anahtarlarına güvenmeyeceğini duyurdu.",
    "onem": 4,
    "tur": "yz",
    "gruplar": [
