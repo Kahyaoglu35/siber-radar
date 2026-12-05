@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-05T12:24:00Z",
-  "sonDurum": "23 arama, 1 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-05T14:15:00Z",
+  "sonDurum": "20 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-05T12:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları, kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi ve yerli şirketlerin fidye yazılımı gruplarınca hedef alındığına ilişkin yeni iddialar, dolandırıcılık, veri hırsızlığı ve şantaj kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte devlet bağlantılı grupların yapay zekâ destekli araçlarla kamu ağlarına sızdığı yönündeki değerlendirmeler artmakta, kimlik yönetimi, bulut ve yedekleme sistemlerindeki kritik açıklar ise duyurulduktan kısa süre sonra istismar edilmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı olayların artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
+  "guncellendi": "2026-12-05T14:12:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları, kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi ve yerli şirketlerin fidye yazılımı gruplarınca hedef alındığına ilişkin iddialar, dolandırıcılık, veri hırsızlığı ve şantaj kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte devlet bağlantılı grupların yapay zekâ destekli araçlarla kamu ağlarına sızdığı yönündeki iddialar artmakta, kimlik yönetimi, bulut, yedekleme ve sağlık bilgi sistemlerindeki kritik açıklar ise duyurulduktan kısa süre sonra istismar edilmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı olayların artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "12-ilde-siber-suc-operasyonu-167-supheli",
@@ -16,32 +16,31 @@
  },
  "haberler": [
   {
-   "id": "kure-muhendislik-m3rx-fidye-iddiasi",
-   "baslik": "Küre Mühendislik (kureharita.com.tr) – M3rx fidye yazılımı iddiası",
-   "link": "https://ransomware.live/map/TR",
-   "kaynak": "Ransomware.live",
-   "tarih": "2026-12-04",
-   "ozet": "M3rx fidye yazılımı grubu, Türk harita ve ölçüm firması Küre Mühendislik'i hedef aldığını sızıntı sitesinde iddia etti; iddia henüz bağımsız olarak doğrulanmamıştır.",
+   "id": "openemr-sekiz-acik-aktif-istismar",
+   "baslik": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-05",
+   "ozet": "Sağlık kayıt yazılımı OpenEMR'deki sekiz açığın aktif olarak istismar edildiği bildirildi; saldırganlar veritabanı kimlik bilgilerini çalıp web kabuğu ve arka kapı yerleştiriyor. Güncel sürüme geçilmesi önerilmektedir.",
    "onem": 4,
-   "tur": "fidye",
+   "tur": "acik",
    "gruplar": [
-    "turkiye",
     "siber"
    ],
    "varliklar": [
-    "Küre Mühendislik",
-    "M3rx"
+    "OpenEMR",
+    "VulnCheck",
+    "CVE-2026-24849",
+    "CVE-2026-32238"
    ],
-   "ulkeler": [
-    "TR"
-   ],
+   "ulkeler": [],
    "kaynaklar": [
     {
-     "ad": "Ransomware.live",
-     "link": "https://ransomware.live/map/TR"
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     }
    ],
-   "bulundu": "2026-12-05T12:20:00Z"
+   "bulundu": "2026-12-05T14:11:00Z"
   },
   {
    "id": "cin-baglantili-hackerlar-artex-abd-kurumlari",
@@ -49,18 +48,18 @@
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-05",
-   "ozet": "The New York Times'a göre ABD'li yetkililer, FBI'ın Ulusal Suç Bilgi Merkezi ile Tarım Bakanlığına yönelik saldırıların ARTEX yapay zekâ aracını kullanan Çin bağlantılı hackerlarca yapılmış olabileceğini değerlendiriyor.",
+   "ozet": "The New York Times'ın aktardığı iddiaya göre Çin bağlantılı hackerlar, ARTEX adlı yapay zekâ aracıyla CIA ve FBI ağları dâhil ABD devlet sistemlerine sızmış olabilir; iddialar henüz doğrulanmadı.",
    "onem": 4,
-   "tur": "yz",
+   "tur": "saldiri",
    "gruplar": [
     "siber",
     "yapay_zeka"
    ],
    "varliklar": [
-    "FBI",
-    "CIA",
-    "ABD Tarım Bakanlığı",
     "ARTEX",
+    "CIA",
+    "FBI",
+    "ABD Tarım Bakanlığı",
     "Çin"
    ],
    "ulkeler": [
@@ -73,43 +72,36 @@
      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745"
     }
    ],
-   "bulundu": "2026-12-05T10:18:00Z"
+   "bulundu": "2026-12-05T14:11:00Z"
   },
   {
-   "id": "apt29-otel-wifi-microsoft-365-kimlik-bilgisi",
-   "baslik": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
-   "link": "https://cybersecuritynews.com/russian-apt29-linked-hackers",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Microsoft, Rusya bağlantılı APT29 grubunun otel kablosuz ağlarının giriş sayfalarını ele geçirerek yolcuların Microsoft 365 hesap bilgilerini çalmak için özel zararlı yazılım kullandığı konusunda uyardı.",
-   "onem": 2,
-   "tur": "saldiri",
+   "id": "alibaba-cloud-cli-yz-ajanlari-istem-enjeksiyonu",
+   "baslik": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-04",
+   "ozet": "Alibaba Cloud'un komut satırı aracı, hata yanıtları üzerinden yapay zekâ ajanlarından kullanıcı ve sistem bilgisi talep etti; şirket bunun otomatik kötüye kullanıma karşı alınmış bir önlem olduğunu açıkladı.",
+   "onem": 3,
+   "tur": "yz",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "APT29",
-    "Microsoft",
-    "Rusya"
+    "Alibaba Cloud",
+    "V2EX",
+    "Çin"
    ],
    "ulkeler": [
-    "RU"
+    "CN"
    ],
    "kaynaklar": [
     {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/russian-apt29-linked-hackers"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/russian-state-apt-linked-to-recent-public-wi-fi-gateway-hacking/"
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
     }
    ],
-   "bulundu": "2026-12-05T10:18:00Z"
+   "bulundu": "2026-12-05T14:11:00Z"
   },
   {
    "id": "ft-anthropic-openai-devlet-destekli-hacker-zafiyeti",
@@ -585,7 +577,7 @@
    "link": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
    "kaynak": "Cybersecurity News",
    "tarih": "2026-12-04",
-   "ozet": "Veeam Backup & Replication yazılımında ağustosta yamalanan kritik açıkların artık saldırganlarca aktif olarak istismar edildiği bildirildi; yamasız yedekleme sunucularının ele geçirilme riski yükseldi.",
+   "ozet": "Veeam yedekleme ve hizmet sağlayıcı konsolu yazılımlarında ağustosta yamalanan kritik açıkların aktif olarak istismar edildiği bildirildi; yamasız sunucuların ele geçirilme riski yükseldi.",
    "onem": 4,
    "tur": "acik",
    "gruplar": [
@@ -604,6 +596,10 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     }
    ],
    "bulundu": "2026-12-04T11:03:00Z"
