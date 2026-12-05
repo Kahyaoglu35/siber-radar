@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-05T06:12:21Z",
-  "sonDurum": "18 arama, 5 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-05T08:12:18Z",
+  "sonDurum": "22 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-05T06:13:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, dolandırıcılık ile kişisel verilerin kötüye kullanımına dayalı tehditlerin yoğunluğunu koruduğunu göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme de kurumlar açısından uyum hazırlığını öne çıkarmaktadır. Küresel ölçekte yapay zekâ destekli saldırılar belirgin biçimde artmakta, kimlik yönetimi, bulut ve yedekleme sistemlerindeki kritik açıklar duyurulduktan kısa süre sonra istismar edilmekte ve bu açıkların enerji gibi kritik sektörleri hedef alan saldırılarda kullanıldığı görülmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
+  "guncellendi": "2026-12-05T08:12:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, dolandırıcılık ile kişisel verilerin kötüye kullanımına dayalı tehditlerin yoğunluğunu koruduğunu göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme de kurumlar açısından uyum hazırlığını öne çıkarmaktadır. Küresel ölçekte yapay zekâ destekli saldırılar belirgin biçimde artmakta, kimlik yönetimi, bulut ve yedekleme sistemlerindeki kritik açıklar duyurulduktan kısa süre sonra istismar edilmekte, güvenilir uygulama mağazaları aracılığıyla dağıtılan casus ve zararlı yazılımlar ise kurumsal cihazlar için ek bir risk oluşturmaktadır. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "12-ilde-siber-suc-operasyonu-167-supheli",
@@ -15,6 +15,87 @@
   ]
  },
  "haberler": [
+  {
+   "id": "ultramob-iphone-casus-yazilimi-app-store",
+   "baslik": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-05",
+   "ozet": "İtalyan Robco SpA'ya atfedilen UltraMob casus yazılımı, ağ destek uygulaması kılığında yaklaşık altı ay App Store'da kaldı; mikrofon, konum ve WhatsApp verilerine erişebiliyordu.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "UltraMob",
+    "Robco SpA",
+    "Apple",
+    "Osservatorio Nessuno"
+   ],
+   "ulkeler": [
+    "IT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    }
+   ],
+   "bulundu": "2026-12-05T08:21:00Z"
+  },
+  {
+   "id": "artex-kaldirildi-7596-yeni-konsol",
+   "baslik": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-04",
+   "ozet": "Geliştiricisi tarafından ekimde yayından kaldırılan yapay zekâ destekli sızma testi aracı ARTEX'e ait 7.596 yeni kontrol paneli tespit edildi; panellerin büyük bölümü Çince.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "ARTEX"
+   ],
+   "ulkeler": [
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    }
+   ],
+   "bulundu": "2026-12-05T08:21:00Z"
+  },
+  {
+   "id": "microsoft-store-dort-uygulamada-zararli-yazilim",
+   "baslik": "Hackers Hide Malware in 4 Microsoft Store Apps, Then Disable Windows Defender and Infect PCs",
+   "link": "https://cybersecuritynews.com/microsoft-store-apps/",
+   "kaynak": "Cybersecurity News",
+   "tarih": "2026-12-01",
+   "ozet": "Unit 42, dört Microsoft Store uygulamasına gizlenmiş ve Windows Defender'ı devre dışı bırakan zararlı yazılım tespit etti; uygulamalar Microsoft tarafından mağazadan kaldırıldı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Palo Alto Networks Unit 42"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cybersecurity News",
+     "link": "https://cybersecuritynews.com/microsoft-store-apps/"
+    }
+   ],
+   "bulundu": "2026-12-05T08:21:00Z"
+  },
   {
    "id": "cisa-kev-pingidm-azure-api-management",
    "baslik": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
