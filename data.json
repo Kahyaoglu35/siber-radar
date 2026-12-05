@@ -2,19 +2,122 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-05T08:12:18Z",
-  "sonDurum": "22 arama, 3 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-05T10:22:00Z",
+  "sonDurum": "19 arama, 3 yeni"
  },
  "brifing": {
-  "guncellendi": "2026-12-05T08:12:30Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, dolandırıcılık ile kişisel verilerin kötüye kullanımına dayalı tehditlerin yoğunluğunu koruduğunu göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme de kurumlar açısından uyum hazırlığını öne çıkarmaktadır. Küresel ölçekte yapay zekâ destekli saldırılar belirgin biçimde artmakta, kimlik yönetimi, bulut ve yedekleme sistemlerindeki kritik açıklar duyurulduktan kısa süre sonra istismar edilmekte, güvenilir uygulama mağazaları aracılığıyla dağıtılan casus ve zararlı yazılımlar ise kurumsal cihazlar için ek bir risk oluşturmaktadır. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
+  "guncellendi": "2026-12-05T10:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, dolandırıcılık ve kişisel verilerin kötüye kullanımına dayalı tehditlerin yoğunluğunu koruduğunu göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme de kurumlar açısından uyum hazırlığını öne çıkarmaktadır. Küresel ölçekte devlet bağlantılı grupların yapay zekâ destekli araçlarla kamu ağlarına sızdığı yönündeki değerlendirmeler artmakta, yaygın kullanılan yapay zekâ hizmeti sağlayıcılarının da bu saldırılara açık olduğu bildirilmekte, kimlik yönetimi, bulut ve yedekleme sistemlerindeki kritik açıklar ise duyurulduktan kısa süre sonra istismar edilmektedir. Kısa vadede fidye yazılımı ve veri sızıntısı kaynaklı risklerin artması, şifreleme altyapılarının yenilenmesine yönelik baskının da güçlenmesi beklenmektedir. Bu nedenle kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin gözden geçirilerek yeni düzenlemeye uyum planının hazırlanması, internete açık sistemlerdeki ve yedekleme altyapısındaki kritik güncellemelerin gecikmeksizin uygulanması ve şifreleme altyapısının yenilenmesine yönelik bir yol haritasının oluşturulması önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "12-ilde-siber-suc-operasyonu-167-supheli",
-   "istanbul-5-ilde-yasa-disi-sorgu-sistemi-12-gozalti"
+   "cin-baglantili-hackerlar-artex-abd-kurumlari"
   ]
  },
  "haberler": [
+  {
+   "id": "cin-baglantili-hackerlar-artex-abd-kurumlari",
+   "baslik": "Çin bağlantılı hackerların, yapay zeka kullanarak bazı ABD kurumlarına sızmış olabileceği iddiası",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-05",
+   "ozet": "The New York Times'a göre ABD'li yetkililer, FBI'ın Ulusal Suç Bilgi Merkezi ile Tarım Bakanlığına yönelik saldırıların ARTEX yapay zekâ aracını kullanan Çin bağlantılı hackerlarca yapılmış olabileceğini değerlendiriyor.",
+   "onem": 4,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "FBI",
+    "CIA",
+    "ABD Tarım Bakanlığı",
+    "ARTEX",
+    "Çin"
+   ],
+   "ulkeler": [
+    "US",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745"
+    }
+   ],
+   "bulundu": "2026-12-05T10:18:00Z"
+  },
+  {
+   "id": "apt29-otel-wifi-microsoft-365-kimlik-bilgisi",
+   "baslik": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
+   "link": "https://cybersecuritynews.com/russian-apt29-linked-hackers",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Microsoft, Rusya bağlantılı APT29 grubunun otel kablosuz ağlarının giriş sayfalarını ele geçirerek yolcuların Microsoft 365 hesap bilgilerini çalmak için özel zararlı yazılım kullandığı konusunda uyardı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "APT29",
+    "Microsoft",
+    "Rusya"
+   ],
+   "ulkeler": [
+    "RU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/russian-apt29-linked-hackers"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/russian-state-apt-linked-to-recent-public-wi-fi-gateway-hacking/"
+    }
+   ],
+   "bulundu": "2026-12-05T10:18:00Z"
+  },
+  {
+   "id": "ft-anthropic-openai-devlet-destekli-hacker-zafiyeti",
+   "baslik": "Anthropic, OpenAI Cyber Failures Point to US Security Risks",
+   "link": "https://news.bgov.com/business-and-practice/anthropic-openai-cyber-failures-point-to-us-security-risks",
+   "kaynak": "Bloomberg Government",
+   "tarih": "",
+   "ozet": "Financial Times'ın aktardığı güvenlik incelemelerine göre Anthropic ve OpenAI sistemleri, Çin başta olmak üzere devlet destekli hacker gruplarının saldırılarına karşı yüksek düzeyde savunmasız durumdadır.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic",
+    "OpenAI",
+    "Financial Times",
+    "Çin"
+   ],
+   "ulkeler": [
+    "US",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg Government",
+     "link": "https://news.bgov.com/business-and-practice/anthropic-openai-cyber-failures-point-to-us-security-risks"
+    },
+    {
+     "ad": "The Spectator Index (X)",
+     "link": "https://x.com/spectatorindex/status/2128943653251104955"
+    }
+   ],
+   "bulundu": "2026-12-05T10:18:00Z"
+  },
   {
    "id": "ultramob-iphone-casus-yazilimi-app-store",
    "baslik": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
