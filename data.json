@@ -2,19 +2,109 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-06T06:28:00Z",
-  "sonDurum": "20 arama, 7 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-06T08:13:00Z",
+  "sonDurum": "20 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-06T06:26:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de birçok ilde eş zamanlı yürütülen siber suç operasyonları ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, dolandırıcılık, veri hırsızlığı ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konularında yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli araçların kamu ağlarına ve büyük şirketlere yönelik saldırılarda giderek daha fazla kullanıldığı, yedekleme, kimlik yönetimi ve mobil sistemlerdeki kritik açıkların ise kısa sürede istismar edildiği görülmektedir. Kısa vadede milyonlarca kişiyi etkileyen veri sızıntılarının sürmesi ve yapay zekâ kaynaklı risklere karşı şifreleme altyapılarının yenilenmesi yönündeki baskının artması beklenmektedir. Bu nedenle internete açık sistemlerde ve yedekleme altyapısında kritik güncellemelerin gecikmeksizin uygulanması, kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin yeni düzenleme çerçevesinde gözden geçirilmesi ve çalışanların mobil cihazlarını güncel tutmalarının zorunlu hâle getirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-06T08:12:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de sahte yatırım ilanları ve oltalama siteleri üzerinden yürütülen dolandırıcılık faaliyetlerine yönelik çok sayıda ilde operasyon düzenlenmesi ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konusunda yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının kamu kurumlarına, finans kuruluşlarına ve büyük şirketlere yönelik saldırılarda giderek daha fazla kullanıldığı, yedekleme ve kimlik yönetimi sistemlerindeki kritik açıkların ise kısa sürede istismar edildiği görülmektedir. Kısa vadede bu tür araçların daha geniş çevrelerce kullanılmasıyla saldırı sayısının artması ve şifreleme altyapılarının yenilenmesi yönündeki baskının sürmesi beklenmektedir. Bu nedenle internete açık sistemlerde ve yedekleme altyapısında kritik güncellemelerin gecikmeksizin uygulanması, kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin yeni düzenleme çerçevesinde gözden geçirilmesi ve çalışanlarla müşterilerin sahte yatırım ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
-   "12-ilde-siber-suc-operasyonu-167-supheli",
-   "cin-baglantili-hackerlar-artex-abd-kurumlari"
+   "cin-baglantili-hackerlar-artex-abd-kurumlari",
+   "eskisehir-21-milyar-tl-siber-dolandiricilik-36-gozalti"
   ]
  },
  "haberler": [
+  {
+   "id": "diyarbakir-12-ilde-siber-dolandiricilik-6-tutuklama",
+   "baslik": "Diyarbakır merkezli 12 ilde siber dolandırıcılık operasyonu: 6 şüpheli tutuklandı",
+   "link": "https://www.ahaber.com.tr/yasam/2026/12/05/diyarbakir-merkezli-12-ilde-siber-dolandiricilik-operasyonu",
+   "kaynak": "A Haber",
+   "tarih": "2026-12-05",
+   "ozet": "Diyarbakır merkezli 12 ilde, ABD'li yatırım şirketi gibi görünen oltalama sitesiyle vatandaşları dolandıran şebekeye operasyon yapıldı; 19 gözaltından 6'sı tutuklandı, kayıp yaklaşık 20 milyon TL.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Diyarbakır Emniyet Müdürlüğü",
+    "MASAK"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "A Haber",
+     "link": "https://www.ahaber.com.tr/yasam/2026/12/05/diyarbakir-merkezli-12-ilde-siber-dolandiricilik-operasyonu"
+    }
+   ],
+   "bulundu": "2026-12-06T08:11:10Z"
+  },
+  {
+   "id": "eskisehir-21-milyar-tl-siber-dolandiricilik-36-gozalti",
+   "baslik": "Eskişehir'de 21 milyar TL işlem hacimli dolandırıcılık operasyonu: 36 gözaltı",
+   "link": "https://www.iscihaber.net/eskisehir/eskisehirde-21-milyar-tl-islem-hacimli-dolandiricilik-operasyonu-36-gozalti/287982",
+   "kaynak": "İşçi Haber",
+   "tarih": "2026-12-05",
+   "ozet": "Eskişehir'de yüksek kâr vaadiyle sahte yatırım ilanları üzerinden dolandırıcılık yapan örgüte operasyon düzenlendi; 36 şüpheli gözaltına alındı, hesaplarda yaklaşık 21 milyar TL'lik işlem tespit edildi.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Eskişehir Emniyet Müdürlüğü",
+    "Eskişehir Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "İşçi Haber",
+     "link": "https://www.iscihaber.net/eskisehir/eskisehirde-21-milyar-tl-islem-hacimli-dolandiricilik-operasyonu-36-gozalti/287982"
+    },
+    {
+     "ad": "Net Haber",
+     "link": "https://www.nethaber.com.tr/haber/eskisehir-merkezli-siber-dolandiricilik-operasyonunda-36-gozalti-1061586"
+    }
+   ],
+   "bulundu": "2026-12-06T08:11:10Z"
+  },
+  {
+   "id": "artex-guney-kore-finans-kurumlari-yz-becerileri",
+   "baslik": "Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack Infrastructure",
+   "link": "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-04",
+   "ozet": "Hong Kong'da açık bırakılan ARTEX sunucularında, Güney Kore'deki finans kurumlarına yönelik veri hırsızlığı saldırılarında kullanılan 19 yapay zekâ destekli saldırı becerisi tespit edildi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "ARTEX",
+    "Hunt.io",
+    "CrowdStrike",
+    "Güney Kore"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/"
+    }
+   ],
+   "bulundu": "2026-12-06T08:11:10Z"
+  },
   {
    "id": "whatsapp-eski-ios-iphone-engelleme",
    "baslik": "WhatsApp blocks logins on iPhones running older iOS versions",
@@ -54,107 +144,27 @@
    "bulundu": "2026-12-06T06:22:00Z"
   },
   {
-   "id": "yunanistan-vergi-portali-siber-saldiri",
-   "baslik": "Greece takes tax portal offline after cyberattack on government systems",
-   "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
-   "kaynak": "Security Affairs",
-   "tarih": "",
-   "ozet": "Yunanistan, kamu sistemlerine yönelik siber saldırının ardından vergi portalını erişime kapattı; yetkililer mükellef verilerinin etkilenip etkilenmediğini araştırıyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Yunanistan",
-    "AADE"
-   ],
-   "ulkeler": [
-    "GR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html"
-    },
-    {
-     "ad": "To Vima",
-     "link": "https://tovima.com/society/greek-authorities-probe-new-cyberattack-on-state-systems-taxpayer-data-breach"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "pypi-sekiz-zararli-paket-gizli-yazilim",
-   "baslik": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Python paket deposu PyPI'da, gizli zararlı yazılımı bağımlılıkları anahtar olarak kullanarak etkinleştiren sekiz kötü amaçlı paket tespit edildi.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "PyPI"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "ingiliz-istihbarat-sefi-yz-felaket-riski",
-   "baslik": "British Spy Chief Warns of AI's 'Catastrophic Risks' and Cyber Disruption Ahead",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "kaynak": "SecurityWeek",
-   "tarih": "",
-   "ozet": "İngiliz istihbarat şefi, yapay zekânın felaket boyutunda riskler taşıdığını ve önümüzdeki dönemde ciddi siber aksaklıklara yol açabileceğini belirterek uyarıda bulundu.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Birleşik Krallık"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "glinet-ihlal-mudahalesinde-ters-kabuk",
-   "baslik": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "id": "college-board-veri-ihlali-sifre-degisikligi",
+   "baslik": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
    "kaynak": "BleepingComputer",
    "tarih": "",
-   "ozet": "Yönlendirici üreticisi GL.iNet, bir güvenlik ihlaline müdahale sürecinde müşterilerine ait cihazlarda uzaktan erişim sağlayan ters kabuk bağlantıları kullandığını kabul etti.",
+   "ozet": "ABD'de üniversite giriş sınavlarını düzenleyen College Board, yetkisiz şifre değişikliklerinin ardından veri ihlali yaşandığını doğruladı.",
    "onem": 2,
-   "tur": "diger",
+   "tur": "sizinti",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "GL.iNet"
+    "College Board"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "US"
+   ],
    "kaynaklar": [
     {
      "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
     }
    ],
    "bulundu": "2026-12-06T06:22:00Z"
@@ -186,27 +196,107 @@
    "bulundu": "2026-12-06T06:22:00Z"
   },
   {
-   "id": "college-board-veri-ihlali-sifre-degisikligi",
-   "baslik": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "kaynak": "BleepingComputer",
+   "id": "pypi-sekiz-zararli-paket-gizli-yazilim",
+   "baslik": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "kaynak": "The Hacker News",
    "tarih": "",
-   "ozet": "ABD'de üniversite giriş sınavlarını düzenleyen College Board, yetkisiz şifre değişikliklerinin ardından veri ihlali yaşandığını doğruladı.",
+   "ozet": "Python paket deposu PyPI'da, gizli zararlı yazılımı bağımlılıkları anahtar olarak kullanarak etkinleştiren sekiz kötü amaçlı paket tespit edildi.",
    "onem": 2,
-   "tur": "sizinti",
+   "tur": "diger",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "College Board"
+    "PyPI"
    ],
-   "ulkeler": [
-    "US"
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    }
    ],
+   "bulundu": "2026-12-06T06:22:00Z"
+  },
+  {
+   "id": "glinet-ihlal-mudahalesinde-ters-kabuk",
+   "baslik": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "Yönlendirici üreticisi GL.iNet, bir güvenlik ihlaline müdahale sürecinde müşterilerine ait cihazlarda uzaktan erişim sağlayan ters kabuk bağlantıları kullandığını kabul etti.",
+   "onem": 2,
+   "tur": "diger",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "GL.iNet"
+   ],
+   "ulkeler": [],
    "kaynaklar": [
     {
      "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    }
+   ],
+   "bulundu": "2026-12-06T06:22:00Z"
+  },
+  {
+   "id": "yunanistan-vergi-portali-siber-saldiri",
+   "baslik": "Greece takes tax portal offline after cyberattack on government systems",
+   "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+   "kaynak": "Security Affairs",
+   "tarih": "",
+   "ozet": "Yunanistan, kamu sistemlerine yönelik siber saldırının ardından vergi portalını erişime kapattı; yetkililer mükellef verilerinin etkilenip etkilenmediğini araştırıyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Yunanistan",
+    "AADE"
+   ],
+   "ulkeler": [
+    "GR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html"
+    },
+    {
+     "ad": "To Vima",
+     "link": "https://tovima.com/society/greek-authorities-probe-new-cyberattack-on-state-systems-taxpayer-data-breach"
+    }
+   ],
+   "bulundu": "2026-12-06T06:22:00Z"
+  },
+  {
+   "id": "ingiliz-istihbarat-sefi-yz-felaket-riski",
+   "baslik": "British Spy Chief Warns of AI's 'Catastrophic Risks' and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "kaynak": "SecurityWeek",
+   "tarih": "",
+   "ozet": "İngiliz istihbarat şefi, yapay zekânın felaket boyutunda riskler taşıdığını ve önümüzdeki dönemde ciddi siber aksaklıklara yol açabileceğini belirterek uyarıda bulundu.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Birleşik Krallık"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
     }
    ],
    "bulundu": "2026-12-06T06:22:00Z"
@@ -270,6 +360,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
     }
    ],
    "bulundu": "2026-12-05T14:11:00Z"
