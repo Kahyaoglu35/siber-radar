@@ -2,19 +2,75 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-06T12:23:00Z",
-  "sonDurum": "23 arama, yeni olay yok"
+  "sonTarama": "2026-12-06T14:25:00Z",
+  "sonDurum": "22 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-06T12:21:00Z",
+  "guncellendi": "2026-12-06T14:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de sahte yatırım ilanları ve oltalama siteleri üzerinden yürütülen dolandırıcılık faaliyetlerine karşı çok sayıda ilde operasyon düzenlenmesi ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konusunda yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının kamu kurumlarına, finans kuruluşlarına ve büyük şirketlere yönelik saldırılarda giderek daha fazla kullanıldığı, yedekleme ve kimlik yönetimi sistemlerindeki kritik açıkların kısa sürede istismar edildiği ve yaygın kullanılan yazılım altyapılarında, bir kısmı yapay zekâ modelleri tarafından tespit edilen yeni ciddi açıkların ortaya çıktığı görülmektedir. Kısa vadede bu tür araçların daha geniş çevrelerce kullanılmasıyla saldırı sayısının artması ve şifreleme altyapılarının yenilenmesi yönündeki baskının sürmesi beklenmektedir. Bu nedenle internete açık sistemlerde ve yedekleme altyapısında kritik güncellemelerin gecikmeksizin uygulanması, kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin yeni düzenleme çerçevesinde gözden geçirilmesi ve çalışanlarla müşterilerin sahte yatırım ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "cin-baglantili-hackerlar-artex-abd-kurumlari",
    "eskisehir-21-milyar-tl-siber-dolandiricilik-36-gozalti"
-  ],
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de sahte yatırım ilanları ve oltalama siteleri üzerinden yürütülen dolandırıcılık faaliyetlerine karşı çok sayıda ilde operasyon düzenlenmesi ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konusunda yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının kamu kurumlarına, finans kuruluşlarına ve büyük şirketlere yönelik saldırılarda giderek daha fazla kullanıldığı, yedekleme ve kimlik yönetimi sistemlerindeki kritik açıkların kısa sürede istismar edildiği ve yaygın kullanılan yazılım altyapılarında da yeni ciddi açıkların ortaya çıktığı görülmektedir. Kısa vadede bu tür araçların daha geniş çevrelerce kullanılmasıyla saldırı sayısının artması ve şifreleme altyapılarının yenilenmesi yönündeki baskının sürmesi beklenmektedir. Bu nedenle internete açık sistemlerde ve yedekleme altyapısında kritik güncellemelerin gecikmeksizin uygulanması, kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin yeni düzenleme çerçevesinde gözden geçirilmesi ve çalışanlarla müşterilerin sahte yatırım ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir."
+  ]
  },
  "haberler": [
+  {
+   "id": "vbulletin2shell-kritik-rce-acigi-acik-istismar-kodu",
+   "baslik": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "vBulletin forum yazılımında oturum açmadan uzaktan kod çalıştırılmasına imkân veren kritik açık için kamuya açık istismar kodu yayımlandı; yamanın acilen uygulanması gerekiyor.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "vBulletin",
+    "CVE-2026-137330"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/vbulletin-fixes-critical-pre-auth-rce-flaw-with-public-exploit"
+    }
+   ],
+   "bulundu": "2026-12-06T14:22:00Z"
+  },
+  {
+   "id": "google-anthropic-yz-18-yillik-uefi-acigi",
+   "baslik": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Google ve Anthropic'in yapay zekâ modelleri, Güvenli Önyükleme korumasının atlatılmasına imkân veren ve 18 yıldır fark edilmeyen bir UEFI açığını tespit etti.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Google",
+    "Anthropic",
+    "UEFI"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+    }
+   ],
+   "bulundu": "2026-12-06T14:22:00Z"
+  },
   {
    "id": "django4shell-geodjango-kritik-rce-acigi",
    "baslik": "Django Patches 'Django4Shell' Flaw Leading to RCE",
