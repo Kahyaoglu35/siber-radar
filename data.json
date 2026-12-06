@@ -2,17 +2,17 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-06T10:24:00Z",
-  "sonDurum": "23 arama, 1 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-06T12:23:00Z",
+  "sonDurum": "23 arama, yeni olay yok"
  },
  "brifing": {
-  "guncellendi": "2026-12-06T10:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de sahte yatırım ilanları ve oltalama siteleri üzerinden yürütülen dolandırıcılık faaliyetlerine karşı çok sayıda ilde operasyon düzenlenmesi ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konusunda yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının kamu kurumlarına, finans kuruluşlarına ve büyük şirketlere yönelik saldırılarda giderek daha fazla kullanıldığı, yedekleme ve kimlik yönetimi sistemlerindeki kritik açıkların kısa sürede istismar edildiği ve yaygın kullanılan yazılım altyapılarında da yeni ciddi açıkların ortaya çıktığı görülmektedir. Kısa vadede bu tür araçların daha geniş çevrelerce kullanılmasıyla saldırı sayısının artması ve şifreleme altyapılarının yenilenmesi yönündeki baskının sürmesi beklenmektedir. Bu nedenle internete açık sistemlerde ve yedekleme altyapısında kritik güncellemelerin gecikmeksizin uygulanması, kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin yeni düzenleme çerçevesinde gözden geçirilmesi ve çalışanlarla müşterilerin sahte yatırım ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-06T12:21:00Z",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "cin-baglantili-hackerlar-artex-abd-kurumlari",
    "eskisehir-21-milyar-tl-siber-dolandiricilik-36-gozalti"
-  ]
+  ],
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de sahte yatırım ilanları ve oltalama siteleri üzerinden yürütülen dolandırıcılık faaliyetlerine karşı çok sayıda ilde operasyon düzenlenmesi ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermektedir; kritik altyapı kuruluşlarına yapay zekâ kullanımı ve verilerin yurt içinde tutulması konusunda yeni yükümlülükler getirmesi öngörülen düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının kamu kurumlarına, finans kuruluşlarına ve büyük şirketlere yönelik saldırılarda giderek daha fazla kullanıldığı, yedekleme ve kimlik yönetimi sistemlerindeki kritik açıkların kısa sürede istismar edildiği ve yaygın kullanılan yazılım altyapılarında da yeni ciddi açıkların ortaya çıktığı görülmektedir. Kısa vadede bu tür araçların daha geniş çevrelerce kullanılmasıyla saldırı sayısının artması ve şifreleme altyapılarının yenilenmesi yönündeki baskının sürmesi beklenmektedir. Bu nedenle internete açık sistemlerde ve yedekleme altyapısında kritik güncellemelerin gecikmeksizin uygulanması, kurum içinde kullanılan yapay zekâ araçlarına aktarılan verilerin yeni düzenleme çerçevesinde gözden geçirilmesi ve çalışanlarla müşterilerin sahte yatırım ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir."
  },
  "haberler": [
   {
