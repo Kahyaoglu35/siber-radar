@@ -2,19 +2,54 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-07T06:30:00Z",
-  "sonDurum": "24 arama, 3 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-07T08:25:00Z",
+  "sonDurum": "24 arama, 1 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-07T06:28:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ve yasa dışı veri sorgulama ağlarına yönelik çok sayıda ilde eş zamanlı operasyonların sürmesi ve kamu kurumlarını hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ile casusluk kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapılarda yapay zekâ kullanımına ve verilerin yurt dışına aktarılmasına sınır getiren düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve sıklık bakımından belirgin biçimde arttığı, kamu kurumları ve finans kuruluşlarının yanı sıra büyük üretim ve liman işletmelerinin de faaliyetlerini durdurmak zorunda kalacak ölçüde etkilendiği görülmekte, güvenlik kurumları ve teknoloji şirketleri ise mevcut şifreleme yöntemlerinin hızla yenilenmesi çağrısında bulunmaktadır. Kısa vadede otomatikleştirilmiş saldırıların yedekleme sistemleri ile yaygın kullanılan kurumsal yazılımlardaki açıklar üzerinden yoğunlaşması ve üretim ile tedarik zincirlerinde kesintilere yol açması olasıdır. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, yedeklerin ağdan yalıtılmış biçimde saklanarak düzenli geri dönüş testlerinin yapılması ve üretim ile tedarik süreçleri için iş sürekliliği planlarının güncel saldırı senaryolarına göre gözden geçirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-07T08:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ve yasa dışı veri sorgulama ağlarına yönelik çok sayıda ilde eş zamanlı operasyonların sürmesi ve kamu kurumlarını ve savunma sanayii şirketlerini hedef alan bir casusluk ağının çökertilmesi, mali dolandırıcılık ve casusluk kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapılarda yapay zekâ kullanımına ve verilerin yurt dışına aktarılmasına sınır getiren düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve sıklık bakımından belirgin biçimde arttığı, kamu kurumları ve finans kuruluşlarının yanı sıra büyük üretim ve liman işletmelerinin de faaliyetlerini durdurmak zorunda kalacak ölçüde etkilendiği görülmekte; güvenlik kurumları ve teknoloji şirketleri ise mevcut şifreleme yöntemlerinin hızla yenilenmesi çağrısında bulunmaktadır. Kısa vadede otomatikleştirilmiş saldırıların, henüz kalıcı çözümü bulunmayan bir kurumsal e-posta sunucusu açığı başta olmak üzere yedekleme sistemleri ve yaygın kullanılan kurumsal yazılımlardaki zafiyetler üzerinden yoğunlaşması ve üretim ile tedarik zincirlerinde kesintilere yol açması olasıdır. Bu çerçevede kurum içinde barındırılan e-posta sunucularında üreticinin geçici koruma önlemlerinin etkin olduğunun doğrulanması, kritik sistemlerde güncellemelerin gecikmeksizin uygulanması ve yedeklerin ağdan yalıtılmış biçimde saklanarak düzenli geri dönüş testlerinin yapılması önerilmektedir.",
   "one": [
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
-   "lg-energy-solution-siber-saldiri-kuresel-uretim-durdu",
-   "cin-baglantili-hackerlar-artex-abd-kurumlari"
+   "mit-siber-casusluk-agi",
+   "microsoft-exchange-sifir-gun-acigi-aktif-istismar"
   ]
  },
  "haberler": [
+  {
+   "id": "microsoft-exchange-sifir-gun-acigi-aktif-istismar",
+   "baslik": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-07",
+   "ozet": "Microsoft, şirket içi Exchange sunucularının web posta arayüzündeki kritik bir sıfırıncı gün açığının saldırılarda istismar edildiğini doğruladı; kalıcı yama henüz yayımlanmadı, geçici koruma önlemi devreye alındı.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Exchange Server",
+    "CVE-2026-145693",
+    "Proofpoint"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/exchange-server-0-day-exploited"
+    },
+    {
+     "ad": "Cyber Security News (X)",
+     "link": "https://x.com/The_Cyber_News/status/2129789997163388941"
+    }
+   ],
+   "bulundu": "2026-12-07T08:11:27Z"
+  },
   {
    "id": "lg-energy-solution-siber-saldiri-kuresel-uretim-durdu",
    "baslik": "Güney Koreli LG Energy Solution, siber saldırı nedeniyle dünya genelindeki üretimini durdurdu",
@@ -2270,7 +2305,7 @@
    "link": "https://www.democrata.es/en/international/turkey-arrests-two-people-and-dismantles-a-cyber-espionage-network-against-public-agencies/",
    "kaynak": "Demócrata",
    "tarih": "2026-11-26",
-   "ozet": "MİT, savunma sanayii başta olmak üzere kamu kurumlarını hedef alan bir siber casusluk ağını çökertti; kripto parayla ödeme alan iki şüpheli yakalandı.",
+   "ozet": "MİT, Ankara ve İstanbul'da kamu kurumları, savunma sanayii şirketleri ve diplomatik misyonların kablosuz ağlarını haritalandıran, yabancı istihbarat adına çalışan iki şüpheliyi yakaladı; şüpheliler tutuklandı.",
    "onem": 5,
    "tur": "operasyon",
    "gruplar": [
@@ -2295,6 +2330,10 @@
     {
      "ad": "TRT World",
      "link": "https://www.trtworld.com/article/7ad569383eb4"
+    },
+    {
+     "ad": "NTV",
+     "link": "https://www.ntv.com.tr/turkiye/mitten-film-gibi-casusluga-operasyon-kablosuz-aglari-hedef-aldilar-1752684"
     }
    ],
    "bulundu": "2026-12-03T13:14:50Z"
@@ -2397,7 +2436,7 @@
    "link": "https://www.megabayt.com/teknoloji/teknoloji-devlerinden-kritik-uyari-sifreleme-sistemlerinizi-hemen-guncelleyin/104579",
    "kaynak": "Megabayt",
    "tarih": "2026-12-03",
-   "ozet": "NSA'nın kuantum sonrası şifrelemeye acil geçiş çağrısını teknoloji devleri destekledi; Google Chrome da Mart 2027'den itibaren P-256 sertifika anahtarlarına güvenmeyeceğini duyurdu.",
+   "ozet": "NSA'nın kuantum sonrası şifrelemeye acil geçiş çağrısını teknoloji devleri destekledi; Chrome, P-256 sertifika anahtarlarına güvenmeyecek. NSA'nın OpenAI ve Anthropic'ten şifreleme araştırmalarını duraklatmalarını istediği bildirildi.",
    "onem": 4,
    "tur": "yz",
    "gruplar": [
@@ -2408,6 +2447,7 @@
    "varliklar": [
     "NSA",
     "OpenAI",
+    "Anthropic",
     "Google",
     "Microsoft"
    ],
