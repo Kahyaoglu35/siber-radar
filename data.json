@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-08T12:24:00Z",
-  "sonDurum": "21 arama, 2 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-08T14:23:00Z",
+  "sonDurum": "21 arama, 1 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-08T12:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ağlarına yönelik operasyonların çok sayıda ilde sürmesi ve tutuklamalarla sonuçlanması, sahte yatırım vaatleri üzerinden yürütülen mali dolandırıcılık riskinin yüksek seyrettiğini göstermektedir; fidye yazılımı gruplarının bazı yerli kuruluşları hedef aldığını iddia etmesi ve kritik altyapılarda yapay zekâ kullanımına sınır getiren yeni düzenleme ise kurumların veri koruma ve uyum hazırlıklarını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; ödeme hizmetleri, posta ve perakende şirketlerinde milyonlarca müşteriyi etkileyen veri ihlalleri yaşanmakta, üretim ve liman işletmelerinde saldırılar operasyonları geçici olarak durdurmakta ve yaygın kullanılan e-posta sistemlerindeki açıklar kalıcı çözüm yayımlanmadan istismar edilmektedir. Kısa vadede müşteri verilerini hedef alan şantaj girişimlerinin ve tedarikçiler üzerinden yürütülen saldırıların artması, bunun da kurumlar için itibar, süreklilik ve maliyet risklerini yükseltmesi beklenmektedir. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, siber kaynaklı kesinti senaryolarını kapsayan iş sürekliliği planlarının sınanması ve müşteri verilerine erişimin sıkı yetkilendirme kurallarıyla sınırlandırılması önerilmektedir.",
+  "guncellendi": "2026-12-08T14:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ağlarına yönelik operasyonların çok sayıda ilde sürmesi, sahte yatırım vaatleri ve kendini banka ya da kamu görevlisi olarak tanıtan çağrı merkezleri üzerinden yürütülen mali dolandırıcılık riskinin yüksek seyrettiğini göstermektedir; fidye yazılımı gruplarının bazı yerli kuruluşları hedef aldığını iddia etmesi ve kritik altyapılarda yapay zekâ kullanımına sınır getiren yeni düzenleme ise kurumların veri koruma ve uyum hazırlıklarını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta, ödeme hizmetleri, posta ve perakende şirketlerinde milyonlarca müşteriyi etkileyen veri ihlalleri yaşanmakta, üretim ve liman işletmelerinde saldırılar operasyonları geçici olarak durdurmakta ve yaygın kullanılan e-posta sistemlerindeki açıklar kalıcı çözüm yayımlanmadan istismar edilmektedir. Kısa vadede müşteri verilerini hedef alan şantaj girişimlerinin ve tedarikçiler üzerinden yürütülen saldırıların artması, bunun da kurumlar için itibar, süreklilik ve maliyet risklerini yükseltmesi beklenmektedir. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, siber kaynaklı kesinti senaryolarını kapsayan iş sürekliliği planlarının sınanması ve çalışanlar ile müşterilerin kurum adına yapılan sahte aramalara karşı bilgilendirilmesi önerilmektedir.",
   "one": [
    "fidye-sizinti-sitesi-thy-business-class-kure-muhendislik",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
@@ -15,6 +15,42 @@
   ]
  },
  "haberler": [
+  {
+   "id": "istanbul-cagri-merkezi-dolandiricilik-16-gozalti",
+   "baslik": "İstanbul'da sahte çağrı merkezi operasyonu: 16 gözaltı",
+   "link": "https://www.takvim.com.tr/guncel/2026/12/08/sahte-cagri-merkezlerine-operasyon-16-gozalti",
+   "kaynak": "Takvim",
+   "tarih": "2026-12-08",
+   "ozet": "İstanbul'da siber suçlarla mücadele ekiplerinin iki çağrı merkezine düzenlediği operasyonda, yasa dışı verilerle vatandaşları kendini bankacı ve avukat olarak tanıtıp dolandıran örgütün 16 üyesi gözaltına alındı.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "İstanbul Emniyet Müdürlüğü",
+    "İstanbul Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Takvim",
+     "link": "https://www.takvim.com.tr/guncel/2026/12/08/sahte-cagri-merkezlerine-operasyon-16-gozalti"
+    },
+    {
+     "ad": "Ensonhaber",
+     "link": "https://www.ensonhaber.com/istanbulda-iki-cagri-merkezine-dolandiricilik-operasyonu-16-gozalti-h1589311"
+    },
+    {
+     "ad": "Net Haber",
+     "link": "https://www.nethaber.com.tr/haber/istanbul-merkezli-dolandiricilik-operasyonunda-16-supheli-yakalandi-1064491"
+    }
+   ],
+   "bulundu": "2026-12-08T14:20:00Z"
+  },
   {
    "id": "australia-post-veri-ihlali-5-milyon-musteri",
    "baslik": "Australia Post discloses data breach affecting 5 million customers",
