@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-08T06:31:00Z",
-  "sonDurum": "25 arama, 5 yeni, 6 birleştirildi"
+  "sonTarama": "2026-12-08T08:24:00Z",
+  "sonDurum": "24 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-08T06:29:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ve yasa dışı veri sorgulama ağlarına yönelik operasyonların çok sayıda ilde eş zamanlı olarak sürmesi mali dolandırıcılık kaynaklı risklerin yüksek seyrettiğini göstermekte, kritik altyapılarda yapay zekâ kullanımına ve verilerin yurt dışına aktarılmasına sınır getiren düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamının belirgin biçimde arttığı, yaygın kullanılan e-posta, yedekleme ve yazılım geliştirme sistemlerindeki açıkların kalıcı çözüm yayımlanmadan istismar edildiği ve büyük şirketlere yöneltilen fidye taleplerinin yükseldiği görülmektedir. Kısa vadede, yapay zekânın mevcut şifreleme yöntemlerini öngörülenden erken zayıflatabileceğine ilişkin uyarıların da gösterdiği üzere, kurumlara yönelik saldırıların sıklığının ve maliyetinin artması beklenmektedir. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, yedeklerin ağdan yalıtılmış biçimde saklanarak düzenli geri dönüş testlerinin yapılması ve yeni nesil şifreleme yöntemlerine geçiş için kurum genelinde bir yol haritası hazırlanması önerilmektedir.",
+  "guncellendi": "2026-12-08T08:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ve yasa dışı veri sorgulama ağlarına yönelik operasyonların çok sayıda ilde eş zamanlı olarak sürmesi, mali dolandırıcılık kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapılarda yapay zekâ kullanımına ve verilerin yurt dışına aktarılmasına sınır getiren düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamının belirgin biçimde arttığı, kamu kurumlarının ödeme sistemleri ile güvenlik yazılımı üreten şirketlerin de hedef alındığı ve yaygın kullanılan e-posta ile yedekleme sistemlerindeki açıkların kalıcı çözüm yayımlanmadan istismar edildiği görülmektedir. Kısa vadede tedarikçiler üzerinden yürütülen saldırıların artması ve yapay zekânın mevcut şifreleme yöntemlerini öngörülenden erken zayıflatabilmesi nedeniyle kurumların karşılaştığı risklerin ve olası maliyetlerin yükselmesi beklenmektedir. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, kritik tedarikçilerin güvenlik durumunun gözden geçirilerek ödeme süreçlerinde ek onay mekanizmalarının işletilmesi ve yeni nesil şifreleme yöntemlerine geçiş için kurum genelinde bir yol haritası hazırlanması önerilmektedir.",
   "one": [
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
    "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
@@ -16,27 +16,80 @@
  },
  "haberler": [
   {
-   "id": "nato-rutte-yz-sifreleme-sistemleri-uyarisi",
-   "baslik": "NATO Genel Sekreteri Rutte: Yapay zeka ittifakın şifreleme sistemlerini beklenenden daha erken kırabilir",
-   "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093",
+   "id": "abd-disisleri-shifts-kuresel-odeme-sistemi-siber-saldiri",
+   "baslik": "ABD Dışişleri Bakanlığının küresel ödeme sistemi siber saldırı nedeniyle erişime kapatıldı",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi/4151303",
    "kaynak": "Anadolu Ajansı",
-   "tarih": "",
-   "ozet": "NATO Genel Sekreteri Mark Rutte, yapay zekâdaki hızlı ilerlemenin ittifakın şifreleme sistemlerini beklenenden daha erken kırabileceği uyarısında bulundu.",
+   "tarih": "2026-12-08",
+   "ozet": "ABD Dışişleri Bakanlığı, yurt dışındaki diplomat ve güvenlik personelinin maaş ve gider ödemelerini yürüten küresel ödeme sistemini, yaklaşık iki hafta önce yaşanan siber saldırı nedeniyle erişime kapattı.",
    "onem": 3,
-   "tur": "yz",
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ABD Dışişleri Bakanlığı",
+    "SHIFTS"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi/4151303"
+    }
+   ],
+   "bulundu": "2026-12-08T08:21:00Z"
+  },
+  {
+   "id": "fortra-cobalt-strike-lisans-anahtarlari-iptal-yz-saldirisi",
+   "baslik": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "link": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-08",
+   "ozet": "Cobalt Strike'ın üreticisi Fortra, yapay zekâ destekli olarak nitelendirdiği bir siber olayın ardından indirme sunucusunu kapattı ve tüm müşteri lisans anahtarlarını iptal etti; müşteri verilerinin etkilenmediğini açıkladı.",
+   "onem": 3,
+   "tur": "saldiri",
    "gruplar": [
     "siber",
     "yapay_zeka"
    ],
    "varliklar": [
-    "NATO",
-    "Mark Rutte"
+    "Fortra",
+    "Cobalt Strike"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack"
+    }
+   ],
+   "bulundu": "2026-12-08T08:21:00Z"
+  },
+  {
+   "id": "google-formbox-kimlik-dogrulamasiz-kod-calistirma",
+   "baslik": "Google Website Vulnerability Allowed Hackers to Execute Code on Servers Without Authentication",
+   "link": "https://cybersecuritynews.com/google-formbox-rce-vulnerability",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Google'a ait bir web sitesindeki güvenlik açığının, saldırganların kimlik doğrulaması olmadan sunucularda kod çalıştırmasına olanak tanıdığı bildirildi.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Google"
    ],
    "ulkeler": [],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/google-formbox-rce-vulnerability"
     }
    ],
    "bulundu": "2026-12-08T06:25:00Z"
@@ -68,6 +121,57 @@
    "bulundu": "2026-12-08T06:25:00Z"
   },
   {
+   "id": "github-sahte-windows-uygulamalari-clickfix-bilgi-hirsizi",
+   "baslik": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "Saldırganlar, GitHub'a çok sayıda sahte Windows uygulaması yükleyerek ClickFix yöntemiyle kullanıcıları kandırıyor ve bilgi çalan zararlı yazılımlar yayıyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "GitHub",
+    "ClickFix"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    }
+   ],
+   "bulundu": "2026-12-08T06:25:00Z"
+  },
+  {
+   "id": "nato-rutte-yz-sifreleme-sistemleri-uyarisi",
+   "baslik": "NATO Genel Sekreteri Rutte: Yapay zeka ittifakın şifreleme sistemlerini beklenenden daha erken kırabilir",
+   "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "NATO Genel Sekreteri Mark Rutte, yapay zekâdaki hızlı ilerlemenin ittifakın şifreleme sistemlerini beklenenden daha erken kırabileceği uyarısında bulundu.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "NATO",
+    "Mark Rutte"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093"
+    }
+   ],
+   "bulundu": "2026-12-08T06:25:00Z"
+  },
+  {
    "id": "nestle-emperador-fidye-80-milyon-dolar",
    "baslik": "Nestlé Faces $80 Million Ransom Demand After Alleged Cyber Breach",
    "link": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
@@ -94,55 +198,6 @@
     {
      "ad": "Cyber Security News (X)",
      "link": "https://x.com/The_Cyber_News/status/2130140228174434777"
-    }
-   ],
-   "bulundu": "2026-12-08T06:25:00Z"
-  },
-  {
-   "id": "google-formbox-kimlik-dogrulamasiz-kod-calistirma",
-   "baslik": "Google Website Vulnerability Allowed Hackers to Execute Code on Servers Without Authentication",
-   "link": "https://cybersecuritynews.com/google-formbox-rce-vulnerability",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Google'a ait bir web sitesindeki güvenlik açığının, saldırganların kimlik doğrulaması olmadan sunucularda kod çalıştırmasına olanak tanıdığı bildirildi.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Google"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/google-formbox-rce-vulnerability"
-    }
-   ],
-   "bulundu": "2026-12-08T06:25:00Z"
-  },
-  {
-   "id": "github-sahte-windows-uygulamalari-clickfix-bilgi-hirsizi",
-   "baslik": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "kaynak": "BleepingComputer",
-   "tarih": "",
-   "ozet": "Saldırganlar, GitHub'a çok sayıda sahte Windows uygulaması yükleyerek ClickFix yöntemiyle kullanıcıları kandırıyor ve bilgi çalan zararlı yazılımlar yayıyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "GitHub",
-    "ClickFix"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
    "bulundu": "2026-12-08T06:25:00Z"
