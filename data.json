@@ -2,45 +2,74 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-08T08:24:00Z",
-  "sonDurum": "24 arama, 2 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-08T10:29:00Z",
+  "sonDurum": "22 arama, 2 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-08T08:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ve yasa dışı veri sorgulama ağlarına yönelik operasyonların çok sayıda ilde eş zamanlı olarak sürmesi, mali dolandırıcılık kaynaklı risklerin yüksek seyrettiğini göstermekte; kritik altyapılarda yapay zekâ kullanımına ve verilerin yurt dışına aktarılmasına sınır getiren düzenleme ise kurumlar açısından uyum hazırlığını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamının belirgin biçimde arttığı, kamu kurumlarının ödeme sistemleri ile güvenlik yazılımı üreten şirketlerin de hedef alındığı ve yaygın kullanılan e-posta ile yedekleme sistemlerindeki açıkların kalıcı çözüm yayımlanmadan istismar edildiği görülmektedir. Kısa vadede tedarikçiler üzerinden yürütülen saldırıların artması ve yapay zekânın mevcut şifreleme yöntemlerini öngörülenden erken zayıflatabilmesi nedeniyle kurumların karşılaştığı risklerin ve olası maliyetlerin yükselmesi beklenmektedir. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, kritik tedarikçilerin güvenlik durumunun gözden geçirilerek ödeme süreçlerinde ek onay mekanizmalarının işletilmesi ve yeni nesil şifreleme yöntemlerine geçiş için kurum genelinde bir yol haritası hazırlanması önerilmektedir.",
+  "guncellendi": "2026-12-08T10:27:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık ağlarına yönelik operasyonların çok sayıda ilde sürmesi mali dolandırıcılık risklerinin yüksek seyrettiğini göstermektedir; fidye yazılımı gruplarının ulusal hava yolu şirketiyle bağlantılı bir hizmet birimi dâhil bazı yerli kuruluşları hedef aldığını iddia etmesi ve kritik altyapılarda yapay zekâ kullanımına sınır getiren yeni düzenleme ise kurumların veri koruma ve uyum hazırlıklarını öncelikli hâle getirmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı belirgin biçimde artmakta, büyük perakende ve hizmet şirketlerinde milyonlarca müşteriyi etkileyen veri ihlalleri yaşanmakta, bazı kurumlar ilk olaydan kısa süre sonra yeniden hedef alınmakta ve yaygın kullanılan e-posta sistemlerindeki açıklar kalıcı çözüm yayımlanmadan istismar edilmektedir. Kısa vadede müşteri verilerini hedef alan şantaj girişimlerinin ve tedarikçiler üzerinden yürütülen saldırıların artması, bunun da kurumlar için itibar ve maliyet risklerini yükseltmesi beklenmektedir. Bu çerçevede kritik sistemlerde güncellemelerin gecikmeksizin uygulanması, yaşanan bir olayın ardından sistemlerin yeniden ele geçirilmesini önlemek için kapsamlı inceleme ve izleme yapılması ve müşteri verilerine erişimin sıkı yetkilendirme kurallarıyla sınırlandırılması önerilmektedir.",
   "one": [
+   "fidye-sizinti-sitesi-thy-business-class-kure-muhendislik",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
-   "siber-dayaniklilik-yonetmeligi-kritik-altyapi-yz-siniri",
    "microsoft-exchange-sifir-gun-acigi-aktif-istismar"
   ]
  },
  "haberler": [
   {
-   "id": "abd-disisleri-shifts-kuresel-odeme-sistemi-siber-saldiri",
-   "baslik": "ABD Dışişleri Bakanlığının küresel ödeme sistemi siber saldırı nedeniyle erişime kapatıldı",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi/4151303",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-08",
-   "ozet": "ABD Dışişleri Bakanlığı, yurt dışındaki diplomat ve güvenlik personelinin maaş ve gider ödemelerini yürüten küresel ödeme sistemini, yaklaşık iki hafta önce yaşanan siber saldırı nedeniyle erişime kapattı.",
-   "onem": 3,
-   "tur": "saldiri",
+   "id": "monash-ivf-veri-ihlali-hasta-verileri",
+   "baslik": "Monash IVF data breach exposes fertility, patient data",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-06",
+   "ozet": "Avustralyalı tüp bebek merkezi Monash IVF, saldırganların web sitesi açığı ve sosyal mühendislikle hastaların sağlık, tedavi ve kimlik bilgilerini çaldığını açıkladı; etkilenen kişi sayısı henüz belirlenmedi.",
+   "onem": 2,
+   "tur": "sizinti",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "ABD Dışişleri Bakanlığı",
-    "SHIFTS"
+    "Monash IVF"
    ],
    "ulkeler": [
-    "US"
+    "AU"
    ],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi/4151303"
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
     }
    ],
-   "bulundu": "2026-12-08T08:21:00Z"
+   "bulundu": "2026-12-08T10:24:00Z"
+  },
+  {
+   "id": "fidye-sizinti-sitesi-thy-business-class-kure-muhendislik",
+   "baslik": "Ransomware leak sites list Turkish victims: Turkish Airlines Business Class Services, Küre Mühendislik",
+   "link": "https://ransomware.live/map/TR",
+   "kaynak": "ransomware.live",
+   "tarih": "2026-12-05",
+   "ozet": "Fidye yazılımı sızıntı sitelerinde Soulgroup grubu THY Business Class Services'i, M3rx grubu ise Küre Mühendislik'i hedef aldığını iddia etti; iddialar resmî olarak doğrulanmadı.",
+   "onem": 4,
+   "tur": "fidye",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Türk Hava Yolları",
+    "Soulgroup",
+    "M3rx",
+    "Küre Mühendislik"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "ransomware.live",
+     "link": "https://ransomware.live/map/TR"
+    }
+   ],
+   "bulundu": "2026-12-08T10:24:00Z"
   },
   {
    "id": "fortra-cobalt-strike-lisans-anahtarlari-iptal-yz-saldirisi",
@@ -66,6 +95,33 @@
     {
      "ad": "BleepingComputer",
      "link": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack"
+    }
+   ],
+   "bulundu": "2026-12-08T08:21:00Z"
+  },
+  {
+   "id": "abd-disisleri-shifts-kuresel-odeme-sistemi-siber-saldiri",
+   "baslik": "ABD Dışişleri Bakanlığının küresel ödeme sistemi siber saldırı nedeniyle erişime kapatıldı",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi/4151303",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-08",
+   "ozet": "ABD Dışişleri Bakanlığı, yurt dışındaki diplomat ve güvenlik personelinin maaş ve gider ödemelerini yürüten küresel ödeme sistemini, yaklaşık iki hafta önce yaşanan siber saldırı nedeniyle erişime kapattı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ABD Dışişleri Bakanlığı",
+    "SHIFTS"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-nedeniyle-erisime-kapatildi/4151303"
     }
    ],
    "bulundu": "2026-12-08T08:21:00Z"
@@ -459,7 +515,7 @@
    "link": "https://securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance",
    "kaynak": "SecurityWeek",
    "tarih": "2026-12-01",
-   "ozet": "CISA ve FBI, ARTEX, Cairn ve PentAGI gibi otonom yapay zekâ saldırı araçlarıyla ABD federal kurumlarına ve kritik altyapıya yönelik çok sayıda saldırı tespit edildiğini bildirerek savunma rehberi yayımladı.",
+   "ozet": "CISA ve FBI, otonom yapay zekâ saldırı araçlarıyla ABD kurumlarına yönelik saldırılara karşı rehber yayımladı; FBI ayrıca ARTEX'e ait saldırı göstergelerini paylaşarak savunmaların otomatikleştirilmesini önerdi.",
    "onem": 4,
    "tur": "yz",
    "gruplar": [
@@ -2624,7 +2680,7 @@
    "link": "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted",
    "kaynak": "Cyber Daily",
    "tarih": "2026-12-03",
-   "ozet": "Avustralya'nın perakende devi Woolworths, Everyday Rewards sadakat programını etkileyen bir veri ihlali açıkladı; yaklaşık 14 milyon müşteri etkilenmiş olabilir, hesap erişimleri kısıtlandı.",
+   "ozet": "Woolworths, 14 milyon müşteriyi etkileyen ihlalden bir hafta sonra ikinci bir siber olay tespit ederek web sitesini ve çevrim içi alışverişi durdurdu; bir saldırgan 90 GB veriyi satışa çıkardı.",
    "onem": 3,
    "tur": "sizinti",
    "gruplar": [
@@ -2639,6 +2695,10 @@
    ],
    "kaynaklar": [
     {
+     "ad": "BleepingComputer (ikinci olay)",
+     "link": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach"
+    },
+    {
      "ad": "Cyber Daily",
      "link": "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted"
     },
@@ -2649,10 +2709,6 @@
     {
      "ad": "Reuters (WHTC)",
      "link": "https://whtc.com/2026/12/03/factbox-australian-cyber-breaches-mount-in-2026"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/avustralyada-buyuk-perakende-sirketine-yonelik-siber-saldirida-14-milyondan-fazla-kisinin-verileri-sizdirildi/4147412"
     }
    ],
    "bulundu": "2026-12-04T06:24:40Z"
@@ -2760,7 +2816,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "kaynak": "BleepingComputer",
    "tarih": "",
-   "ozet": "DoorDash, yapay zekâ destekli bir siber saldırının veri ihlaline yol açtığını açıkladı; iddialara göre saldırıda yaklaşık 274 milyon e-posta adresi açığa çıktı.",
+   "ozet": "DoorDash, yapay zekâ destekli bir saldırıyla müşteri iletişim bilgilerinin çalındığını açıkladı; saldırganın paylaştığı örnek veriye göre yaklaşık 274 milyon e-posta adresi etkilenmiş olabilir.",
    "onem": 4,
    "tur": "yz",
    "gruplar": [
