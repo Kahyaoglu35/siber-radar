@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-09T06:16:00Z",
-  "sonDurum": "21 arama, 6 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-09T08:24:00Z",
+  "sonDurum": "22 arama, 2 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-09T06:14:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen operasyonlar, sahte çağrı merkezleri ve yatırım vaatleri üzerinden yapılan mali dolandırıcılığın yaygınlığını sürdürdüğünü göstermektedir; uluslararası bir raporun Türkiye'yi hedefli ve uzun soluklu siber casusluk faaliyetlerinin en yoğun görüldüğü iki ülkeden biri olarak göstermesi ve bazı yerli kuruluşların fidye yazılımı gruplarınca hedef alındığının iddia edilmesi, özellikle ulaştırma ve telekomünikasyon sektörlerindeki kurumlar için riskin arttığına işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta, milyonlarca müşteriyi etkileyen veri ihlalleri ve üretim tesislerini durduran saldırılar sürmekte, yaygın kullanılan kurumsal e-posta sistemlerindeki bir açık ise aylık güncellemelere rağmen kalıcı çözüm bulunmadan istismar edilmeye devam etmektedir. Kısa vadede müşteri verilerini hedef alan şantaj girişimlerinin ve tedarikçiler üzerinden yürütülen saldırıların artması, bunun da kurumlar için itibar, süreklilik ve maliyet risklerini yükseltmesi beklenmektedir. Bu çerçevede yayımlanan güvenlik güncellemelerinin gecikmeksizin uygulanması, internete açık e-posta ve uzaktan erişim sistemlerinin ek koruma önlemleriyle sınırlandırılması ve çalışanların kurum adına yapılan sahte aramalara karşı bilgilendirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-09T08:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de çok sayıda ilde eş zamanlı yürütülen operasyonlar, sahte çağrı merkezleri ve yatırım vaatleri üzerinden yapılan mali dolandırıcılığın yaygınlığını sürdürdüğünü göstermektedir; uluslararası bir raporun Türkiye'yi hedefli siber casusluk faaliyetlerinin en yoğun görüldüğü ülkeler arasında göstermesi ve bazı yerli kuruluşların fidye yazılımı gruplarınca hedef alındığının iddia edilmesi, kamu ve özel sektör kurumları için riskin arttığına işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta, milyonlarca kişiyi etkileyen veri ihlalleri uluslararası kuruluşlardan perakende devlerine kadar geniş bir alana yayılmakta, yaygın kullanılan kurumsal yazılımlarda ise oturum açmadan sistemlerin ele geçirilmesine imkân veren çok sayıda kritik açık için güncelleme yayımlanmaktadır. Kısa vadede yeni duyurulan açıkların hızla istismar edilmeye başlanması ve müşteri verilerini hedef alan şantaj girişimlerinin artması beklenmektedir; bu durumun kurumlar için itibar, süreklilik ve maliyet risklerini yükseltmesi olasıdır. Bu çerçevede kritik güvenlik güncellemelerinin öncelik sırasına göre gecikmeksizin uygulanması, internete açık e-posta ve uzaktan erişim sistemlerinin ek koruma önlemleriyle sınırlandırılması ve çalışanların kurum adına yapılan sahte aramalara karşı bilgilendirilmesi önerilmektedir.",
   "one": [
    "trellix-apt-faaliyeti-abd-turkiye-yogunlasma",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
@@ -15,6 +15,58 @@
   ]
  },
  "haberler": [
+  {
+   "id": "ivanti-watchguard-kritik-yamalar",
+   "baslik": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-09",
+   "ozet": "Ivanti ve WatchGuard, oturum açmadan uzaktan kod çalıştırmaya imkân veren en yüksek önem derecesindeki açıklar dâhil çok sayıda kritik güvenlik açığını kapattı; aktif istismar bildirilmedi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Ivanti",
+    "WatchGuard",
+    "SAP",
+    "CVE-2026-126124"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+    }
+   ],
+   "bulundu": "2026-12-09T08:20:00Z"
+  },
+  {
+   "id": "bm-multeciler-unhcr-veri-ihlali-660-bin-kisi",
+   "baslik": "UN agency breach may affect 660,000 people, including sensitive health data",
+   "link": "https://cybernews.com/security/unhcr-refugee-health-data-breach-cyberattack",
+   "kaynak": "Cybernews",
+   "tarih": "",
+   "ozet": "Birleşmiş Milletler Mülteciler Yüksek Komiserliğine yönelik siber saldırıda, hassas sağlık verileri dâhil yaklaşık 660 bin kişinin bilgilerinin etkilenmiş olabileceği bildirildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "UNHCR",
+    "Birleşmiş Milletler"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cybernews",
+     "link": "https://cybernews.com/security/unhcr-refugee-health-data-breach-cyberattack"
+    }
+   ],
+   "bulundu": "2026-12-09T08:20:00Z"
+  },
   {
    "id": "sap-aralik-2026-kritik-yamalar",
    "baslik": "SAP Patches Critical Flaws on December 2026 Patch Day",
@@ -47,7 +99,7 @@
    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "kaynak": "Krebs on Security",
    "tarih": "2026-12-08",
-   "ozet": "Microsoft, aralık ayı güncellemelerinde 105'i kritik olmak üzere 1.300'ü aşkın açığı giderdi; aktif istismar edilen Exchange web posta açığı ise hâlâ yamasız durumda.",
+   "ozet": "Microsoft, aralık ayı güncellemelerinde 1.300'ü aşkın açığı giderdi; tek bir istekle uzaktan kod çalıştırmaya imkân veren kritik ASP.NET açığı da kapatıldı, aktif istismar edilen Exchange açığı ise hâlâ yamasız.",
    "onem": 4,
    "tur": "acik",
    "gruplar": [
@@ -55,6 +107,7 @@
    ],
    "varliklar": [
     "Microsoft",
+    "ASP.NET",
     "CVE-2026-139934",
     "CVE-2026-145693"
    ],
