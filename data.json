@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-10T10:23:00Z",
-  "sonDurum": "22 arama, 2 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-10T12:23:00Z",
+  "sonDurum": "20 arama, 4 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-10T10:21:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, yatırım, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan ya da milyonlarca müşterinin kişisel verilerinin ele geçirilmesine yol açan saldırılar ile e-posta ve ağ güvenliği ürünlerindeki açıkların aktif olarak istismar edilmesi öne çıkmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
+  "guncellendi": "2026-12-10T12:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, yatırım, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan ya da milyonlarca müşterinin kişisel verilerinin ele geçirilmesine yol açan saldırılar ile güvenlik duvarı, uzaktan erişim, e-posta ve ağ yönetimi ürünlerindeki açıkların aktif olarak istismar edilmesi öne çıkmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin ve ağ güvenliği cihazlarının envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
@@ -15,6 +15,109 @@
   ]
  },
  "haberler": [
+  {
+   "id": "palo-alto-pan-os-istismar-girisimleri-guvenlik-duvari",
+   "baslik": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
+   "link": "https://x.com/The_Cyber_News/status/2130909124590506018",
+   "kaynak": "Cyber Security News (X)",
+   "tarih": "2026-12-10",
+   "ozet": "Palo Alto Networks, güvenlik duvarı işletim sistemi PAN-OS'taki yüksek önem dereceli bir açığa yönelik istismar girişimleri gözlemlediğini; açığın cihazların yeniden başlamasına yol açabildiğini bildirdi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Palo Alto Networks",
+    "PAN-OS",
+    "CVE-2026-0342"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News (X)",
+     "link": "https://x.com/The_Cyber_News/status/2130909124590506018"
+    }
+   ],
+   "bulundu": "2026-12-10T12:20:00Z"
+  },
+  {
+   "id": "fortinet-fortimanager-acigi-aktif-istismar",
+   "baslik": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "kaynak": "SecurityWeek",
+   "tarih": "",
+   "ozet": "Fortinet, ağ cihazlarının merkezî yönetiminde kullanılan FortiManager ürünündeki bir güvenlik açığının saldırılarda istismar edildiğini duyurarak kullanıcıları güncelleme yapmaya çağırdı.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Fortinet",
+    "FortiManager"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+    }
+   ],
+   "bulundu": "2026-12-10T12:20:00Z"
+  },
+  {
+   "id": "apache-http-server-14-acik-uzaktan-kod-calistirma",
+   "baslik": "Apache HTTP Server Discloses 14 Flaws That Could Allow Remote Code Execution and Authentication Bypass",
+   "link": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Yaygın kullanılan Apache HTTP Server'da uzaktan kod çalıştırma ve kimlik doğrulamanın atlatılmasına imkân verebilecek 14 güvenlik açığı duyuruldu; yöneticilerin güncel sürüme geçmesi öneriliyor.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Apache",
+    "Apache HTTP Server"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws"
+    }
+   ],
+   "bulundu": "2026-12-10T12:20:00Z"
+  },
+  {
+   "id": "cyber-security-cloud-github-supheli-erisim-musteri-verisi",
+   "baslik": "Cyber Security Cloud to notify customers after suspicious access to its development GitHub",
+   "link": "https://x.com/DailyDarkWeb/status/2130473282239361069",
+   "kaynak": "Dark Web Intelligence (X)",
+   "tarih": "",
+   "ozet": "Japon web güvenliği şirketi Cyber Security Cloud, geliştirme amaçlı GitHub ortamına şüpheli erişim tespit etti; bazı müşteri ve satış ortaklarının iletişim bilgileri açığa çıkmış olabilir.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Cyber Security Cloud",
+    "GitHub"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Dark Web Intelligence (X)",
+     "link": "https://x.com/DailyDarkWeb/status/2130473282239361069"
+    }
+   ],
+   "bulundu": "2026-12-10T12:20:00Z"
+  },
   {
    "id": "hargreaves-lansdown-siber-saldiri-2-milyon-musteri",
    "baslik": "İngiliz yatırım platformu Hargreaves Lansdown'a yönelik siber saldırıda müşteri bilgileri çalındı",
