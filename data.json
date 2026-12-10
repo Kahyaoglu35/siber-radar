@@ -2,19 +2,48 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-10T06:12:31Z",
-  "sonDurum": "18 arama, 7 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-10T08:21:00Z",
+  "sonDurum": "18 arama, 1 yeni, 3 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-10T06:14:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının, yaygın kullanılan bir kurumsal web yazılımındaki kritik açık nedeniyle ulusal ölçekte tarama başlatması ve kurumlardan acil güncelleme talep etmesi, kamu ve özel sektördeki internete açık sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise yatırım vaadine dayalı mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan saldırılar ile yazılım tedarik zincirini hedef alan ihlaller öne çıkmakta, bazı devletlerin de bu saldırılarda rol oynadığı resmî makamlarca açıklanmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
+  "guncellendi": "2026-12-10T08:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan saldırılar ile e-posta ve ağ güvenliği ürünlerindeki açıkların aktif olarak istismar edilmesi öne çıkmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
-   "trellix-apt-faaliyeti-abd-turkiye-yogunlasma"
+   "cisa-kev-alti-yeni-acik-9-aralik"
   ]
  },
  "haberler": [
+  {
+   "id": "nginx-kimlik-dogrulamasiz-bellek-okuma-acigi",
+   "baslik": "New NGINX Vulnerability Could Expose Web Server Memory to Hackers Without Login",
+   "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-09",
+   "ozet": "F5, NGINX Plus ve açık kaynak NGINX'te uzaktaki bir saldırganın oturum açmadan sunucu belleğindeki verileri okumasına imkân tanıyan bir güvenlik açığı bildirdi; güncelleme yayımlandı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "F5",
+    "NGINX"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory"
+    },
+    {
+     "ad": "Cyber Security News (X)",
+     "link": "https://x.com/The_Cyber_News/status/2130889101251695004"
+    }
+   ],
+   "bulundu": "2026-12-10T08:18:00Z"
+  },
   {
    "id": "avustralya-buyuk-banka-cevrim-ici-hizmet-siber-saldiri",
    "baslik": "Avustralya'nın en büyük bankalarından birinin çevrim içi hizmetleri siber saldırı nedeniyle kesintiye uğradı",
@@ -47,14 +76,18 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
    "kaynak": "CISA",
    "tarih": "2026-12-09",
-   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), saldırılarda aktif olarak istismar edildiği doğrulanan altı yeni güvenlik açığını bilinen istismar edilen açıklar kataloğuna ekledi.",
-   "onem": 3,
+   "ozet": "CISA, aralarında F5 BIG-IP ve Cisco e-posta ağ geçidi ürünlerindeki kritik açıkların da bulunduğu, aktif olarak istismar edilen altı açığı kataloğuna ekledi; federal kurumlara 12 Aralık'a kadar süre verildi.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "CISA"
+    "CISA",
+    "F5",
+    "Cisco",
+    "CVE-2026-145717",
+    "CVE-2026-131530"
    ],
    "ulkeler": [
     "US"
@@ -63,6 +96,18 @@
     {
      "ad": "CISA",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "ad": "The Hacker News (F5)",
+     "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+    },
+    {
+     "ad": "The Hacker News (Cisco)",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+    },
+    {
+     "ad": "SecurityWeek (Cisco)",
+     "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
     }
    ],
    "bulundu": "2026-12-10T06:11:00Z"
@@ -73,7 +118,7 @@
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari/4153610",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-09",
-   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, ASP.NET uygulamalarını etkileyen kritik uzaktan kod çalıştırma açığı nedeniyle ulusal tarama başlattı; kurumlardan güncellemeleri ivedilikle uygulamaları istendi.",
+   "ozet": "Siber Güvenlik Başkanlığı, ASP.NET ve IIS sunucularını etkileyen, NemesIIS adı verilen kritik açık için ulusal tarama başlattı; açık dünya genelinde 1.300'ü aşkın sunucuda istismar edildi.",
    "onem": 5,
    "tur": "acik",
    "gruplar": [
@@ -83,15 +128,30 @@
    "varliklar": [
     "Siber Güvenlik Başkanlığı",
     "Microsoft",
+    "NemesIIS",
     "CVE-2026-142748"
    ],
    "ulkeler": [
-    "TR"
+    "TR",
+    "US",
+    "GB"
    ],
    "kaynaklar": [
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari/4153610"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/nemesiis-flaw-under-attack/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
     }
    ],
    "bulundu": "2026-12-10T06:11:00Z"
@@ -1389,8 +1449,8 @@
   {
    "id": "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
    "baslik": "İçişleri Bakanlığı açıkladı! Siber suç operasyonlarında 5 günde 221 şüpheli yakalandı",
-   "link": "https://www.haberturk.com/gundem/son-dakika-haberler-icisleri-bakanligi-acikladi-siber-suc-operasyonlarinda-5-gunde-221-supheli-yakalandi-3932927",
-   "kaynak": "Habertürk",
+   "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-operasyonlarinda-94-supheli-tutuklandi/4150185",
+   "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-07",
    "ozet": "İçişleri Bakanlığı, 17 il merkezli siber suç operasyonlarında son beş günde 221 şüphelinin yakalandığını ve bunlardan 94'ünün tutuklandığını açıkladı.",
    "onem": 5,
@@ -1407,6 +1467,10 @@
    ],
    "kaynaklar": [
     {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-operasyonlarinda-94-supheli-tutuklandi/4150185"
+    },
+    {
      "ad": "Habertürk",
      "link": "https://www.haberturk.com/gundem/son-dakika-haberler-icisleri-bakanligi-acikladi-siber-suc-operasyonlarinda-5-gunde-221-supheli-yakalandi-3932927"
     },
@@ -1417,10 +1481,6 @@
     {
      "ad": "Karar",
      "link": "https://www.karar.com/guncel-haberler/icisleri-bakanligi-siber-suc-operasyonlarinda-5-gunde-221-supheli-2088556"
-    },
-    {
-     "ad": "Sondakika.com",
-     "link": "https://www.sondakika.com/guncel/haber-icisleri-bakanligi-17-ilde-5-gunde-yapilan-siber-o-20499155/"
     }
    ],
    "bulundu": "2026-12-07T10:24:00Z"
