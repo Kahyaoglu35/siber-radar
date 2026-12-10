@@ -2,19 +2,45 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-10T12:23:00Z",
-  "sonDurum": "20 arama, 4 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-10T14:25:00Z",
+  "sonDurum": "22 arama, 1 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-10T12:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, yatırım, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan ya da milyonlarca müşterinin kişisel verilerinin ele geçirilmesine yol açan saldırılar ile güvenlik duvarı, uzaktan erişim, e-posta ve ağ yönetimi ürünlerindeki açıkların aktif olarak istismar edilmesi öne çıkmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin ve ağ güvenliği cihazlarının envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
+  "guncellendi": "2026-12-10T14:24:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu hizmetlerini ve finans sektörünü hedef alması belirgin biçimde artmaktadır; ABD'de birçok eyalet işsizlik yardımı portallarını erişime kapatmış, Avustralya'da ise art arda yaşanan olaylar nedeniyle finans kurumları acil toplantıya çağrılmıştır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin, yazılım tedarikçileri üzerinden yürütülen saldırıların ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve müşteri hesaplarındaki olağan dışı değişiklikleri tespit eden izleme mekanizmalarının güçlendirilmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
-   "cisa-kev-alti-yeni-acik-9-aralik"
+   "texas-maryland-issizlik-siteleri-siber-olay"
   ]
  },
  "haberler": [
+  {
+   "id": "msi-uyelik-sistemi-yetkisiz-erisim-sorusturmasi",
+   "baslik": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
+   "link": "https://cybersecuritynews.com/msi-security-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-10",
+   "ozet": "Bilgisayar donanımı üreticisi MSI, üyelik hizmeti sistemine yetkisiz erişim şüphesiyle inceleme başlattı; bazı üye verilerinin etkilenmiş olabileceği belirtildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "MSI"
+   ],
+   "ulkeler": [
+    "TW"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/msi-security-breach/"
+    }
+   ],
+   "bulundu": "2026-12-10T14:22:00Z"
+  },
   {
    "id": "palo-alto-pan-os-istismar-girisimleri-guvenlik-duvari",
    "baslik": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls",
@@ -150,15 +176,17 @@
    "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
    "kaynak": "BleepingComputer",
    "tarih": "",
-   "ozet": "ABD'nin Texas ve Maryland eyaletleri, işsizlik yardımı başvuru sitelerinin erişilemez hâle gelmesinin ardından siber olay yaşandığını doğruladı.",
-   "onem": 2,
+   "ozet": "Yapay zekâ bağlantılı saldırılar, ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; aralarında Texas ve Maryland'in de bulunduğu en az yedi eyalet başvuru portallarını erişime kapattı.",
+   "onem": 3,
    "tur": "saldiri",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
     "Texas",
-    "Maryland"
+    "Maryland",
+    "ABD Çalışma Bakanlığı"
    ],
    "ulkeler": [
     "US"
@@ -167,6 +195,14 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    },
+    {
+     "ad": "SecurityWeek (AP)",
+     "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+    },
+    {
+     "ad": "US News",
+     "link": "https://www.usnews.com/news/us/articles/2026-12-09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack"
     }
    ],
    "bulundu": "2026-12-10T10:20:00Z"
@@ -206,14 +242,17 @@
    "link": "https://www.aa.com.tr/tr/dunya/avustralyanin-en-buyuk-bankalarindan-birinin-cevrim-ici-hizmetleri-siber-saldiri-nedeniyle-kesintiye-ugradi/4153552",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-09",
-   "ozet": "Avustralya'nın en büyük bankalarından birinin çevrim içi hizmetleri, siber saldırı sonucunda kesintiye uğradı.",
+   "ozet": "National Australia Bank'ın çevrim içi hizmetleri siber saldırıyla kesintiye uğradı; art arda yaşanan olayların ardından düzenleyiciler, finans kurumlarını Avustralya Sinyal Müdürlüğüyle acil siber risk toplantısına çağırdı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "Avustralya"
+    "National Australia Bank",
+    "ASD",
+    "ASIC",
+    "APRA"
    ],
    "ulkeler": [
     "AU"
@@ -222,6 +261,14 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/avustralyanin-en-buyuk-bankalarindan-birinin-cevrim-ici-hizmetleri-siber-saldiri-nedeniyle-kesintiye-ugradi/4153552"
+    },
+    {
+     "ad": "ABC News",
+     "link": "https://abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+    },
+    {
+     "ad": "SRN News",
+     "link": "https://srnnews.com/national-australia-bank-says-cyberattack-disrupts-banking-services/"
     }
    ],
    "bulundu": "2026-12-10T06:11:00Z"
@@ -1187,7 +1234,7 @@
    "link": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
    "kaynak": "Cyber Security News",
    "tarih": "",
-   "ozet": "İki farklı hacker grubu Nestlé'nin sistemlerine sızdığını iddia etti; Emperador grubu 80 milyon dolar fidye talep ederken Nestlé olası siber saldırıyla ilgili inceleme başlattı.",
+   "ozet": "Nestlé, iki hacker grubunun sızma iddiasının ardından saldırganların çalışan ve tüketici verilerine eriştiğini doğruladı; Emperador grubu 80 milyon dolar fidye talep etmişti.",
    "onem": 3,
    "tur": "fidye",
    "gruplar": [
@@ -1363,7 +1410,7 @@
    "link": "https://x.com/AikidoSecurity/status/2129867471049949671",
    "kaynak": "Aikido Security (X)",
    "tarih": "",
-   "ozet": "HashiCorp'un GitHub ortamındaki ihlalde yazılım yayımlama anahtarları ele geçirildi; şirket, HCP Terraform bulut hizmetine de sızıldığını doğrulayarak hizmetleri askıya aldı.",
+   "ozet": "HashiCorp'un GitHub ortamındaki ihlalde yazılım yayımlama anahtarları ele geçirildi; şirket, HCP Terraform bulut hizmetinde yetkisiz erişim tespit ederek hizmeti askıya aldı ve anahtarlarını yeniliyor.",
    "onem": 3,
    "tur": "sizinti",
    "gruplar": [
