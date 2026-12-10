@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-10T08:21:00Z",
-  "sonDurum": "18 arama, 1 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-10T10:23:00Z",
+  "sonDurum": "22 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-10T08:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan saldırılar ile e-posta ve ağ güvenliği ürünlerindeki açıkların aktif olarak istismar edilmesi öne çıkmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
+  "guncellendi": "2026-12-10T10:21:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Cumhurbaşkanlığı Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde binden fazla sistemde fiilen istismar edilmesi, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsamı artmakta; bankacılık, yatırım, enerji, sigorta ve sağlık gibi sektörlerde hizmetleri kesintiye uğratan ya da milyonlarca müşterinin kişisel verilerinin ele geçirilmesine yol açan saldırılar ile e-posta ve ağ güvenliği ürünlerindeki açıkların aktif olarak istismar edilmesi öne çıkmaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve yapay zekâ araçlarının saldırganlarca daha yaygın kullanılmasının sürmesi beklenmektedir; bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlerin envanterinin çıkarılarak kritik güncellemelerin aynı gün içinde uygulanması, kullanılan yazılım ve hizmet sağlayıcılarının güvenlik olaylarının düzenli olarak takip edilmesi ve iş sürekliliği planlarının uzun süreli kesinti senaryolarına göre sınanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "icisleri-17-ilde-5-gunde-221-siber-suc-supheli",
@@ -15,6 +15,59 @@
   ]
  },
  "haberler": [
+  {
+   "id": "hargreaves-lansdown-siber-saldiri-2-milyon-musteri",
+   "baslik": "İngiliz yatırım platformu Hargreaves Lansdown'a yönelik siber saldırıda müşteri bilgileri çalındı",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiliz-yatirim-platformu-hargreaves-lansdowna-yonelik-siber-saldirida-musteri-bilgileri-calindi-/4153986",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-10",
+   "ozet": "İngiltere'nin en büyük bireysel yatırım platformu Hargreaves Lansdown, siber saldırıda 2 milyonu aşkın müşterinin kimlik ve iletişim bilgilerinin ele geçirildiğini doğruladı; yatırımların güvende olduğunu açıkladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Hargreaves Lansdown"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/ingiliz-yatirim-platformu-hargreaves-lansdowna-yonelik-siber-saldirida-musteri-bilgileri-calindi-/4153986"
+    }
+   ],
+   "bulundu": "2026-12-10T10:20:00Z"
+  },
+  {
+   "id": "texas-maryland-issizlik-siteleri-siber-olay",
+   "baslik": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "ABD'nin Texas ve Maryland eyaletleri, işsizlik yardımı başvuru sitelerinin erişilemez hâle gelmesinin ardından siber olay yaşandığını doğruladı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Texas",
+    "Maryland"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    }
+   ],
+   "bulundu": "2026-12-10T10:20:00Z"
+  },
   {
    "id": "nginx-kimlik-dogrulamasiz-bellek-okuma-acigi",
    "baslik": "New NGINX Vulnerability Could Expose Web Server Memory to Hackers Without Login",
