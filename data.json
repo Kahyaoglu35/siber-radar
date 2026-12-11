@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-11T12:28:00Z",
-  "sonDurum": "24 arama, 2 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-11T14:24:00Z",
+  "sonDurum": "21 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-11T12:27:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi ve Kişisel Verileri Koruma Kurumunun duyurduğu, hizmet sağlayıcı kaynaklı ihlallerde yaklaşık bir milyon kişinin verisinin etkilenmesi, internete açık sistemlerin ve tedarik zincirinin kurumlar için başlıca risk alanları olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırılar hızla artmakta, kamu kurumları, finans kuruluşları ve büyük şirketler hedef alınmakta; devlet bağlantılı grupların ağ cihazlarına güncellemelerle dahi temizlenemeyen kalıcı erişim yerleştirdiği, tedarikçi hesapları üzerinden ise milyonlarca kişinin finansal verilerinin ele geçirildiği görülmektedir. Kısa vadede saldırıların insan müdahalesi gerektirmeden otomatik biçimde yürütülmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesinin sürmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, ağ ve güvenlik cihazlarının bütünlüğünün düzenli olarak denetlenmesi ve tedarikçilere tanınan erişimlerin sınırlandırılarak güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınması önerilmektedir.",
+  "guncellendi": "2026-12-11T14:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi ve Kişisel Verileri Koruma Kurumunun aralarında perakende şirketleri, bir vakıf ve bir üniversitenin de bulunduğu on iki yeni veri ihlalini duyurması, internete açık sistemlerin ve hizmet sağlayıcıların kurumlar için başlıca risk alanları olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırılar hızla artmakta; devlet bağlantılı grupların ağ cihazlarına güncellemelerle dahi temizlenemeyen kalıcı erişim yerleştirdiği, yazılım geliştirme platformları ve tedarikçiler üzerinden çok sayıda kurumun verisinin ele geçirildiği görülmekte, buna karşılık büyük şirketlerin yalnızca küçük bir bölümünün savunmada gelişmiş yapay zekâ araçlarından yararlandığı anlaşılmaktadır. Uluslararası kolluk iş birliğiyle bir fidye yazılımı grubunun altyapısının çökertilmesi olumlu bir gelişme olmakla birlikte, kısa vadede saldırıların insan müdahalesi gerektirmeden otomatik biçimde yürütülmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesinin sürmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, ağ ve güvenlik cihazlarının bütünlüğünün düzenli olarak denetlenmesi ve tedarikçilere tanınan erişimlerin sınırlandırılarak güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınması önerilmektedir.",
   "one": [
    "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
@@ -15,6 +15,92 @@
   ]
  },
  "haberler": [
+  {
+   "id": "chaos-fidye-yazilimi-altyapisi-cokertildi-dort-gozalti",
+   "baslik": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-11",
+   "ozet": "Almanya ve Ukrayna'nın ortak operasyonunda Chaos fidye yazılımı grubunun sunucuları ve sızıntı siteleri ele geçirildi, dört şüpheli gözaltına alındı; grubun dünya genelinde 670'ten fazla kurbanı bulunuyor.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Chaos",
+    "Almanya",
+    "Ukrayna",
+    "LKA Niedersachsen"
+   ],
+   "ulkeler": [
+    "DE",
+    "UA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+    }
+   ],
+   "bulundu": "2026-12-11T14:21:00Z"
+  },
+  {
+   "id": "github-mayis-saldirisi-kurumsal-musteri-verisi-calindi",
+   "baslik": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-11",
+   "ozet": "GitHub, mayıs ayındaki tedarik zinciri saldırısında kopyalanan iç depolarda kurumsal müşterilere ait hesap yönetimi kayıtları ve iletişim bilgilerinin bulunduğunu doğruladı; TeamPCP grubu verileri satışa çıkardı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "GitHub",
+    "TeamPCP"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    }
+   ],
+   "bulundu": "2026-12-11T14:21:00Z"
+  },
+  {
+   "id": "buyuk-sirketlerin-onda-biri-siber-savunmada-ileri-yz",
+   "baslik": "Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears, survey shows",
+   "link": "https://x.com/ReutersAsia/status/2130988471619555665",
+   "kaynak": "Reuters Asia (X)",
+   "tarih": "2026-12-10",
+   "ozet": "Reuters'ın aktardığı bir ankete göre, siber saldırı kaygılarına rağmen büyük şirketlerin yalnızca onda biri siber savunmada en gelişmiş yapay zekâ modellerinden yararlanıyor.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Reuters"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Reuters Asia (X)",
+     "link": "https://x.com/ReutersAsia/status/2130988471619555665"
+    },
+    {
+     "ad": "The Straits Times (X)",
+     "link": "https://x.com/straits_times/status/2130970180301865466"
+    }
+   ],
+   "bulundu": "2026-12-11T14:21:00Z"
+  },
   {
    "id": "intel-etherscape-ag-karti-sanal-makine-kacisi",
    "baslik": "Intel's Etherscape Attack Turns Network Cards Into a VM Escape Route",
@@ -189,7 +275,7 @@
    "link": "https://shiftdelete.net/en/deichmann-data-breach-turkey-kvkk-lg-mediamarkt-volt-lines",
    "kaynak": "ShiftDelete.Net",
    "tarih": "2026-12-10",
-   "ozet": "KVKK, Deichmann'ın 841 bin, MediaMarkt Türkiye'nin 86 bin ve Volt Lines'ın 21 bin kişiyi etkileyen veri ihlali bildirimlerini yayımladı; ihlaller üçüncü taraf hizmet sağlayıcılar üzerinden gerçekleşti.",
+   "ozet": "KVKK, aralarında Deichmann, MediaMarkt Türkiye, Volt Lines, Diyanet Vakfı ve bir üniversitenin bulunduğu 12 yeni veri ihlali bildirimini yayımladı; ihlallerin bir kısmı üçüncü taraf hizmet sağlayıcılardan kaynaklandı.",
    "onem": 5,
    "tur": "sizinti",
    "gruplar": [
@@ -201,7 +287,7 @@
     "Deichmann",
     "MediaMarkt Türkiye",
     "Volt Lines",
-    "LG Electronics"
+    "Diyanet Vakfı"
    ],
    "ulkeler": [
     "TR"
@@ -210,6 +296,14 @@
     {
      "ad": "ShiftDelete.Net",
      "link": "https://shiftdelete.net/en/deichmann-data-breach-turkey-kvkk-lg-mediamarkt-volt-lines"
+    },
+    {
+     "ad": "Memurlar.Net",
+     "link": "https://www.memurlar.net/haber/1186775/kvkk-12-yeni-veri-ihlalini-duyurdu-listede-diyanet-vakfi-da-var.html"
+    },
+    {
+     "ad": "Habermeydan",
+     "link": "https://www.habermeydan.com/gundem/kvkk-12-yeni-veri-ihlalini-duyurdu-listede-diyanet-vakfi-ve-universite-de-var-h233028/"
     }
    ],
    "bulundu": "2026-12-11T08:22:00Z"
@@ -4485,103 +4579,6 @@
     }
    ],
    "bulundu": "2026-12-03T13:15:00Z"
-  },
-  {
-   "id": "mit-siber-casusluk-agi",
-   "baslik": "Turkey arrests two people and dismantles a cyber-espionage network against public agencies",
-   "link": "https://www.democrata.es/en/international/turkey-arrests-two-people-and-dismantles-a-cyber-espionage-network-against-public-agencies/",
-   "kaynak": "Demócrata",
-   "tarih": "2026-11-26",
-   "ozet": "MİT, Ankara ve İstanbul'da kamu kurumları, savunma sanayii şirketleri ve diplomatik misyonların kablosuz ağlarını haritalandıran, yabancı istihbarat adına çalışan iki şüpheliyi yakaladı; şüpheliler tutuklandı.",
-   "onem": 5,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "MİT"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Demócrata",
-     "link": "https://www.democrata.es/en/international/turkey-arrests-two-people-and-dismantles-a-cyber-espionage-network-against-public-agencies/"
-    },
-    {
-     "ad": "Milliyet",
-     "link": "https://www.milliyet.com.tr/7708341"
-    },
-    {
-     "ad": "TRT World",
-     "link": "https://www.trtworld.com/article/7ad569383eb4"
-    },
-    {
-     "ad": "NTV",
-     "link": "https://www.ntv.com.tr/turkiye/mitten-film-gibi-casusluga-operasyon-kablosuz-aglari-hedef-aldilar-1752684"
-    }
-   ],
-   "bulundu": "2026-12-03T13:14:50Z"
-  },
-  {
-   "id": "tr-yz-caginda-siber-savunma-raporu",
-   "baslik": "Report warns Türkiye to boost cyber defenses in AI era",
-   "link": "https://urgent.news/2026/12/01/report-warns-turkiye-to-boost-cyber-defenses-in-ai-era",
-   "kaynak": "Daily Sabah / urgent.news",
-   "tarih": "2026-12-01",
-   "ozet": "Avrupa'daki saldırıların ardından yayımlanan bir rapor, Türkiye'nin yapay zeka çağında siber savunmasını güçlendirmesi gerektiğini vurguluyor.",
-   "onem": 4,
-   "tur": "rapor",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "urgent.news",
-     "link": "https://urgent.news/2026/12/01/report-warns-turkiye-to-boost-cyber-defenses-in-ai-era"
-    },
-    {
-     "ad": "Daily Sabah",
-     "link": "https://www.dailysabah.com/politics/report-warns-turkiye-to-boost-cyber-defenses-in-ai-era/news"
-    }
-   ],
-   "bulundu": "2026-12-03T13:14:40Z"
-  },
-  {
-   "id": "mia-yz-siber-raporu",
-   "baslik": "Milli İstihbarat Akademisi raporu: Yapay zeka siber saldırıların etkisini artırıyor",
-   "link": "https://www.haberturk.com/milli-istihbarat-akademisi-raporu-yapay-zeka-siber-saldirilarin-etkisini-artiriyor-3879849",
-   "kaynak": "Habertürk",
-   "tarih": "",
-   "ozet": "MİA'nın 'Yapay Zeka Çağında Siber Güvenlik ve Türkiye'nin Stratejik Öncelikleri' raporu, yerli siber güvenlik ve yapay zeka ekosisteminin desteklenmesini öneriyor.",
-   "onem": 4,
-   "tur": "rapor",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Milli İstihbarat Akademisi"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "link": "https://www.haberturk.com/milli-istihbarat-akademisi-raporu-yapay-zeka-siber-saldirilarin-etkisini-artiriyor-3879849"
-    }
-   ],
-   "bulundu": "2026-12-03T13:14:30Z"
   }
  ]
 }
