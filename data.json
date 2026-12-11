@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-11T10:24:00Z",
-  "sonDurum": "20 arama, 3 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-11T12:28:00Z",
+  "sonDurum": "24 arama, 2 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-11T10:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi ve Kişisel Verileri Koruma Kurumunun duyurduğu, hizmet sağlayıcı kaynaklı ihlallerde yaklaşık bir milyon kişinin verisinin etkilenmesi, internete açık sistemlerin ve tedarik zincirinin kurumlar için başlıca risk alanları olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırılar hızla artmakta, kamu kurumları, merkez bankaları ve büyük şirketler hedef alınmakta; devlet bağlantılı grupların ağ cihazlarına güncellemelerle dahi temizlenemeyen kalıcı erişim yerleştirdiği de görülmektedir. Kısa vadede saldırıların insan müdahalesi gerektirmeden otomatik biçimde yürütülmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesinin sürmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, ağ ve güvenlik cihazlarının bütünlüğünün düzenli olarak denetlenmesi ve kişisel veri işleyen tedarikçilerin güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınması önerilmektedir.",
+  "guncellendi": "2026-12-11T12:27:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi ve Kişisel Verileri Koruma Kurumunun duyurduğu, hizmet sağlayıcı kaynaklı ihlallerde yaklaşık bir milyon kişinin verisinin etkilenmesi, internete açık sistemlerin ve tedarik zincirinin kurumlar için başlıca risk alanları olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırılar hızla artmakta, kamu kurumları, finans kuruluşları ve büyük şirketler hedef alınmakta; devlet bağlantılı grupların ağ cihazlarına güncellemelerle dahi temizlenemeyen kalıcı erişim yerleştirdiği, tedarikçi hesapları üzerinden ise milyonlarca kişinin finansal verilerinin ele geçirildiği görülmektedir. Kısa vadede saldırıların insan müdahalesi gerektirmeden otomatik biçimde yürütülmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesinin sürmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, ağ ve güvenlik cihazlarının bütünlüğünün düzenli olarak denetlenmesi ve tedarikçilere tanınan erişimlerin sınırlandırılarak güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınması önerilmektedir.",
   "one": [
    "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
@@ -15,6 +15,58 @@
   ]
  },
  "haberler": [
+  {
+   "id": "intel-etherscape-ag-karti-sanal-makine-kacisi",
+   "baslik": "Intel's Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-11",
+   "ozet": "Araştırmacılar, Intel ağ kartlarını hedef alan Etherscape adlı saldırı tekniğinin sanal makinelerden ana sisteme kaçışa imkân tanıyabildiğini ortaya koydu.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Intel",
+    "Etherscape"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
+    }
+   ],
+   "bulundu": "2026-12-11T12:24:00Z"
+  },
+  {
+   "id": "avant-veri-ihlali-11-milyon-kisi",
+   "baslik": "Avant Data Breach Impacts Close to 11 Million People",
+   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-11",
+   "ozet": "ABD'li çevrim içi kredi şirketi Avant, bir tedarikçinin kimlik bilgileriyle gerçekleştirilen sızma sonucunda yaklaşık 11 milyon kişinin kimlik ve banka bilgilerinin ele geçirildiğini açıkladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Avant",
+    "N0n"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+    }
+   ],
+   "bulundu": "2026-12-11T12:24:00Z"
+  },
   {
    "id": "fbi-is-basvuru-portali-ihlali-100-bin-kisi",
    "baslik": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
@@ -49,17 +101,17 @@
    "link": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
    "kaynak": "Cyber Security News",
    "tarih": "2026-12-11",
-   "ozet": "Google ve Mandiant, Çin bağlantılı olduğu değerlendirilen bir casusluk grubunun Citrix NetScaler cihazlarına yeniden başlatma ve güncellemelere dayanıklı bir önyükleme zararlısı yerleştirdiğini, telekom ve havacılık kuruluşlarını hedef aldığını bildirdi.",
-   "onem": 3,
+   "ozet": "Google ve Mandiant'a göre Çin bağlantılı Plume Castle grubu, Citrix NetScaler cihazlarına kalıcı önyükleme zararlısı yerleştirdi; grup ayrıca bir SharePoint açığını, yama yayımlanmadan iki ay önce istismar etti.",
+   "onem": 4,
    "tur": "operasyon",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
     "Citrix NetScaler",
-    "FLASHHILL",
+    "SharePoint",
     "PLUME CASTLE",
-    "Mandiant",
+    "CVE-2026-56164",
     "Çin"
    ],
    "ulkeler": [
@@ -70,6 +122,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
     }
    ],
    "bulundu": "2026-12-11T10:19:00Z"
@@ -273,7 +329,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu/4155017",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-10",
-   "ozet": "NBC News kaynaklarına göre ABD Siber Komutanlığının kurum içi faaliyetlerde kullanılan iki ağı siber saldırıya uğradı; saldırının etkisi ve faili henüz bilinmiyor.",
+   "ozet": "NBC News'e göre yabancı bir hasım ABD Siber Komutanlığının iki ağına sızdı; bir tedarikçinin kaynak kodunda değişiklik bildirmesi üzerine Pentagon, yazılım geliştirme ortamlarını 4 Aralık'tan itibaren çevrim dışı bıraktı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -295,6 +351,10 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+    },
+    {
+     "ad": "Tech Times",
+     "link": "https://www.techtimes.com/articles/332488/20261211/cyber-command-hack-nbc-says-pentagon-took-software-offline-after-vendor-reported-code-tampering.htm"
     }
    ],
    "bulundu": "2026-12-11T06:20:00Z"
@@ -388,8 +448,8 @@
    "link": "https://x.com/The_Cyber_News/status/2130909124590506018",
    "kaynak": "Cyber Security News (X)",
    "tarih": "2026-12-10",
-   "ozet": "Palo Alto Networks, güvenlik duvarı işletim sistemi PAN-OS'taki yüksek önem dereceli bir açığa yönelik istismar girişimleri gözlemlediğini; açığın cihazların yeniden başlamasına yol açabildiğini bildirdi.",
-   "onem": 3,
+   "ozet": "Palo Alto Networks, PAN-OS'un SAML kimlik doğrulamasındaki açığa yönelik istismar girişimleri gözlemledi; açık hizmet kesintisine ve iç sistemlere yetkisiz isteklere yol açabiliyor, CISA da açığı aktif istismar kataloğuna ekledi.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
     "siber"
@@ -408,6 +468,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
     }
    ],
    "bulundu": "2026-12-10T12:20:00Z"
@@ -1591,7 +1655,7 @@
    "link": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
    "kaynak": "Cyber Security News",
    "tarih": "",
-   "ozet": "Nestlé, iki hacker grubunun sızma iddiasının ardından saldırganların çalışan ve tüketici verilerine eriştiğini doğruladı; Emperador grubu 80 milyon dolar fidye talep etmişti.",
+   "ozet": "Nestlé, iki hacker grubunun yaklaşık bir milyon kaydı çaldığını iddia ettiği saldırıda çalışan, tüketici ve iş ortağı verilerine erişildiğini doğruladı; Emperador grubu 80 milyon dolar fidye talep etmişti.",
    "onem": 3,
    "tur": "fidye",
    "gruplar": [
@@ -4518,85 +4582,6 @@
     }
    ],
    "bulundu": "2026-12-03T13:14:30Z"
-  },
-  {
-   "id": "yz-destekli-saldiri-yuzde-56",
-   "baslik": "Yapay zeka destekli siber saldırılar 2026'da küresel çapta yüzde 56 arttı",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-destekli-siber-saldirilar-2026da-kuresel-capta-yuzde-56-artti/4146265",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-03",
-   "ozet": "Kötü amaçlı YZ destekli saldırılar bu yıl %56 artarken veri ihlallerinin ortalama maliyeti 4,99 milyon dolarla rekor kırdı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Cobalt",
-    "ENISA"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-destekli-siber-saldirilar-2026da-kuresel-capta-yuzde-56-artti/4146265"
-    },
-    {
-     "ad": "Ekonomist",
-     "link": "https://www.ekonomist.com.tr/teknoloji/2026-siber-guvenlik-tablosu-yapay-zeka-saldirilari-yuzde-56-artti-81573"
-    },
-    {
-     "ad": "Havadis",
-     "link": "https://www.havadiskibris.com/yapay-zeka-destekli-siber-saldirilar-2026da-kuresel-capta-yuzde-56-artti/"
-    }
-   ],
-   "bulundu": "2026-12-03T13:14:20Z"
-  },
-  {
-   "id": "yz-sifreleme-uyarisi",
-   "baslik": "Teknoloji devlerinden kritik uyarı: Şifreleme sistemlerinizi hemen güncelleyin",
-   "link": "https://www.megabayt.com/teknoloji/teknoloji-devlerinden-kritik-uyari-sifreleme-sistemlerinizi-hemen-guncelleyin/104579",
-   "kaynak": "Megabayt",
-   "tarih": "2026-12-03",
-   "ozet": "NSA'nın kuantum sonrası şifrelemeye acil geçiş çağrısını teknoloji devleri destekledi; Chrome, P-256 sertifika anahtarlarına güvenmeyecek. NSA'nın OpenAI ve Anthropic'ten şifreleme araştırmalarını duraklatmalarını istediği bildirildi.",
-   "onem": 4,
-   "tur": "yz",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "NSA",
-    "OpenAI",
-    "Anthropic",
-    "Google",
-    "Microsoft"
-   ],
-   "ulkeler": [
-    "US",
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Megabayt",
-     "link": "https://www.megabayt.com/teknoloji/teknoloji-devlerinden-kritik-uyari-sifreleme-sistemlerinizi-hemen-guncelleyin/104579"
-    },
-    {
-     "ad": "Euronews Türkçe",
-     "link": "https://tr.euronews.com/2026/12/03/teknoloji-devlerinin-acil-sifreleme-uyarisi-ne-anlama-geliyor-ve-turkiye-ne-yapacak"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
-    },
-    {
-     "ad": "BNN Bloomberg",
-     "link": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
-    }
-   ],
-   "bulundu": "2026-12-03T13:14:10Z"
   }
  ]
 }
