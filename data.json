@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-11T08:27:00Z",
+  "sonTarama": "2026-12-11T10:24:00Z",
   "sonDurum": "20 arama, 3 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-11T08:25:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi internete açık kurumsal sistemlerin doğrudan risk altında olduğunu gösterirken Kişisel Verileri Koruma Kurumunun yayımladığı yeni ihlal bildirimleri, perakende ve hizmet şirketlerinde yaklaşık bir milyon kişinin verisinin hizmet sağlayıcılar üzerinden sızdırıldığını ortaya koymaktadır; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların sayısı hızla artmakta; kamu hizmetleri, askerî ağlar, merkez bankaları ve büyük şirketler bu saldırıların başlıca hedefleri arasında yer almaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve tedarikçi kaynaklı veri ihlallerinin sürmesi beklenmekte olup bu durumun kurumlar için hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, kişisel veri işleyen tedarikçilerin güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınarak düzenli olarak denetlenmesi ve olay müdahale süreçlerinin otomatik uyarı mekanizmalarıyla hızlandırılması önerilmektedir.",
+  "guncellendi": "2026-12-11T10:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi ve Kişisel Verileri Koruma Kurumunun duyurduğu, hizmet sağlayıcı kaynaklı ihlallerde yaklaşık bir milyon kişinin verisinin etkilenmesi, internete açık sistemlerin ve tedarik zincirinin kurumlar için başlıca risk alanları olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırılar hızla artmakta, kamu kurumları, merkez bankaları ve büyük şirketler hedef alınmakta; devlet bağlantılı grupların ağ cihazlarına güncellemelerle dahi temizlenemeyen kalıcı erişim yerleştirdiği de görülmektedir. Kısa vadede saldırıların insan müdahalesi gerektirmeden otomatik biçimde yürütülmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesinin sürmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, ağ ve güvenlik cihazlarının bütünlüğünün düzenli olarak denetlenmesi ve kişisel veri işleyen tedarikçilerin güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınması önerilmektedir.",
   "one": [
    "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
@@ -15,6 +15,92 @@
   ]
  },
  "haberler": [
+  {
+   "id": "fbi-is-basvuru-portali-ihlali-100-bin-kisi",
+   "baslik": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-11",
+   "ozet": "Eylül ayında ShinyHunters grubunun üstlendiği FBI iş başvuru portalı saldırısında Beyaz Saray personeli ve federal yargıçlar dâhil en az 100 bin kişinin kişisel verilerinin ele geçirildiği açıklandı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "FBI",
+    "ShinyHunters",
+    "ABD Kongresi"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
+    }
+   ],
+   "bulundu": "2026-12-11T10:19:00Z"
+  },
+  {
+   "id": "citrix-netscaler-flashhill-bootkit-cin-baglantili",
+   "baslik": "Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates",
+   "link": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-11",
+   "ozet": "Google ve Mandiant, Çin bağlantılı olduğu değerlendirilen bir casusluk grubunun Citrix NetScaler cihazlarına yeniden başlatma ve güncellemelere dayanıklı bir önyükleme zararlısı yerleştirdiğini, telekom ve havacılık kuruluşlarını hedef aldığını bildirdi.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Citrix NetScaler",
+    "FLASHHILL",
+    "PLUME CASTLE",
+    "Mandiant",
+    "Çin"
+   ],
+   "ulkeler": [
+    "US",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/"
+    }
+   ],
+   "bulundu": "2026-12-11T10:19:00Z"
+  },
+  {
+   "id": "kaspersky-insan-mudahalesiz-yz-saldirisi-uyarisi",
+   "baslik": "Kaspersky'den \"insan müdahalesiz yapay zeka saldırısı\" uyarısı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kasperskyden-insan-mudahalesiz-yapay-zeka-saldirisi-uyarisi/4155403",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-11",
+   "ozet": "Kaspersky'nin kurucusu Eugene Kaspersky, saldırganların yapay zekâyı insan müdahalesi olmadan tam otomatik saldırılarda kullanacağı ve yapay zekânın kendisinin de saldırı hedefi hâline geleceği uyarısında bulundu.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Kaspersky",
+    "Eugene Kaspersky",
+    "GITEX Global"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kasperskyden-insan-mudahalesiz-yapay-zeka-saldirisi-uyarisi/4155403"
+    }
+   ],
+   "bulundu": "2026-12-11T10:19:00Z"
+  },
   {
    "id": "yeni-zelanda-merkez-bankasi-siber-tehdit-site-kapatildi",
    "baslik": "Yeni Zelanda Merkez Bankası \"siber tehdit\" nedeniyle internet sitesini erişime kapattı",
@@ -135,6 +221,10 @@
     {
      "ad": "Thurrott",
      "link": "https://www.thurrott.com/windows/344755/microsoft-releases-emergency-windows-updates-to-fix-actively-exploited-iis-vulnerability"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
     }
    ],
    "bulundu": "2026-12-11T06:20:00Z"
@@ -2480,7 +2570,7 @@
    "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
    "kaynak": "Security Affairs",
    "tarih": "",
-   "ozet": "Yunanistan, kamu bilgi sistemlerine yönelik siber saldırının ardından vergi portalını erişime kapattı ve vatandaşlara şifrelerini değiştirmelerini tavsiye etti; mükellef verilerinin etkilenip etkilenmediği araştırılıyor.",
+   "ozet": "Yunanistan, kamu sistemlerine yönelik siber saldırının ardından vergi portalını erişime kapattı; vatandaşların dijital hizmet şifrelerini artık altı ayda bir değiştirmeleri gerekecek.",
    "onem": 2,
    "tur": "saldiri",
    "gruplar": [
@@ -2505,6 +2595,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-enformasyon-sistemlerine-yonelik-siber-saldiri-nedeniyle-vatandaslara-sifre-degistirme-tavsiyesi/4150241"
+    },
+    {
+     "ad": "Anadolu Ajansı (şifre kuralı)",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yunanistanda-vatandaslar-siber-saldirilara-karsi-dijital-hizmet-sifrelerini-6-ayda-bir-degistirecek/4154668"
     }
    ],
    "bulundu": "2026-12-06T06:22:00Z"
@@ -4503,87 +4597,6 @@
     }
    ],
    "bulundu": "2026-12-03T13:14:10Z"
-  },
-  {
-   "id": "ab-komisyonu-siber-supheli",
-   "baslik": "Avrupa Birliği Komisyonu'nda siber saldırı şüphesi: İç sistemlere erişim durdu",
-   "link": "https://www.nethaber.com.tr/haber/avrupa-birligi-komisyonunda-siber-saldiri-suphesi-ic-sistemlere-erisim-durdu-1060303",
-   "kaynak": "Net Haber",
-   "tarih": "2026-12-03",
-   "ozet": "AB Komisyonu'nun VPN hizmeti devre dışı kaldı, Brüksel'deki binlerce çalışan iç sistemlere erişemedi; saldırı ihtimali inceleniyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Avrupa Komisyonu"
-   ],
-   "ulkeler": [
-    "BE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Net Haber",
-     "link": "https://www.nethaber.com.tr/haber/avrupa-birligi-komisyonunda-siber-saldiri-suphesi-ic-sistemlere-erisim-durdu-1060303"
-    }
-   ],
-   "bulundu": "2026-12-03T13:14:00Z"
-  },
-  {
-   "id": "siber-guvenlik-kanunu-cezalar",
-   "baslik": "Siber Güvenlik Kanunu kapsamındaki cezalar 2027'de 160 milyon TL'yi aşacak",
-   "link": "https://siberhavadis.com/",
-   "kaynak": "Siber Havadis",
-   "tarih": "2026-12-01",
-   "ozet": "Türkiye'deki Siber Güvenlik Kanunu'na göre verilen idari para cezalarının üst sınırı yeniden değerleme ile 2027'de 160 milyon TL'yi geçecek.",
-   "onem": 3,
-   "tur": "mevzuat",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Siber Güvenlik Kanunu"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Siber Havadis",
-     "link": "https://siberhavadis.com/"
-    }
-   ],
-   "bulundu": "2026-12-03T13:13:50Z"
-  },
-  {
-   "id": "tr-dijital-egemenlik-stratejisi",
-   "baslik": "Türkiye unveils digital sovereignty strategy amid cyber threats",
-   "link": "https://www.dailysabah.com/business/tech/turkiye-unveils-digital-sovereignty-strategy-amid-cyber-threats/amp",
-   "kaynak": "Daily Sabah",
-   "tarih": "2026-10-28",
-   "ozet": "Siber Güvenlik Kurulu toplantısında, dışa bağımlılığı azaltmayı ve kritik altyapıyı korumayı hedefleyen dijital egemenlik stratejisi açıklandı; YZ riskleri de ele alındı.",
-   "onem": 4,
-   "tur": "mevzuat",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Siber Güvenlik Kurulu"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Daily Sabah",
-     "link": "https://www.dailysabah.com/business/tech/turkiye-unveils-digital-sovereignty-strategy-amid-cyber-threats/amp"
-    }
-   ],
-   "bulundu": "2026-12-03T13:13:40Z"
   }
  ]
 }
