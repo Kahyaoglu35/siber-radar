@@ -2,19 +2,109 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-11T06:25:00Z",
-  "sonDurum": "25 arama, 5 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-11T08:27:00Z",
+  "sonDurum": "19 arama, 3 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-11T06:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde iki binden fazla sistemde fiilen istismar edilmesi ve aynı yazılım ailesinde acil güncelleme gerektiren yeni bir açığın ortaya çıkması, internete açık kurumsal sistemlerin doğrudan risk altında olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların sayısının son aylarda katlanarak arttığı bildirilmekte; kamu hizmetleri, askerî ağlar ve büyük şirketler bu saldırıların başlıca hedefleri arasında yer almaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve saldırıların otomatik araçlarla hızlanmasının sürmesi beklenmekte olup bu durumun kurumlar için hizmet sürekliliği, itibar ve maliyet risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, olay müdahale süreçlerinin otomatik uyarı ve erişim iptali mekanizmalarıyla hızlandırılması ve yapay zekâ araçlarının kurum içindeki kullanımının yetki ve onay kurallarına bağlanması önerilmektedir.",
+  "guncellendi": "2026-12-11T08:25:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi internete açık kurumsal sistemlerin doğrudan risk altında olduğunu gösterirken Kişisel Verileri Koruma Kurumunun yayımladığı yeni ihlal bildirimleri, perakende ve hizmet şirketlerinde yaklaşık bir milyon kişinin verisinin hizmet sağlayıcılar üzerinden sızdırıldığını ortaya koymaktadır; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların sayısı hızla artmakta; kamu hizmetleri, askerî ağlar, merkez bankaları ve büyük şirketler bu saldırıların başlıca hedefleri arasında yer almaktadır. Kısa vadede yeni duyurulan açıkların saatler içinde istismar edilmesinin ve tedarikçi kaynaklı veri ihlallerinin sürmesi beklenmekte olup bu durumun kurumlar için hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, kişisel veri işleyen tedarikçilerin güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınarak düzenli olarak denetlenmesi ve olay müdahale süreçlerinin otomatik uyarı mekanizmalarıyla hızlandırılması önerilmektedir.",
   "one": [
+   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "microsoft-iis-acil-yama-aktif-istismar-cve-2026-105519",
-   "axios-yz-destekli-saldirilar-yuz-kat-artis"
+   "microsoft-iis-acil-yama-aktif-istismar-cve-2026-105519"
   ]
  },
  "haberler": [
+  {
+   "id": "yeni-zelanda-merkez-bankasi-siber-tehdit-site-kapatildi",
+   "baslik": "Yeni Zelanda Merkez Bankası \"siber tehdit\" nedeniyle internet sitesini erişime kapattı",
+   "link": "https://www.aa.com.tr/tr/dunya/yeni-zelanda-merkez-bankasi-siber-tehdit-nedeniyle-internet-sitesini-erisime-kapatti-/4155295",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-11",
+   "ozet": "Yeni Zelanda Merkez Bankası, siber tehdit nedeniyle internet sitesini geçici olarak erişime kapattı; ödeme sistemlerinin etkilenmediği belirtilirken vatandaşlara ikinci bir bankayla da ilişki kurmaları önerildi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Yeni Zelanda Merkez Bankası"
+   ],
+   "ulkeler": [
+    "NZ"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/yeni-zelanda-merkez-bankasi-siber-tehdit-nedeniyle-internet-sitesini-erisime-kapatti-/4155295"
+    }
+   ],
+   "bulundu": "2026-12-11T08:22:00Z"
+  },
+  {
+   "id": "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
+   "baslik": "Deichmann Data Breach Hits 841,059 Customers in Turkey, KVKK Says",
+   "link": "https://shiftdelete.net/en/deichmann-data-breach-turkey-kvkk-lg-mediamarkt-volt-lines",
+   "kaynak": "ShiftDelete.Net",
+   "tarih": "2026-12-10",
+   "ozet": "KVKK, Deichmann'ın 841 bin, MediaMarkt Türkiye'nin 86 bin ve Volt Lines'ın 21 bin kişiyi etkileyen veri ihlali bildirimlerini yayımladı; ihlaller üçüncü taraf hizmet sağlayıcılar üzerinden gerçekleşti.",
+   "onem": 5,
+   "tur": "sizinti",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "KVKK",
+    "Deichmann",
+    "MediaMarkt Türkiye",
+    "Volt Lines",
+    "LG Electronics"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "ShiftDelete.Net",
+     "link": "https://shiftdelete.net/en/deichmann-data-breach-turkey-kvkk-lg-mediamarkt-volt-lines"
+    }
+   ],
+   "bulundu": "2026-12-11T08:22:00Z"
+  },
+  {
+   "id": "nato-siber-savunma-harcamasi-on-kat-yz-tehditleri",
+   "baslik": "NATO cyberdefense spending rises tenfold as AI threats grow, official says",
+   "link": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/",
+   "kaynak": "Nextgov/FCW",
+   "tarih": "2026-12-02",
+   "ozet": "NATO İletişim ve Bilgi Ajansı, yapay zekâ destekli saldırıların artmasıyla ittifakın siber savunma harcamalarının yaklaşık on katına çıktığını ve kendi sistemlerinde de yapay zekâ kullandığını açıkladı.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "NATO",
+    "NCIA",
+    "AWS"
+   ],
+   "ulkeler": [
+    "BE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Nextgov/FCW",
+     "link": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/"
+    },
+    {
+     "ad": "Defense One",
+     "link": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/"
+    }
+   ],
+   "bulundu": "2026-12-11T08:22:00Z"
+  },
   {
    "id": "microsoft-iis-acil-yama-aktif-istismar-cve-2026-105519",
    "baslik": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
@@ -111,6 +201,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu/4155017"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
     }
    ],
    "bulundu": "2026-12-11T06:20:00Z"
@@ -4490,101 +4584,6 @@
     }
    ],
    "bulundu": "2026-12-03T13:13:40Z"
-  },
-  {
-   "id": "brandefense-turkiye-2026",
-   "baslik": "Brandefense Türkiye Cyber Threat Landscape Report 2026",
-   "link": "https://brandefense.io/odin-research/country-reports/turkiye-2026/",
-   "kaynak": "Brandefense",
-   "tarih": "2026-11-23",
-   "ozet": "Türkiye'yi etkileyen güvenlik açıklarını ve otel, seyahat gibi sektörlerde Ekim–Kasım 2026'da bildirilen yetkisiz erişim vakalarını derleyen tehdit raporu.",
-   "onem": 3,
-   "tur": "rapor",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Brandefense"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Brandefense",
-     "link": "https://brandefense.io/odin-research/country-reports/turkiye-2026/"
-    }
-   ],
-   "bulundu": "2026-12-03T13:13:30Z"
-  },
-  {
-   "id": "ransomware-turkiye-2026",
-   "baslik": "Ransomware attacks in Turkey: 49 confirmed incidents, 2020 to 2026",
-   "link": "https://ransomnews.com/ransomware-attacks/turkey/",
-   "kaynak": "Ransomnews",
-   "tarih": "2026-10-09",
-   "ozet": "Türkiye'de doğrulanmış fidye yazılımı saldırılarının 22'si 2026'da gerçekleşti; en çok etkilenen sektör imalat, en aktif grup LockBit.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "LockBit"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Ransomnews",
-     "link": "https://ransomnews.com/ransomware-attacks/turkey/"
-    }
-   ],
-   "bulundu": "2026-12-03T13:13:20Z"
-  },
-  {
-   "id": "kanada-yz-destekli-saldiri",
-   "baslik": "Kanada'nın askeri ihracat izni sistemine siber saldırı: Yapay zeka destekli olduğu şüpheleniliyor",
-   "link": "https://www.aa.com.tr/tr/dunya/kanadada-hukumet-aglarina-yonelik-siber-saldirilarda-en-az-125-bin-belgenin-calindigi-bildirildi/4144897",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-01",
-   "ozet": "Kanada, YZ kullanan tehdit aktörlerinin NEXCOL dahil hükümet ağlarına sızdığını açıkladı; Başbakan Carney veri çalındığını doğruladı, en az 125 bin belgenin alındığı bildirildi.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Kanada",
-    "NEXCOL",
-    "Mark Carney"
-   ],
-   "ulkeler": [
-    "CA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cybers",
-     "link": "https://cybers.com.tr/siber-guvenlik-haberleri"
-    },
-    {
-     "ad": "UPI",
-     "link": "https://www.upi.com/Top_News/World-News/2026/12/01/canada-artificial-intelligence-cyber-attack/8371796104133"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/kanadada-hukumet-aglarina-yonelik-siber-saldirilarda-en-az-125-bin-belgenin-calindigi-bildirildi/4144897"
-    },
-    {
-     "ad": "Anadolu Ajansı (Carney)",
-     "link": "https://www.aa.com.tr/tr/dunya/kanada-basbakani-carney-hukumet-aglarina-siber-saldirilarda-bazi-verilerin-ele-gecirildigini-acikladi/4144337"
-    }
-   ],
-   "bulundu": "2026-12-03T13:13:10Z"
   }
  ]
 }
