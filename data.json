@@ -2,19 +2,44 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-12T12:29:00Z",
-  "sonDurum": "24 arama, 4 yeni, 7 birleştirildi"
+  "sonTarama": "2026-12-12T14:26:00Z",
+  "sonDurum": "20 arama, 1 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-12T12:27:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının fiilen istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve birçok ilde sürdürülen dolandırıcılık operasyonları, internete açık sistemlerin, müşteri verilerinin ve mali dolandırıcılığın kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu hizmetlerini kesintiye uğrattığı, devlet bağlantılı grupların kamu kurumlarını ve su tesisleri gibi kritik altyapıları hedef aldığı, farklı sektörlerdeki büyük şirketlerde ise müşteri ve çalışan verilerinin ele geçirildiği görülmektedir. Kısa vadede saldırıların daha otomatik ve hızlı biçimde gerçekleştirilmesi ile yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, kişisel veri barındıran sistemlerde erişim yetkilerinin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
+  "guncellendi": "2026-12-12T14:24:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının yaygın biçimde istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve birçok ilde sürdürülen dolandırıcılık operasyonları, internete açık sistemlerin, müşteri verilerinin ve mali işlemlerin kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu hizmetlerini kesintiye uğrattığı, devlet bağlantılı grupların kamu kurumlarını ve kritik altyapıları hedef aldığı, Avrupa'da bir bakanlığın çevrim içi hizmetlerinin birkaç gündür kısıtlı biçimde sunulabildiği ve farklı sektörlerdeki büyük şirketlerde müşteri ve çalışan verilerinin ele geçirildiği görülmektedir. Kısa vadede saldırıların daha otomatik ve hızlı biçimde gerçekleştirilmesi ile yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, kişisel veri barındıran sistemlerde erişim yetkilerinin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
-   "texas-maryland-issizlik-siteleri-siber-olay"
+   "cekya-icisleri-bakanligi-siber-saldiri-hizmetler-durdu"
   ]
  },
  "haberler": [
+  {
+   "id": "github-hata-odulu-yz-destekli-arastirma-1-milyon",
+   "baslik": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-12",
+   "ozet": "GitHub, 2026'nın ilk on bir ayında hata ödül programı kapsamında yaklaşık 967 bin dolar ödediğini ve yapay zekâ araçları sayesinde bildirim sayısının iki katından fazla arttığını açıkladı.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "GitHub"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"
+    }
+   ],
+   "bulundu": "2026-12-12T14:22:00Z"
+  },
   {
    "id": "shadowwraith-turla-windows-arka-kapisi",
    "baslik": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
@@ -358,7 +383,7 @@
    "link": "https://www.foreks.com/haber/detay/6b1b0f0c02cc4f6e734a0d24/AA/tr/cekya-da-siber-saldiri-nedeniyle-icisleri-bakanliginin-cevrim-ici-hizmetleri-durduruldu-10-12-26/",
    "kaynak": "Anadolu Ajansı (Foreks)",
    "tarih": "2026-12-10",
-   "ozet": "Çekya İçişleri Bakanlığına yönelik siber saldırı nedeniyle polis, itfaiye ve dijital kimlik hizmetleri kesintiye uğradı; hükümet, saldırıyı sınırlamak için bilişim sistemlerini kapattı.",
+   "ozet": "Çekya İçişleri Bakanlığına yönelik siber saldırı nedeniyle polis, itfaiye ve dijital kimlik hizmetleri kesintiye uğradı; bilişim sistemlerinin kapatılmasının ardından kamu hizmetlerindeki erişim kısıtlamaları sürüyor.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -373,20 +398,20 @@
    ],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı (Foreks)",
+     "ad": "Anadolu Ajansı",
+     "link": "https://aa.com.tr/tr/dunya/cekyada-siber-saldiri-nedeniyle-kamu-hizmetlerine-getirilen-erisim-kisitlamalari-suruyor/4156813"
+    },
+    {
+     "ad": "Foreks (AA)",
      "link": "https://www.foreks.com/haber/detay/6b1b0f0c02cc4f6e734a0d24/AA/tr/cekya-da-siber-saldiri-nedeniyle-icisleri-bakanliginin-cevrim-ici-hizmetleri-durduruldu-10-12-26/"
     },
     {
-     "ad": "ČTK (České noviny)",
+     "ad": "ČTK",
      "link": "https://www.ceskenoviny.cz/zpravy/ministerstvo-vnitra-odhalilo-kyberneticky-utok-rekl-rakusan/2696928"
     },
     {
      "ad": "Blesk",
      "link": "https://www.blesk.cz/clanek/854664"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
     }
    ],
    "bulundu": "2026-12-12T06:11:40Z"
@@ -905,6 +930,10 @@
     {
      "ad": "Tech Times",
      "link": "https://www.techtimes.com/articles/332488/20261211/cyber-command-hack-nbc-says-pentagon-took-software-offline-after-vendor-reported-code-tampering.htm"
+    },
+    {
+     "ad": "Malwarebytes",
+     "link": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks"
     }
    ],
    "bulundu": "2026-12-11T06:20:00Z"
@@ -4554,32 +4583,6 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-disisleri-bakani-yapay-zeka-destekli-siber-saldirilari-21-yuzyilin-gercegi-seklinde-niteledi/4145706"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "ingiltere-ikinci-banka-hesabi-tavsiyesi",
-   "baslik": "İngiltere'de siber saldırı riskine karşı vatandaşlara ikinci banka hesabı açmaları tavsiye edildi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-siber-saldiri-riskine-karsi-vatandaslara-ikinci-banka-hesabi-acmalari-tavsiye-edildi/4145722",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-02",
-   "ozet": "İngiltere'de olası büyük siber saldırılara karşı vatandaşlara, bankacılık kesintilerinden etkilenmemek için ikinci bir banka hesabı açmaları önerildi.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "İngiltere"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-siber-saldiri-riskine-karsi-vatandaslara-ikinci-banka-hesabi-acmalari-tavsiye-edildi/4145722"
     }
    ],
    "bulundu": "2026-12-04T06:42:00Z"
