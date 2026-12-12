@@ -2,19 +2,162 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-12T08:22:00Z",
-  "sonDurum": "20 arama, 1 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-12T10:25:00Z",
+  "sonDurum": "20 arama, 5 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-12T08:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının fiilen istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve çok sayıda ilde sürdürülen dolandırıcılık operasyonları, internete açık sistemlerin, hizmet sağlayıcıların ve mali dolandırıcılığın kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte e-posta, uzaktan erişim ve güvenlik duvarı gibi kurumların dış dünyaya açılan kapısı niteliğindeki ürünlerde üretici güncellemesi yayımlanmadan önce istismar edilen açıkların arttığı ve yapay zekâ destekli saldırıların kamu hizmetlerini ve büyük şirketleri kesintiye uğrattığı görülmekte; bu gelişmeler üzerine uluslararası savunma çevreleri hassas verilerin mümkün olduğunca internetten ayrılmasını tavsiye etmekte, Amerika Birleşik Devletleri de kamu kurumlarının eski sistemlerini kısa sürede devreden çıkarmasını öngören bir düzenleme yapmaktadır. Kısa vadede saldırıların otomatik biçimde ve daha kısa sürede gerçekleştirilmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, en hassas verilerin internete bağlı olmayan ortamlarda saklanmasının değerlendirilmesi ve tedarikçilere tanınan erişimlerin sınırlandırılarak düzenli olarak denetlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-12T10:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının fiilen istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve birçok ilde sürdürülen dolandırıcılık operasyonları, internete açık sistemlerin, müşteri verilerinin ve mali dolandırıcılığın kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu hizmetlerini kesintiye uğrattığı, Amerika Birleşik Devletleri'nde bir eyaletin bu nedenle acil durum ilan ettiği ve havayolu, danışmanlık ve gıda gibi farklı sektörlerdeki büyük şirketlerde müşteri ile çalışan verilerinin ele geçirildiği görülmektedir. Kısa vadede saldırıların daha otomatik ve hızlı biçimde gerçekleştirilmesi ile yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, kişisel veri barındıran sistemlerde erişim yetkilerinin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
-   "cisco-secure-email-gateway-sifir-gun-root-erisimi"
+   "texas-maryland-issizlik-siteleri-siber-olay"
   ]
  },
  "haberler": [
+  {
+   "id": "glibc-26-yillik-yetki-yukseltme-acigi",
+   "baslik": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Ubuntu ve Debian sistemlerinde kullanılan glibc kütüphanesinde 26 yıldır var olan bir açık, yerel saldırganların yetkilerini yükseltmesine imkân verebiliyor.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "glibc",
+    "Ubuntu",
+    "Debian"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    }
+   ],
+   "bulundu": "2026-12-12T10:21:00Z"
+  },
+  {
+   "id": "deloitte-abd-calisan-bordro-verileri-ihlali",
+   "baslik": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+   "link": "https://cybersecuritynews.com/deloitte-confirms-data-breach",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-12",
+   "ozet": "Deloitte, ABD operasyonlarındaki iç sistemlerine yetkisiz erişim sağlandığını ve bazı çalışanların bordro kayıtları ile kişisel bilgilerinin ele geçirildiğini doğruladı; müşteri verilerinin etkilenmediği belirtildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Deloitte"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/deloitte-confirms-data-breach"
+    },
+    {
+     "ad": "The Hans India",
+     "link": "https://www.thehansindia.com/tech/deloitte-cyberattack-exposes-us-employees-payroll-and-personal-data-1150826"
+    }
+   ],
+   "bulundu": "2026-12-12T10:21:00Z"
+  },
+  {
+   "id": "fnatic-yz-destekli-siber-saldiri-veri-hirsizligi",
+   "baslik": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+   "link": "https://x.com/FNATIC/status/2131474501862899876",
+   "kaynak": "Fnatic (X)",
+   "tarih": "",
+   "ozet": "Espor kuruluşu Fnatic, hizmetlerini etkileyen yapay zekâ destekli gelişmiş bir siber saldırıda kullanıcıların kişisel verilerinin çalındığını doğruladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Fnatic"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Fnatic (X)",
+     "link": "https://x.com/FNATIC/status/2131474501862899876"
+    },
+    {
+     "ad": "Insider Gaming",
+     "link": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/"
+    }
+   ],
+   "bulundu": "2026-12-12T10:21:00Z"
+  },
+  {
+   "id": "ryanair-veri-ihlali-500-bin-yolcu",
+   "baslik": "Ryanair confirms data breach affecting 500,000 customers",
+   "link": "https://cybersecuritynews.com/ryanair-confirms-data-breach",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-12",
+   "ozet": "İrlanda merkezli havayolu şirketi Ryanair, yaklaşık 500 bin yolcunun kişisel bilgilerinin açığa çıktığı bir veri ihlali yaşandığını doğruladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Ryanair"
+   ],
+   "ulkeler": [
+    "IE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ryanair-confirms-data-breach"
+    },
+    {
+     "ad": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+    }
+   ],
+   "bulundu": "2026-12-12T10:21:00Z"
+  },
+  {
+   "id": "ab-gida-saglik-sektorleri-siber-risk-uyarisi",
+   "baslik": "AB'den siber saldırıların gıda ve sağlık sektörlerinde oluşturduğu riske karşı uyarı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abden-siber-saldirilarin-gida-ve-saglik-sektorlerinde-olusturdugu-riske-karsi-uyari/4155680",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "Avrupa Birliği, siber saldırıların gıda ve sağlık sektörleri için oluşturduğu artan riske karşı uyarıda bulundu.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Avrupa Birliği"
+   ],
+   "ulkeler": [
+    "BE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/ekonomi/abden-siber-saldirilarin-gida-ve-saglik-sektorlerinde-olusturdugu-riske-karsi-uyari/4155680"
+    }
+   ],
+   "bulundu": "2026-12-12T10:21:00Z"
+  },
   {
    "id": "trump-super-zeka-cagi-siber-guvenlik-memorandumu",
    "baslik": "Trump, \"süper zeka\" çağına yönelik siber güvenlik memorandumunu imzaladı",
@@ -835,8 +978,8 @@
    "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
    "kaynak": "BleepingComputer",
    "tarih": "",
-   "ozet": "Yapay zekâ bağlantılı saldırılar, ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; aralarında Texas ve Maryland'in de bulunduğu en az yedi eyalet başvuru portallarını erişime kapattı.",
-   "onem": 3,
+   "ozet": "Yapay zekâ bağlantılı saldırılar ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; en az yedi eyalet portallarını kapattı, Maryland ise siber saldırılar nedeniyle acil durum ilan eden ilk eyalet oldu.",
+   "onem": 4,
    "tur": "saldiri",
    "gruplar": [
     "siber",
@@ -4422,173 +4565,6 @@
     }
    ],
    "bulundu": "2026-12-04T06:24:40Z"
-  },
-  {
-   "id": "accenture-foxconn-fidye-yazilimi-ihlalleri",
-   "baslik": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "link": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "kaynak": "The Record",
-   "tarih": "2026-12-02",
-   "ozet": "INC grubunun 35 GB veri çaldığını iddia ettiği Accenture ihlali doğruladı; WhiteArmor'un 15 milyon dolar fidye istediği Foxconn ise sunucuları güvenceye aldığını söyledi.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Accenture",
-    "Foxconn",
-    "INC",
-    "WhiteArmor"
-   ],
-   "ulkeler": [
-    "US",
-    "TW"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Record",
-     "link": "https://therecord.media/accenture-foxconn-ransomware-cyber"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million"
-    },
-    {
-     "ad": "Cybersecurity News",
-     "link": "https://cybersecuritynews.com/foxconn-confirms-data-breach/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:21:00Z"
-  },
-  {
-   "id": "sans-ot-guvenligi-yz-tehditleri-raporu",
-   "baslik": "AI has ended the assumption that an obscure OT device is a safe one",
-   "link": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-04",
-   "ozet": "SANS raporu, yapay zekanın saldırganlara az bilinen endüstriyel kontrol cihazlarını da hızla analiz edip hedefleme imkânı verdiğini, OT güvenliğinde gizlilik varsayımının çöktüğünü vurguluyor.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "SANS"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:21:00Z"
-  },
-  {
-   "id": "batum-belediyesi-turk-hackerlar",
-   "baslik": "Türk hackerlar Gürcistan'daki Batum Belediyesi'ni hackledi! \"Türkler buradaydı\"",
-   "link": "https://www.turkiyegazetesi.com.tr/dunya/turk-hackerlar-gurcistandaki-batum-belediyesini-hackledi-turkler-buradaydi-1833081",
-   "kaynak": "Türkiye Gazetesi",
-   "tarih": "2026-12-02",
-   "ozet": "Beşiktaş taraftarlarına yönelik polis müdahalesinin ardından Batum Belediyesi'nin sitesine \"Türkler buradaydı\" mesajı yerleştirildi; belediye sunucunun ele geçirilmediğini açıkladı, soruşturma sürüyor.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Batum Belediyesi",
-    "Gürcistan",
-    "Beşiktaş"
-   ],
-   "ulkeler": [
-    "GE",
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Türkiye Gazetesi",
-     "link": "https://www.turkiyegazetesi.com.tr/dunya/turk-hackerlar-gurcistandaki-batum-belediyesini-hackledi-turkler-buradaydi-1833081"
-    }
-   ],
-   "bulundu": "2026-12-04T06:21:00Z"
-  },
-  {
-   "id": "doordash-yz-destekli-saldiri-veri-ihlali",
-   "baslik": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "kaynak": "BleepingComputer",
-   "tarih": "",
-   "ozet": "DoorDash, yapay zekâ destekli bir saldırıyla müşteri iletişim bilgilerinin çalındığını açıkladı; saldırganın paylaştığı örnek veriye göre yaklaşık 274 milyon e-posta adresi etkilenmiş olabilir.",
-   "onem": 4,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "DoorDash"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-    },
-    {
-     "ad": "Crypto Briefing",
-     "link": "https://cryptobriefing.com/doordash-ai-assisted-data-breach"
-    },
-    {
-     "ad": "Avrupa Gazete",
-     "link": "https://www.avrupagazete.co.uk/doordashe-yapay-zeka-destekli-siber-saldiri-kullanicilarin-kisisel-verileri-ele-gecirildi"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:13:30Z"
-  },
-  {
-   "id": "12-ilde-siber-suc-operasyonu-167-supheli",
-   "baslik": "İçişleri Bakanlığı duyurdu: 12 ilde siber suçlara büyük darbe, 167 şüpheli yakalandı",
-   "link": "https://sabah.com.tr/yasam/icisleri-bakanligi-duyurdu-12-ilde-siber-suclara-buyuk-darbe-167-supheli-yakalandi-7702736",
-   "kaynak": "Sabah",
-   "tarih": "",
-   "ozet": "İçişleri Bakanlığı, 12 ilde düzenlenen siber suç operasyonlarında 167 şüphelinin yakalandığını, bunlardan 60'ının tutuklandığını açıkladı.",
-   "onem": 5,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "İçişleri Bakanlığı"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Sabah",
-     "link": "https://sabah.com.tr/yasam/icisleri-bakanligi-duyurdu-12-ilde-siber-suclara-buyuk-darbe-167-supheli-yakalandi-7702736"
-    },
-    {
-     "ad": "24 Saat",
-     "link": "https://www.24saatgazetesi.com/12-ilde-siber-suclara-yonelik-operasyon-60-supheli-tutuklandi"
-    }
-   ],
-   "bulundu": "2026-12-04T06:13:00Z"
   }
  ]
 }
