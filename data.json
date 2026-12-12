@@ -2,19 +2,156 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-11T14:24:00Z",
-  "sonDurum": "21 arama, 3 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-12T06:14:00Z",
+  "sonDurum": "28 arama, 4 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-11T14:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının dünya genelinde fiilen istismar edilmesi ve Kişisel Verileri Koruma Kurumunun aralarında perakende şirketleri, bir vakıf ve bir üniversitenin de bulunduğu on iki yeni veri ihlalini duyurması, internete açık sistemlerin ve hizmet sağlayıcıların kurumlar için başlıca risk alanları olduğunu göstermektedir; çok sayıda ilde sürdürülen operasyonlar ise mali dolandırıcılığın yaygınlığını koruduğuna işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırılar hızla artmakta; devlet bağlantılı grupların ağ cihazlarına güncellemelerle dahi temizlenemeyen kalıcı erişim yerleştirdiği, yazılım geliştirme platformları ve tedarikçiler üzerinden çok sayıda kurumun verisinin ele geçirildiği görülmekte, buna karşılık büyük şirketlerin yalnızca küçük bir bölümünün savunmada gelişmiş yapay zekâ araçlarından yararlandığı anlaşılmaktadır. Uluslararası kolluk iş birliğiyle bir fidye yazılımı grubunun altyapısının çökertilmesi olumlu bir gelişme olmakla birlikte, kısa vadede saldırıların insan müdahalesi gerektirmeden otomatik biçimde yürütülmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesinin sürmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, ağ ve güvenlik cihazlarının bütünlüğünün düzenli olarak denetlenmesi ve tedarikçilere tanınan erişimlerin sınırlandırılarak güvenlik yükümlülüklerinin sözleşmelerle güvence altına alınması önerilmektedir.",
+  "guncellendi": "2026-12-12T06:13:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının fiilen istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve çok sayıda ilde sürdürülen dolandırıcılık operasyonları, internete açık sistemlerin, hizmet sağlayıcıların ve mali dolandırıcılığın kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte e-posta, uzaktan erişim ve güvenlik duvarı gibi kurumların dış dünyaya açılan kapısı niteliğindeki ürünlerde üretici güncellemesi yayımlanmadan önce istismar edilen açıkların arttığı, yapay zekâ destekli saldırıların kamu hizmetlerini ve büyük şirketleri kesintiye uğrattığı görülmekte; uluslararası savunma çevreleri de hassas verilerin mümkün olduğunca internetten ayrılmasını tavsiye etmektedir. Kısa vadede saldırıların otomatik biçimde ve daha kısa sürede gerçekleştirilmesinin yaygınlaşması ve yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, en hassas verilerin internete bağlı olmayan ortamlarda saklanmasının değerlendirilmesi ve tedarikçilere tanınan erişimlerin sınırlandırılarak düzenli olarak denetlenmesi önerilmektedir.",
   "one": [
-   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "microsoft-iis-acil-yama-aktif-istismar-cve-2026-105519"
+   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
+   "cisco-secure-email-gateway-sifir-gun-root-erisimi"
   ]
  },
  "haberler": [
+  {
+   "id": "cisco-secure-email-gateway-sifir-gun-root-erisimi",
+   "baslik": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+   "link": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-10",
+   "ozet": "Cisco, Secure Email Gateway ürünlerinde kimlik doğrulaması olmadan en yüksek yetkiyle komut çalıştırılmasına imkân veren ve aktif olarak istismar edilen yeni bir sıfırıncı gün açığı için uyarı yayımladı.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Cisco",
+    "Secure Email Gateway",
+    "CVE-2026-131530"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+    }
+   ],
+   "bulundu": "2026-12-12T06:11:40Z"
+  },
+  {
+   "id": "cekya-icisleri-bakanligi-siber-saldiri-hizmetler-durdu",
+   "baslik": "Çekya'da siber saldırı nedeniyle İçişleri Bakanlığının çevrim içi hizmetleri durduruldu",
+   "link": "https://www.foreks.com/haber/detay/6b1b0f0c02cc4f6e734a0d24/AA/tr/cekya-da-siber-saldiri-nedeniyle-icisleri-bakanliginin-cevrim-ici-hizmetleri-durduruldu-10-12-26/",
+   "kaynak": "Anadolu Ajansı (Foreks)",
+   "tarih": "2026-12-10",
+   "ozet": "Çekya İçişleri Bakanlığına yönelik siber saldırı nedeniyle polis, itfaiye ve dijital kimlik belgesi hizmetlerine ait internet siteleri erişilemez hâle geldi; bakanlık saldırıyı tespit ettiğini açıkladı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Çekya İçişleri Bakanlığı",
+    "eDoklady"
+   ],
+   "ulkeler": [
+    "CZ"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı (Foreks)",
+     "link": "https://www.foreks.com/haber/detay/6b1b0f0c02cc4f6e734a0d24/AA/tr/cekya-da-siber-saldiri-nedeniyle-icisleri-bakanliginin-cevrim-ici-hizmetleri-durduruldu-10-12-26/"
+    },
+    {
+     "ad": "ČTK (České noviny)",
+     "link": "https://www.ceskenoviny.cz/zpravy/ministerstvo-vnitra-odhalilo-kyberneticky-utok-rekl-rakusan/2696928"
+    },
+    {
+     "ad": "Blesk",
+     "link": "https://www.blesk.cz/clanek/854664"
+    }
+   ],
+   "bulundu": "2026-12-12T06:11:40Z"
+  },
+  {
+   "id": "nato-ccdcoe-hassas-verileri-cevrim-disi-tasima-cagrisi",
+   "baslik": "NATO urges moving sensitive data offline amid AI hacking threat (Bloomberg)",
+   "link": "https://ua.news/en/world/u-nato-zaklikali-perenositi-konfidentsiini-dani-v-oflain-cherez-zagrozu-shi-khakerstva-bloomberg",
+   "kaynak": "UA.NEWS (Bloomberg)",
+   "tarih": "2026-12-10",
+   "ozet": "NATO Siber Savunma Mükemmeliyet Merkezi Direktörü Tõnis Saar, yapay zekâ destekli saldırıların artması nedeniyle kurumlara ve bireylere hassas verileri mümkün olduğunca çevrim dışı ortama taşımalarını önerdi.",
+   "onem": 3,
+   "tur": "diger",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "NATO",
+    "CCDCOE",
+    "Tõnis Saar"
+   ],
+   "ulkeler": [
+    "EE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "UA.NEWS (Bloomberg)",
+     "link": "https://ua.news/en/world/u-nato-zaklikali-perenositi-konfidentsiini-dani-v-oflain-cherez-zagrozu-shi-khakerstva-bloomberg"
+    }
+   ],
+   "bulundu": "2026-12-12T06:11:40Z"
+  },
+  {
+   "id": "f5-big-ip-apm-yz-guvenlik-sifir-gun-aciklari",
+   "baslik": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "F5, BIG-IP APM erişim yönetimi ürününde ve yapay zekâ güvenlik ürününde sıfırıncı gün olarak istismar edilen iki açık için güncelleme yayımladı; yamaların ivedilikle uygulanması önerilmektedir.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "F5",
+    "BIG-IP APM",
+    "CVE-2026-145717"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+    }
+   ],
+   "bulundu": "2026-12-12T06:11:40Z"
+  },
   {
    "id": "chaos-fidye-yazilimi-altyapisi-cokertildi-dort-gozalti",
    "baslik": "Authorities Dismantle Chaos Ransomware Infrastructure",
@@ -718,6 +855,10 @@
     {
      "ad": "US News",
      "link": "https://www.usnews.com/news/us/articles/2026-12-09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack"
+    },
+    {
+     "ad": "A Haber",
+     "link": "https://ahaber.com.tr/dunya/2026/12/12/abdde-siber-saldiri-alarmi-17-eyalet-hedef-alindi"
     }
    ],
    "bulundu": "2026-12-10T10:20:00Z"
@@ -4453,132 +4594,6 @@
     }
    ],
    "bulundu": "2026-12-03T14:15:00Z"
-  },
-  {
-   "id": "tr-17-ilde-368-siber-suc-supheli-gozalti",
-   "baslik": "Türkiye Arrests Over 300 Suspects in Major Cybercrime Crackdown Across 17 Provinces",
-   "link": "https://caspianpost.com/regions/turkiye-arrests-over-300-suspects-in-major-cybercrime-crackdown-across-17-provinces",
-   "kaynak": "Caspian Post",
-   "tarih": "2026-12-01",
-   "ozet": "17 ilde beş gün süren siber suç operasyonlarında 368 şüpheli yakalandı, 233'ü tutuklandı; oltalama, sahte yatırım ve banka hesaplarına yetkisiz erişim iddiaları var.",
-   "onem": 5,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Caspian Post",
-     "link": "https://caspianpost.com/regions/turkiye-arrests-over-300-suspects-in-major-cybercrime-crackdown-across-17-provinces"
-    },
-    {
-     "ad": "NTV",
-     "link": "https://www.ntv.com.tr/turkiye/17-ilde-siber-suc-operasyonu-233-supheli-tutuklandi-1753437"
-    },
-    {
-     "ad": "24 Saat",
-     "link": "https://www.24saatgazetesi.com/17-ilde-siber-suc-operasyonu-368-supheli-gozaltina-alindi"
-    },
-    {
-     "ad": "Gazete Kritik",
-     "link": "https://www.gazetekritik.com/gundem/icisleri-bakanligindan-17-il-merkezli-dev-siber-operasyon-368-supheli-yakalandi-233u-tutuklandi/417301"
-    }
-   ],
-   "bulundu": "2026-12-03T14:15:00Z"
-  },
-  {
-   "id": "artex-otonom-yz-araclari-turkiye-siber-risk",
-   "baslik": "ARTEX gibi otonom yapay zeka araçları Türkiye için siber riski artırıyor",
-   "link": "https://www.haberler.com/guncel/artex-gibi-otonom-yapay-zeka-araclari-turkiye-icin-20475566-haberi/",
-   "kaynak": "Haberler.com",
-   "tarih": "2026-11-30",
-   "ozet": "Milli İstihbarat Akademisi'nden Celal Erbay, otonom YZ saldırı araçlarının savunmaya tepki süresi bırakmadığını, teknolojik bağımsızlığın ulusal egemenlik için kritik olduğunu belirtti.",
-   "onem": 4,
-   "tur": "yz",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Milli İstihbarat Akademisi",
-    "ARTEX"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Haberler.com",
-     "link": "https://www.haberler.com/guncel/artex-gibi-otonom-yapay-zeka-araclari-turkiye-icin-20475566-haberi/"
-    }
-   ],
-   "bulundu": "2026-12-03T14:15:00Z"
-  },
-  {
-   "id": "ingiltere-dwp-yz-destekli-siber-saldiri",
-   "baslik": "DWP Cyber Attack Raises AI Threat Fears as Andy Burnham Calls for Urgent Government Safeguards",
-   "link": "https://www.ibtimes.co.uk/dwp-cyber-attack-ai-tools-government-investigation-1835796",
-   "kaynak": "IBTimes UK",
-   "tarih": "2026-11-30",
-   "ozet": "İngiltere Başbakanı, Çalışma ve Emeklilik Bakanlığı'nın çevrim içi hizmetlerini aksatan saldırının YZ araçlarıyla yapıldığını söyleyerek acil soruşturma başlattı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "DWP",
-    "Birleşik Krallık"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "IBTimes UK",
-     "link": "https://www.ibtimes.co.uk/dwp-cyber-attack-ai-tools-government-investigation-1835796"
-    }
-   ],
-   "bulundu": "2026-12-03T14:15:00Z"
-  },
-  {
-   "id": "tr-x-saldiri-tutuklama",
-   "baslik": "Three jailed in Türkiye over alleged cyberattacks on X, hijacked US official accounts",
-   "link": "https://www.turkiyetoday.com/nation/three-jailed-in-turkiye-over-alleged-cyberattacks-on-x-hijacked-us-official-accounts-3233572",
-   "kaynak": "Türkiye Today",
-   "tarih": "2026-11-30",
-   "ozet": "İstanbul'da bir mahkeme, X'in sunucularına saldırıp ABD'li yetkililerin hesaplarını ele geçirmekle suçlanan üç kişiyi tutukladı, bir kişiye adli kontrol verdi.",
-   "onem": 5,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "X Corp."
-   ],
-   "ulkeler": [
-    "TR",
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Türkiye Today",
-     "link": "https://www.turkiyetoday.com/nation/three-jailed-in-turkiye-over-alleged-cyberattacks-on-x-hijacked-us-official-accounts-3233572"
-    },
-    {
-     "ad": "Diken",
-     "link": "https://diken.com.tr/xe-turkiyeden-siber-saldiri-uc-kisi-tutuklandi"
-    }
-   ],
-   "bulundu": "2026-12-03T13:15:00Z"
   }
  ]
 }
