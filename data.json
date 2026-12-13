@@ -2,19 +2,184 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-12T14:26:00Z",
-  "sonDurum": "20 arama, 1 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-13T06:23:00Z",
+  "sonDurum": "20 arama, 6 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-12T14:24:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının ulusal tarama başlattığı kritik web sunucusu açığının yaygın biçimde istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve birçok ilde sürdürülen dolandırıcılık operasyonları, internete açık sistemlerin, müşteri verilerinin ve mali işlemlerin kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu hizmetlerini kesintiye uğrattığı, devlet bağlantılı grupların kamu kurumlarını ve kritik altyapıları hedef aldığı, Avrupa'da bir bakanlığın çevrim içi hizmetlerinin birkaç gündür kısıtlı biçimde sunulabildiği ve farklı sektörlerdeki büyük şirketlerde müşteri ve çalışan verilerinin ele geçirildiği görülmektedir. Kısa vadede saldırıların daha otomatik ve hızlı biçimde gerçekleştirilmesi ile yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, kişisel veri barındıran sistemlerde erişim yetkilerinin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
+  "guncellendi": "2026-12-13T06:21:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının uyarı yayımladığı kritik web sunucusu açığının yaygın biçimde istismar edilmesi, Kişisel Verileri Koruma Kurumunun duyurduğu yeni veri ihlalleri ve fidye yazılımı gruplarının bir ödeme kuruluşu ile bir havacılık şirketini de kapsayan yeni hedef iddiaları, internete açık sistemlerin, müşteri verilerinin ve mali hizmetlerin kurumlar açısından başlıca risk alanları olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve yaygınlık kazandığı, kamu kurumlarının ve kritik altyapıların hizmet kesintileri yaşadığı, havalimanı ve perakende gibi sektörlerde milyonlarca kişiye ait verilerin ele geçirildiği görülmektedir. Kısa vadede saldırıların daha otomatik ve hızlı biçimde gerçekleştirilmesi ile yeni duyurulan açıkların saatler içinde istismar edilmesi beklenmekte olup bu durumun hizmet sürekliliği, yasal yükümlülük ve itibar risklerini artırması olasıdır. Bu çerçevede internete açık sistemlere ilişkin kritik güncellemelerin aynı gün içinde uygulanması, tedarikçiler ve iş ortaklarıyla paylaşılan verilere erişimin gözden geçirilmesi ve fidye yazılımı senaryosunu içeren iş sürekliliği ile kriz iletişimi planlarının tatbik edilmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
-   "cekya-icisleri-bakanligi-siber-saldiri-hizmetler-durdu"
+   "fidye-sizinti-siteleri-parolapara-bati-group-genel-havacilik",
+   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri"
   ]
  },
  "haberler": [
+  {
+   "id": "ingiltere-atom-enerjisi-kurumu-siber-saldiri",
+   "baslik": "İngiltere Atom Enerjisi Kurumuna siber saldırı düzenlendi",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-atom-enerjisi-kurumuna-siber-saldiri-duzenlendi/4156962",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-12",
+   "ozet": "İngiltere'nin nükleer füzyon araştırmalarını yürüten Atom Enerjisi Kurumu, 9 Aralık'ta başlayan siber saldırı nedeniyle bazı bilişim sistemlerine ve Microsoft hizmetlerine erişimi kısıtladı; tesislerin güvende olduğu açıklandı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "UKAEA",
+    "NCSC",
+    "Microsoft"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/ingiltere-atom-enerjisi-kurumuna-siber-saldiri-duzenlendi/4156962"
+    }
+   ],
+   "bulundu": "2026-12-13T06:19:00Z"
+  },
+  {
+   "id": "changi-havalimani-veri-ihlali-1-7-milyon-yolcu",
+   "baslik": "Singapur'da havalimanı şirketine yönelik siber saldırının ardından güvenliğin güçlendirilmesi talimatı",
+   "link": "https://www.aa.com.tr/tr/dunya/singapurda-havalimani-sirketine-yonelik-siber-saldirinin-ardindan-guvenligin-guclendirilmesi-talimati/4155580",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-11",
+   "ozet": "Singapur'daki Changi Havalimanı'nı işleten şirketin bulut ortamına yetkisiz erişimde yaklaşık 1,7 milyon yolcunun uçuş ve pasaport bilgileri çalındı; havacılık otoritesi sektöre güvenliği güçlendirme talimatı verdi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Changi Airport Group",
+    "CAAS"
+   ],
+   "ulkeler": [
+    "SG"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/singapurda-havalimani-sirketine-yonelik-siber-saldirinin-ardindan-guvenligin-guclendirilmesi-talimati/4155580"
+    }
+   ],
+   "bulundu": "2026-12-13T06:19:00Z"
+  },
+  {
+   "id": "yz-saldiri-ajanlari-oyunlarla-oyalanabiliyor",
+   "baslik": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-11",
+   "ozet": "Araştırmacılar, saldırı amaçlı yapay zekâ ajanlarının hedef sistemlere yerleştirilen video oyunlarıyla oyalanabildiğini ve böylece otomatik saldırıların yavaşlatılabileceğini ortaya koydu.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    }
+   ],
+   "bulundu": "2026-12-13T06:19:00Z"
+  },
+  {
+   "id": "fidye-sizinti-siteleri-parolapara-bati-group-genel-havacilik",
+   "baslik": "Ransomware leak sites list Turkish victims: Parolapara, Bati Group, Genel Havacılık",
+   "link": "https://www.ransomware.live/countrymap/TR?year=2026",
+   "kaynak": "ransomware.live",
+   "tarih": "2026-12-10",
+   "ozet": "Fidye yazılımı sızıntı sitelerinde Blacknevas grubu ödeme kuruluşu Parolapara'yı, Qilin Bati Group'u, Soulgroup ise Genel Havacılık'ı hedef aldığını iddia etti; iddialar resmî olarak doğrulanmadı.",
+   "onem": 4,
+   "tur": "fidye",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Parolapara",
+    "Qilin",
+    "Blacknevas",
+    "Soulgroup",
+    "Bati Group"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "ransomware.live",
+     "link": "https://www.ransomware.live/countrymap/TR?year=2026"
+    }
+   ],
+   "bulundu": "2026-12-13T06:19:00Z"
+  },
+  {
+   "id": "wardenstealer-chatgpt-claude-erisim-anahtarlari",
+   "baslik": "WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale",
+   "link": "https://cybersecuritynews.com/wardenstealer-malware/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "WardenStealer adlı bilgi hırsızı zararlı yazılım, ChatGPT ve Claude hesaplarına ait erişim anahtarlarını çalıyor; ele geçirilen yapay zekâ hesap erişimleri yeraltı pazarlarında satışa sunuluyor.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "WardenStealer",
+    "ChatGPT",
+    "Claude"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/wardenstealer-malware/"
+    }
+   ],
+   "bulundu": "2026-12-13T06:19:00Z"
+  },
+  {
+   "id": "vite-kritik-acik-havoc-istismar",
+   "baslik": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Saldırganlar, Vite adlı web geliştirme aracındaki kritik bir açığı istismar ederek batarya kimyası verilerine gizlenmiş kod aracılığıyla sistemlere Havoc saldırı çerçevesini yerleştiriyor.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Vite",
+    "Havoc"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    }
+   ],
+   "bulundu": "2026-12-13T06:19:00Z"
+  },
   {
    "id": "github-hata-odulu-yz-destekli-arastirma-1-milyon",
    "baslik": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
@@ -4415,174 +4580,6 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlendi/4147224"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "perplexity-otonom-yz-ajan-saldirisi",
-   "baslik": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "link": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-03",
-   "ozet": "Bulut kimlik bilgilerini çalmaya çalışan otonom bir YZ ajanı Perplexity'ye sızamadı ancak aynı kampanyada iki başka şirketi ele geçirdi.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Perplexity"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "sophos-kurumsal-fidye-talebi-2-milyon",
-   "baslik": "Enterprise ransom demands nearly double with median hitting $2 million",
-   "link": "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-03",
-   "ozet": "Sophos raporuna göre büyük kurumlara yönelik fidye talepleri neredeyse ikiye katlandı ve medyan talep 2 milyon dolara ulaştı.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Sophos"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "pcloud-pass-ihlali-sifreli-kasa",
-   "baslik": "pCloud Pass breach reached deeper than first disclosed",
-   "link": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-03",
-   "ozet": "pCloud Pass parola yöneticisi ihlalinin ilk açıklanandan daha derin olduğu, saldırganların şifreli kasa verilerine de eriştiği ortaya çıktı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "pCloud"
-   ],
-   "ulkeler": [
-    "CH"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "jetbrains-teamcity-kritik-acik",
-   "baslik": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-03",
-   "ozet": "TeamCity'deki kritik açık, duyurulmasından bir gün sonra istismar edilmeye başlandı; kimlik doğrulamasız saldırganlar derleme ajanı gibi davranıp gizli anahtarları ele geçirebiliyor.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "JetBrains",
-    "TeamCity",
-    "CVE-2026-136858"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "fransiz-bankasi-siber-saldiri",
-   "baslik": "Fransız bankası siber saldırıya uğradı",
-   "link": "https://www.aa.com.tr/tr/dunya/fransiz-bankasi-siber-saldiriya-ugradi/4145889",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-02",
-   "ozet": "Fransa'da bir banka siber saldırının hedefi oldu; olay Avrupa'da finans kurumlarına yönelik saldırı dalgasına ilişkin endişeleri artırdı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Fransa"
-   ],
-   "ulkeler": [
-    "FR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/fransiz-bankasi-siber-saldiriya-ugradi/4145889"
-    }
-   ],
-   "bulundu": "2026-12-04T06:42:00Z"
-  },
-  {
-   "id": "abd-disisleri-yz-saldirilari-21-yuzyil-gercegi",
-   "baslik": "ABD Dışişleri Bakanı, yapay zeka destekli siber saldırıları \"21. yüzyılın gerçeği\" şeklinde niteledi",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-disisleri-bakani-yapay-zeka-destekli-siber-saldirilari-21-yuzyilin-gercegi-seklinde-niteledi/4145706",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-02",
-   "ozet": "ABD Dışişleri Bakanı, müttefiklere yönelik son saldırıların ardından YZ destekli siber saldırıların artık kalıcı bir gerçeklik olduğunu söyledi.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ABD Dışişleri Bakanlığı"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-disisleri-bakani-yapay-zeka-destekli-siber-saldirilari-21-yuzyilin-gercegi-seklinde-niteledi/4145706"
     }
    ],
    "bulundu": "2026-12-04T06:42:00Z"
