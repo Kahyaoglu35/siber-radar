@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-13T10:12:26Z",
-  "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-13T12:28:00Z",
+  "sonDurum": "22 arama, 4 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-13T10:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de geniş çaplı siber dolandırıcılık operasyonları sürerken hizmet sağlayıcılardan kaynaklanan veri ihlali bildirimleri artmakta, bazı yerli kuruluşlar fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve Siber Güvenlik Başkanlığı yaygın kullanılan bir web sunucusu yazılımındaki kritik açık için ulusal ölçekte tarama yürütmektedir; bu tablo, müşteri verileri ile internete açık sistemlerin kurumlar için başlıca risk alanı olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların sayısı ve hızı belirgin biçimde artmakta, finans kuruluşları ile kamu hizmetleri bu saldırıların öncelikli hedefleri arasında yer almakta ve kritik açıklar duyurulduktan kısa süre sonra istismar edilmektedir. Kısa vadede yapay zekâ destekli oltalama ve dolandırıcılık girişimleri ile tedarikçiler üzerinden gerçekleştirilen ihlallerin artarak sürmesi beklenmektedir. Kurumların internete açık sistemlerdeki kritik güncellemeleri gecikmeksizin uygulaması, kritik hizmet sağlayıcılarının güvenlik ve veri koruma yükümlülüklerini sözleşme düzeyinde gözden geçirmesi ve çalışanlara yönelik oltalama farkındalığını güçlendirmesi önerilmektedir.",
+  "guncellendi": "2026-12-13T12:24:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de milyarlarca liralık işlem hacmine ulaşan siber dolandırıcılık şebekelerine yönelik operasyonlar sürerken hizmet sağlayıcılardan kaynaklanan veri ihlali bildirimleri artmakta, bazı yerli kuruluşlar fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve Siber Güvenlik Başkanlığı yaygın kullanılan bir web sunucusu yazılımındaki kritik açık için ulusal ölçekte tarama yürütmektedir; bu tablo, müşteri verileri ile internete açık sistemlerin kurumlar için başlıca risk alanı olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların sayısı ve hızı belirgin biçimde artmakta, finans kuruluşları, kamu hizmetleri ve bulut altyapı sağlayıcıları öncelikli hedefler arasında yer almakta, kritik açıklar ise duyurulduktan kısa süre sonra istismar edilmektedir. Kısa vadede yapay zekâ destekli oltalama ve dolandırıcılık girişimleri ile tedarikçiler üzerinden gerçekleştirilen ihlallerin artarak sürmesi beklenmektedir. Kurumların internete açık sistemlerdeki kritik güncellemeleri gecikmeksizin uygulaması, kritik hizmet sağlayıcılarının güvenlik ve veri koruma yükümlülüklerini sözleşme düzeyinde gözden geçirmesi ve çalışanlara yönelik oltalama ile dolandırıcılık farkındalığını güçlendirmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
@@ -15,6 +15,127 @@
   ]
  },
  "haberler": [
+  {
+   "id": "anthropic-yz-arastirma-otomasyonu-riski-belirsiz",
+   "baslik": "Anthropic warns that AI research automation risks are becoming harder to assess",
+   "link": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-12",
+   "ozet": "Anthropic, yapay zekâ modellerinin kendi haleflerini eğitmesine ilişkin felaket riskini \"düşük\" seviyeden \"belirsiz\" seviyeye yükseltti ve yeni model eğitimini güvenlik önlemleri için ocak ayına erteledi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html"
+    }
+   ],
+   "bulundu": "2026-12-13T12:22:00Z"
+  },
+  {
+   "id": "gaziantep-siber-dolandiricilik-14-tutuklama-3-milyar-tl",
+   "baslik": "Gaziantep'te Siber Dolandırıcılık Operasyonunda 14 Tutuklama",
+   "link": "https://www.nethaber.com.tr/haber/gaziantepte-siber-dolandiricilik-operasyonunda-14-tutuklama-1067623",
+   "kaynak": "Net Haber",
+   "tarih": "2026-12-12",
+   "ozet": "Gaziantep'te internet üzerinden sahte yatırım danışmanlığı vaadiyle dolandırıcılık yapan şebekeye yönelik operasyonda 40 şüpheli gözaltına alındı, 14'ü tutuklandı; hesaplarda 3,29 milyar TL'lik işlem tespit edildi.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Gaziantep",
+    "Jandarma"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Net Haber",
+     "link": "https://www.nethaber.com.tr/haber/gaziantepte-siber-dolandiricilik-operasyonunda-14-tutuklama-1067623"
+    },
+    {
+     "ad": "İşçi Haber",
+     "link": "https://iscihaber.net/gaziantep/gaziantepte-32-milyar-tllik-hesap-hareketi-tespit-edilen-siber-dolandiricilik-operasyonu-14-tutuklama/290052"
+    }
+   ],
+   "bulundu": "2026-12-13T12:22:00Z"
+  },
+  {
+   "id": "telegram-sesli-mesaj-ffmpeg-uzaktan-kod-calistirma",
+   "baslik": "Telegram Voice Message Flaw: What Is Confirmed About the FFmpeg Remote Code Execution Bug",
+   "link": "https://pbxscience.com/telegram-voice-message-flaw-what-is-confirmed-about-the-ffmpeg-remote-code-execution-bug/",
+   "kaynak": "PBX Science",
+   "tarih": "2026-12-09",
+   "ozet": "Telegram'da özel hazırlanmış bir sesli mesajın oynatılmasıyla cihazda kod çalıştırılmasına imkân veren FFmpeg kaynaklı açık ortaya çıktı; Durov, iOS ve Android uygulamalarında açığın giderildiğini açıkladı.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Telegram",
+    "FFmpeg",
+    "FearsOff"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "PBX Science",
+     "link": "https://pbxscience.com/telegram-voice-message-flaw-what-is-confirmed-about-the-ffmpeg-remote-code-execution-bug/"
+    },
+    {
+     "ad": "Journal du Geek",
+     "link": "https://www.journaldugeek.com/2026/12/08/ce-message-vocal-piege-suffisait-pour-pirater-les-utilisateurs-de-telegram-voici-la-seule-facon-de-vous-proteger/"
+    }
+   ],
+   "bulundu": "2026-12-13T12:22:00Z"
+  },
+  {
+   "id": "latitude-sh-megaport-ihlali-musteri-sunuculari",
+   "baslik": "Bare-metal host Latitude.sh breach led to customer server hacks",
+   "link": "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-09",
+   "ozet": "Megaport'a bağlı bulut altyapı sağlayıcısı Latitude.sh'e yönelik saldırıda müşteri verilerinin bulunduğu veri tabanına erişildi; beş müşteri sunucusunun ele geçirildiği doğrulandı.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Latitude.sh",
+    "Megaport"
+   ],
+   "ulkeler": [
+    "US",
+    "AU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks"
+    },
+    {
+     "ad": "The Next Web",
+     "link": "https://thenextweb.com/news/megaport-trading-halt-latitude-security-incident"
+    }
+   ],
+   "bulundu": "2026-12-13T12:22:00Z"
+  },
   {
    "id": "eve-online-veri-ihlali-oyuncu-kimlikleri",
    "baslik": "EVE Online data breach exposes players' real-world identities",
@@ -4458,124 +4579,6 @@
     }
    ],
    "bulundu": "2026-12-04T08:03:00Z"
-  },
-  {
-   "id": "sahte-mcp-sunuculari-claude-cursor-kripto",
-   "baslik": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "GitHub'da yayımlanan sahte MCP sunucuları, Claude ve Cursor kullanan geliştiricileri hedef alarak kripto para cüzdanlarını boşaltan zararlı yazılım dağıtıyor.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "GitHub",
-    "Claude",
-    "Cursor"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
-    }
-   ],
-   "bulundu": "2026-12-04T08:03:00Z"
-  },
-  {
-   "id": "rotterdam-limani-veri-ihlali",
-   "baslik": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-03",
-   "ozet": "Avrupa'nın en büyük limanını yöneten Rotterdam Liman İdaresi, siber saldırı sonrası çalışan iletişim bilgilerinin sızdığını açıkladı; gemi trafiğinin etkilenmediği belirtildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Port of Rotterdam",
-    "Hollanda"
-   ],
-   "ulkeler": [
-    "NL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
-    },
-    {
-     "ad": "SC Media",
-     "link": "https://www.scworld.com/brief/port-of-rotterdam-authority-investigates-data-breach"
-    }
-   ],
-   "bulundu": "2026-12-04T06:43:20Z"
-  },
-  {
-   "id": "aisi-siber-poligon-yz-modelleri-ncsc",
-   "baslik": "AI models crack AISI's hardened cyber range, NCSC urges orgs to revisit risk assessments",
-   "link": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-02",
-   "ozet": "YZ modelleri, İngiltere AI Security Institute'un sertleştirilmiş siber test ortamını aştı; NCSC kurumları risk değerlendirmelerini güncellemeye çağırdı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "AISI",
-    "NCSC",
-    "İngiltere"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:43:20Z"
-  },
-  {
-   "id": "merkez-bankalari-yz-odeme-sistemleri-endisesi",
-   "baslik": "Study Shows Central Banks Concerned About Global Payments Systems Attacks",
-   "link": "https://www.carriermanagement.com/news/2026/12/01/294462.htm",
-   "kaynak": "Carrier Management",
-   "tarih": "2026-12-01",
-   "ozet": "OMFIF ve Giesecke+Devrient anketine göre merkez bankaları, YZ ve kuantum destekli saldırıların küresel ödeme ağlarının şifrelemesini kırabileceğinden endişe ediyor.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "OMFIF",
-    "Giesecke+Devrient",
-    "ECB"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Carrier Management",
-     "link": "https://www.carriermanagement.com/news/2026/12/01/294462.htm"
-    },
-    {
-     "ad": "Cybersecurity News",
-     "link": "https://cybersecuritynews.com/central-banks-warn-ai-enabled-cyberattacks/"
-    }
-   ],
-   "bulundu": "2026-12-04T06:43:20Z"
   }
  ]
 }
