@@ -2,19 +2,105 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-13T14:25:00Z",
-  "sonDurum": "19 arama, 1 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-14T06:15:00Z",
+  "sonDurum": "22 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-13T14:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık şebekelerine yönelik geniş çaplı operasyonlar sürerken hizmet sağlayıcılardan kaynaklanan veri ihlali bildirimleri artmakta, farklı sektörlerden yerli kuruluşların fidye yazılımı gruplarının sızıntı sitelerinde yer alması sürmekte ve Siber Güvenlik Başkanlığı yaygın kullanılan bir web sunucusu yazılımındaki kritik açık için ulusal ölçekte tarama yürütmektedir; bu tablo, müşteri verileri ile internete açık sistemlerin kurumlar için başlıca risk alanı olmayı sürdürdüğünü göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların sayısı ve hızı belirgin biçimde artmakta, finans kuruluşları, kamu hizmetleri ve bulut altyapı sağlayıcıları öncelikli hedefler arasında yer almakta, ağ güvenlik cihazlarındaki kritik açıklar ise duyurulduktan kısa süre sonra, hatta duyurulmadan önce istismar edilmektedir. Kısa vadede yapay zekâ destekli oltalama ve dolandırıcılık girişimleri ile tedarikçiler üzerinden gerçekleştirilen ihlallerin artarak sürmesi beklenmektedir. Kurumların internete açık sistemlerdeki kritik güncellemeleri gecikmeksizin uygulaması, kritik hizmet sağlayıcılarının güvenlik ve veri koruma yükümlülüklerini sözleşme düzeyinde gözden geçirmesi ve fidye yazılımına karşı yedekleme ile kriz müdahale planlarını sınaması önerilmektedir.",
+  "guncellendi": "2026-12-14T06:13:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık şebekelerine yönelik kapsamlı kolluk operasyonları sürerken kişisel veri ihlali bildirimleri ve yerli şirketlerin fidye yazılımı gruplarının sızıntı sitelerinde yer alması dikkat çekmekte; Siber Güvenlik Başkanlığının yaygın kullanılan kurumsal sunucu yazılımlarındaki kritik bir açığa ilişkin uyarısı, kurumların güncelleme süreçlerini hızlandırmasını gerekli kılmaktadır. Küresel ölçekte yapay zekâ destekli saldırıların sayısı ve hızı belirgin biçimde artmakta; kamu hizmetleri, finans kuruluşları ve yazılım tedarik zincirleri bu saldırıların başlıca hedefleri arasında yer almaktadır. Kısa vadede yeni duyurulan güvenlik açıklarının saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin yoğunlaşmasının sürmesi beklenmektedir. Bu çerçevede kritik sistemlere yönelik güvenlik güncellemelerinin öncelikli olarak uygulanması, tedarikçi erişimleri ile kurum içinde kullanılan yapay zekâ araçlarının gözden geçirilmesi, çevrim dışı yedeklerin ve olay müdahale planlarının düzenli olarak sınanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart",
-   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri"
+   "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
+   "texas-maryland-issizlik-siteleri-siber-olay"
   ]
  },
  "haberler": [
+  {
+   "id": "sophos-saglik-sektoru-fidye-medyan-odeme-1-5-milyon",
+   "baslik": "Healthcare's median ransom payment hits $1.5 million",
+   "link": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-14",
+   "ozet": "Sophos'un sağlık sektörüne ilişkin fidye yazılımı raporuna göre sağlık kuruluşlarının saldırganlara ödediği medyan fidye tutarı 1,5 milyon dolara yükseldi.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Sophos"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/"
+    }
+   ],
+   "bulundu": "2026-12-14T06:11:30Z"
+  },
+  {
+   "id": "ics-yama-gunu-siemens-schneider-aralik-2026",
+   "baslik": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+   "kaynak": "SecurityWeek",
+   "tarih": "",
+   "ozet": "Siemens ve Schneider Electric, yılın son aylık güncelleme döneminde endüstriyel kontrol sistemi ürünlerindeki çok sayıda güvenlik açığını gideren yamalar yayımladı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Siemens",
+    "Schneider Electric"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/"
+    }
+   ],
+   "bulundu": "2026-12-14T06:11:30Z"
+  },
+  {
+   "id": "seva-kripto-aklama-hizmeti-cokertildi-270-milyon-avro",
+   "baslik": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
+   "link": "https://helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-07",
+   "ozet": "Alman federal polisi öncülüğündeki uluslararası operasyonda, Conti ve Rhysida fidye yazılımı gruplarının kullandığı SEVA kripto para aklama hizmeti çökertildi; dört kişi gözaltına alındı, 270 milyon avroyu aşan varlık donduruldu.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "SEVA",
+    "Conti",
+    "Rhysida",
+    "BKA"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+    },
+    {
+     "ad": "AML Watcher",
+     "link": "https://amlwatcher.com/news/bka-disrupts-major-crypto-money-laundering-service-seva-in-international-operation/"
+    },
+    {
+     "ad": "Dutch IT Channel",
+     "link": "https://www.dutchitchannel.nl/news/767034/grote-slag-tegen-cryptocriminaliteit-witwasplatform-seva-offline"
+    }
+   ],
+   "bulundu": "2026-12-14T06:11:30Z"
+  },
   {
    "id": "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart",
    "baslik": "Ransomware leak site lists Turkish victims: Polat Yol Yapı, Dorak Holding, Komart (The Gentlemen)",
@@ -822,7 +908,7 @@
    "link": "https://www.foreks.com/haber/detay/6b1b0f0c02cc4f6e734a0d24/AA/tr/cekya-da-siber-saldiri-nedeniyle-icisleri-bakanliginin-cevrim-ici-hizmetleri-durduruldu-10-12-26/",
    "kaynak": "Anadolu Ajansı (Foreks)",
    "tarih": "2026-12-10",
-   "ozet": "Çekya İçişleri Bakanlığına yönelik siber saldırı nedeniyle polis, itfaiye ve dijital kimlik hizmetleri kesintiye uğradı; bilişim sistemlerinin kapatılmasının ardından kamu hizmetlerindeki erişim kısıtlamaları sürüyor.",
+   "ozet": "Çekya İçişleri Bakanlığına yönelik siber saldırı nedeniyle Vatandaş Portalı ve mobil kimlik uygulaması kapalı kalmaya devam ediyor; nüfus, kimlik, pasaport ve ehliyet sistemleri güvenli biçimde yeniden devreye alındı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -4511,83 +4597,6 @@
     }
    ],
    "bulundu": "2026-12-04T10:58:00Z"
-  },
-  {
-   "id": "linux-cekirdegi-21-yillik-ipv6-acigi",
-   "baslik": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Linux çekirdeğinde 21 yıldır bulunan kritik bir açık, özel hazırlanmış IPv6 paketleriyle güvenlik duvarı kurallarının atlatılmasına imkân veriyor; sistemlerin güncellenmesi öneriliyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Linux"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-    }
-   ],
-   "bulundu": "2026-12-04T08:03:00Z"
-  },
-  {
-   "id": "lunex-stealer-avrupa-otelcilik-sahte-eklenti",
-   "baslik": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Lunex adlı bilgi hırsızı yazılım, sahte Google Translate tarayıcı eklentisi aracılığıyla Avrupa'daki otelcilik ve konaklama şirketlerini hedef alarak kimlik bilgilerini çalıyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Lunex Stealer",
-    "Google Translate"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
-    }
-   ],
-   "bulundu": "2026-12-04T08:03:00Z"
-  },
-  {
-   "id": "bazaarvoice-ihlali-dm-musteri-verileri",
-   "baslik": "Hackers grab dm shoppers' personal data through Bazaarvoice breach",
-   "link": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-01",
-   "ozet": "Alman perakende zinciri dm'nin müşterilerine ait kişisel veriler, ürün yorumu hizmet sağlayıcısı Bazaarvoice'u etkileyen bir ihlal sonucunda saldırganların eline geçti.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "dm",
-    "Bazaarvoice"
-   ],
-   "ulkeler": [
-    "DE",
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/"
-    }
-   ],
-   "bulundu": "2026-12-04T08:03:00Z"
   }
  ]
 }
