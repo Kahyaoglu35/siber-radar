@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-14T17:28:00Z",
-  "sonDurum": "21 arama, 2 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-15T06:25:00Z",
+  "sonDurum": "22 arama, 4 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-14T17:26:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, çok sayıda yerli şirket fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve siber dolandırıcılık şebekelerine yönelik geniş çaplı kolluk operasyonları devam etmektedir; bu durum, kurumlar açısından hizmet kesintisi, kişisel veri ihlali kaynaklı yasal yükümlülük ve itibar risklerinin arttığına işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve hacim kazandığı, söz konusu açığın kısa sürede binlerce sunucuda istismar edilerek fidye yazılımı saldırılarında kullanılmaya başlandığı ve kamu hizmetleri, finans, perakende ile enerji sektörlerinde ciddi kesintilerin ve veri sızıntılarının yaşandığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin yoğunlaşmasının sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, bu sistemlerin olası sızma izlerine karşı taranması ve çevrim dışı yedeklerin düzenli olarak sınanması önerilmektedir.",
+  "guncellendi": "2026-12-15T06:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, çok sayıda yerli şirket fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve siber dolandırıcılık şebekelerine yönelik kolluk operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerinin arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve hacim kazandığı, kamu hizmetlerinin, finans kuruluşlarının ve perakende şirketlerinin ciddi kesintiler ile veri sızıntılarıyla karşılaştığı gözlenmekte; öte yandan uluslararası kolluk iş birliğiyle büyük fidye yazılımı gruplarının altyapılarına yönelik operasyonlar da yoğunlaşmaktadır. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, çalışanların sahte teknik destek aramalarına karşı bilgilendirilmesi ve çevrim dışı yedeklerin düzenli olarak sınanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart",
@@ -16,33 +16,134 @@
  },
  "haberler": [
   {
-   "id": "ingiltere-aj-bell-new-look-boots-siber-saldirilar",
-   "baslik": "İngiltere'de iki şirkete daha siber saldırı yapıldı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-14",
-   "ozet": "İngiltere'de yatırım platformu AJ Bell'de müşteri bilgilerine yetkisiz erişildi, New Look ise olası saldırı nedeniyle çevrim içi satışlarını durdurdu; Boots ve Vestiaire Collective de veri ihlali bildirdi.",
-   "onem": 3,
+   "id": "nepal-hukumet-e-postasi-cin-baglantili-zararli-yazilim",
+   "baslik": "Chinese Hackers Hijack Nepal Government Email to Spread Malware Using Fake Flood Victim Appeals",
+   "link": "https://cybersecuritynews.com/nepal-government-email/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Çin bağlantılı hackerlar, ele geçirdikleri Nepal hükümeti e-posta hesaplarından sel mağdurlarına yardım çağrısı görünümlü iletiler göndererek zararlı yazılım yaydı.",
+   "onem": 2,
    "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "AJ Bell",
-    "New Look",
-    "Boots",
-    "Vestiaire Collective"
+    "Nepal hükümeti",
+    "Çin"
    ],
    "ulkeler": [
-    "GB"
+    "NP",
+    "CN"
    ],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/nepal-government-email/"
     }
    ],
-   "bulundu": "2026-12-14T17:22:00Z"
+   "bulundu": "2026-12-15T06:21:00Z"
+  },
+  {
+   "id": "acsc-teams-sahte-it-destek-aramalari-uyarisi",
+   "baslik": "Act now! Aussie cyber agency issues critical alert warning about fake IT support calls",
+   "link": "https://www.cyberdaily.au/security/14567-act-now-aussie-cyber-agency-issues-critical-alert-warning-of-fake-it-support-calls",
+   "kaynak": "Cyber Daily",
+   "tarih": "",
+   "ozet": "Avustralya Siber Güvenlik Merkezi, Microsoft Teams üzerinden sahte bilgi teknolojileri destek aramalarıyla on dakikadan kısa sürede kurumsal veri çalan saldırılara karşı kritik uyarı yayımladı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ACSC",
+    "Microsoft Teams",
+    "Avustralya"
+   ],
+   "ulkeler": [
+    "AU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Daily",
+     "link": "https://www.cyberdaily.au/security/14567-act-now-aussie-cyber-agency-issues-critical-alert-warning-of-fake-it-support-calls"
+    },
+    {
+     "ad": "ACSC",
+     "link": "https://cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/fake-microsoft-teams-call"
+    }
+   ],
+   "bulundu": "2026-12-15T06:21:00Z"
+  },
+  {
+   "id": "kazu-fidye-yazilimi-operatoru-fasta-tutuklandi",
+   "baslik": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-14",
+   "ozet": "Fas'ta, Yeni Zelanda'daki bir hasta portalına saldırıyla bilinen ve en az 42 kurumu hedef alan Kazu fidye yazılımı grubunun operatörü olduğundan şüphelenilen kişi tutuklandı, altyapısı ele geçirildi.",
+   "onem": 2,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Kazu",
+    "Manage My Health",
+    "Fas",
+    "Yeni Zelanda Polisi"
+   ],
+   "ulkeler": [
+    "MA",
+    "NZ"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+    }
+   ],
+   "bulundu": "2026-12-15T06:21:00Z"
+  },
+  {
+   "id": "akira-fidye-yazilimi-300-sunucu-europol-operasyonu",
+   "baslik": "Police disrupt over 300 servers and domains used by Akira ransomware",
+   "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-14",
+   "ozet": "Europol koordinasyonundaki operasyonda Akira fidye yazılımı grubuna ait 300'ü aşkın sunucu ve alan adı ele geçirildi; Romanya'da bir şüpheli yakalandı, grubun 355 milyon avro gasp ettiği tahmin ediliyor.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Akira",
+    "Europol",
+    "Romanya",
+    "Almanya"
+   ],
+   "ulkeler": [
+    "RO",
+    "DE",
+    "UA",
+    "RU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+    }
+   ],
+   "bulundu": "2026-12-15T06:21:00Z"
   },
   {
    "id": "liberty-mutual-redwire-veri-ihlali-ev-fotograflari",
@@ -71,6 +172,35 @@
     {
      "ad": "Malwarebytes",
      "link": "https://malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos"
+    }
+   ],
+   "bulundu": "2026-12-14T17:22:00Z"
+  },
+  {
+   "id": "ingiltere-aj-bell-new-look-boots-siber-saldirilar",
+   "baslik": "İngiltere'de iki şirkete daha siber saldırı yapıldı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-14",
+   "ozet": "İngiltere'de yatırım platformu AJ Bell'de müşteri bilgilerine yetkisiz erişildi, New Look ise olası saldırı nedeniyle çevrim içi satışlarını durdurdu; Boots ve Vestiaire Collective de veri ihlali bildirdi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "AJ Bell",
+    "New Look",
+    "Boots",
+    "Vestiaire Collective"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403"
     }
    ],
    "bulundu": "2026-12-14T17:22:00Z"
@@ -2003,7 +2133,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
    "kaynak": "BleepingComputer",
    "tarih": "",
-   "ozet": "Yapay zekâ bağlantılı saldırılar ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; en az yedi eyalet portallarını kapattı, Maryland ise siber saldırılar nedeniyle acil durum ilan eden ilk eyalet oldu.",
+   "ozet": "Yapay zekâ bağlantılı saldırılar ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; Maryland acil durum ilan etti, Sosyal Güvenlik İdaresi ise eyalet sistemleriyle bağlantılarını geçici olarak kesti.",
    "onem": 4,
    "tur": "saldiri",
    "gruplar": [
@@ -2013,6 +2143,7 @@
    "varliklar": [
     "Texas",
     "Maryland",
+    "Sosyal Güvenlik İdaresi",
     "ABD Çalışma Bakanlığı"
    ],
    "ulkeler": [
@@ -4504,164 +4635,6 @@
     }
    ],
    "bulundu": "2026-12-05T06:11:00Z"
-  },
-  {
-   "id": "microsoft-entra-id-305-kurulusa-sahte-cihaz-kaydi",
-   "baslik": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
-   "link": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-04",
-   "ozet": "Huntress, cihaz kodu oltalamasıyla 305 kuruluşun Microsoft Entra ID ortamına saldırganlarca 468 sahte Windows cihazı kaydedildiğini ve hesaplara kalıcı erişim sağlandığını açıkladı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "Huntress",
-    "Entra ID"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
-    }
-   ],
-   "bulundu": "2026-12-04T14:22:00Z"
-  },
-  {
-   "id": "bilecik-6-ilde-siber-dolandiricilik-19-milyon",
-   "baslik": "6 İlde Eş Zamanlı Operasyon: 19 Milyon Liralık İşlem Hacmi Ortaya Çıktı",
-   "link": "https://www.memurlar.net/haber/1186108/6-ilde-es-zamanli-operasyon-19-milyon-liralik-islem-hacmi-ortaya-cikti.html",
-   "kaynak": "Memurlar.net",
-   "tarih": "2026-12-04",
-   "ozet": "Jandarma, Bilecik merkezli altı ilde siber dolandırıcılık operasyonu düzenledi; dört şüpheli tutuklandı, iki kişi için yakalama kararı çıkarıldı ve yaklaşık 19 milyon liralık işlem hacmi tespit edildi.",
-   "onem": 4,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Jandarma Genel Komutanlığı",
-    "Bilecik"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Memurlar.net",
-     "link": "https://www.memurlar.net/haber/1186108/6-ilde-es-zamanli-operasyon-19-milyon-liralik-islem-hacmi-ortaya-cikti.html"
-    },
-    {
-     "ad": "Bilecik Yarın",
-     "link": "https://www.yarin11.com/bilecik-merkezli-5-ilde-siber-dolandiricilik-operasyonu-4-supheli-tutuklandi"
-    },
-    {
-     "ad": "Kamu Haber",
-     "link": "https://www.kamu3.com/bilecik-merkezli-5-ilde-siber-dolandiricilik-operasyonu-4-tutuklama/1404310"
-    }
-   ],
-   "bulundu": "2026-12-04T12:05:00Z"
-  },
-  {
-   "id": "patchwork-pakistan-ele-gecirilmis-e-posta-casus-yazilim",
-   "baslik": "Patchwork Hackers Hijack Trusted Emails to Spread Malware That Steals Files and Spies on Computers",
-   "link": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
-   "kaynak": "Cybersecurity News",
-   "tarih": "2026-12-04",
-   "ozet": "Patchwork grubu, ele geçirilmiş gerçek kurum hesaplarından gönderdiği e-postalar ve BADNEWS arka kapısıyla Pakistan başta olmak üzere 123 kuruluşu hedef alan casusluk kampanyaları yürüttü.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Patchwork",
-    "Group-IB",
-    "BADNEWS",
-    "Pakistan"
-   ],
-   "ulkeler": [
-    "PK"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cybersecurity News",
-     "link": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-    }
-   ],
-   "bulundu": "2026-12-04T12:05:00Z"
-  },
-  {
-   "id": "istanbul-5-ilde-yasa-disi-sorgu-sistemi-12-gozalti",
-   "baslik": "Yasa dışı sorgu sistemine 5 ilde operasyon: 12 gözaltı",
-   "link": "https://www.iscihaber.net/gundem/yasa-disi-sorgu-sistemine-5-ilde-operasyon-12-gozalti/286754",
-   "kaynak": "İşçi Haber (İHA)",
-   "tarih": "2026-12-01",
-   "ozet": "İstanbul Cumhuriyet Başsavcılığı, veri ihlallerinden elde edilen kişisel verilerin ücretli olarak sorgulatıldığı yasa dışı sisteme yönelik Siber Güvenlik Kanunu kapsamında beş ilde operasyon düzenledi; 12 şüpheli gözaltına alındı.",
-   "onem": 5,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "İstanbul Cumhuriyet Başsavcılığı",
-    "Siber Güvenlik Kanunu"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "İşçi Haber (İHA)",
-     "link": "https://www.iscihaber.net/gundem/yasa-disi-sorgu-sistemine-5-ilde-operasyon-12-gozalti/286754"
-    },
-    {
-     "ad": "Sabah",
-     "link": "https://www.sabah.com.tr/video/yasam/yasa-disi-sorgu-sistemine-5-ilde-operasyon-12-gozalti-video"
-    },
-    {
-     "ad": "Nefes",
-     "link": "https://www.nefes.com.tr/siber-uzaydaki-kisisel-verileri-yayanlara-operasyon-12-kisi-gozaltinda-168048"
-    }
-   ],
-   "bulundu": "2026-12-04T12:05:00Z"
-  },
-  {
-   "id": "acquia-veri-ihlali-musteri-kimlik-bilgileri",
-   "baslik": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-04",
-   "ozet": "Drupal tabanlı bulut platformu Acquia, kasım ayında tespit ettiği ihlalde müşteri yapılandırma verilerinin ve oturum bilgilerinin kopyalanmış olabileceğini açıkladı; müşterilerden kimlik bilgilerini yenilemeleri istendi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Acquia",
-    "Drupal"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
-    }
-   ],
-   "bulundu": "2026-12-04T12:05:00Z"
   }
  ]
 }
