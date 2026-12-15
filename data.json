@@ -2,19 +2,86 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-15T10:14:00Z",
-  "sonDurum": "22 arama, 3 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-15T12:24:00Z",
+  "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-15T10:12:30Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, çok sayıda yerli şirket fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve siber dolandırıcılık şebekelerine yönelik operasyonlar devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarını, finans ve perakende sektörlerini hedef aldığı, güvenilir yazılım güncellemeleri ve tarayıcı eklentileri üzerinden yürütülen tedarik zinciri saldırılarının da yaygınlaştığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, tedarikçi yazılımlarının güncelleme süreçleri ile çalışanların kullandığı tarayıcı eklentilerinin denetlenmesi ve çevrim dışı yedeklerin düzenli olarak sınanması önerilmektedir.",
+  "guncellendi": "2026-12-15T12:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, yerli şirketler fidye yazılımı gruplarının sızıntı sitelerinde yer almaya devam etmekte ve son bir haftada 18 ilde yürütülen operasyonlarla siber dolandırıcılık şebekelerine yönelik mücadele yoğunlaşmaktadır; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarını, finans ve perakende sektörlerini hedef aldığı, büyük bir perakende zincirinde siber saldırının tedarik ve satış süreçlerini doğrudan aksattığı ve güvenilir yazılım güncellemeleri üzerinden yürütülen tedarik zinciri saldırılarının yaygınlaştığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, siber saldırı kaynaklı kesinti senaryolarını kapsayan iş sürekliliği planlarının sınanması ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart",
-   "gaziantep-siber-dolandiricilik-14-tutuklama-3-milyar-tl"
+   "icisleri-18-ilde-siber-suc-294-gozalti-130-tutuklama",
+   "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart"
   ]
  },
  "haberler": [
+  {
+   "id": "kryptos-logic-intellexa-predator-sifir-gun-istismarlari",
+   "baslik": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+   "link": "https://securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-15",
+   "ozet": "Uluslararası Af Örgütü'nün soruşturmasına göre ABD merkezli Kryptos Logic, yaptırımlara rağmen Predator casus yazılımının üreticisi Intellexa'ya iOS ve Android için sıfır gün istismarları sağladı.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Kryptos Logic",
+    "Intellexa",
+    "Predator",
+    "Amnesty International"
+   ],
+   "ulkeler": [
+    "US",
+    "EG"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days"
+    }
+   ],
+   "bulundu": "2026-12-15T12:20:00Z"
+  },
+  {
+   "id": "icisleri-18-ilde-siber-suc-294-gozalti-130-tutuklama",
+   "baslik": "İçişleri duyurdu... 18 ilde siber suç operasyonu: 130 tutuklama",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/icisleri-duyurdu-18-ilde-siber-suc-operasyonu-130-tutuklama-2564771",
+   "kaynak": "Cumhuriyet",
+   "tarih": "2026-12-14",
+   "ozet": "İçişleri Bakanlığı, 18 il merkezli siber suç operasyonlarında son beş günde 294 şüphelinin yakalandığını, bunlardan 130'unun tutuklandığını ve 95'i hakkında adli kontrol kararı verildiğini açıkladı.",
+   "onem": 5,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "İçişleri Bakanlığı",
+    "Emniyet Genel Müdürlüğü",
+    "MASAK"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://www.cumhuriyet.com.tr/turkiye/icisleri-duyurdu-18-ilde-siber-suc-operasyonu-130-tutuklama-2564771"
+    },
+    {
+     "ad": "Yeni Alanya",
+     "link": "https://www.yenialanya.com/sosyal-yardim-yalaniyla-dolandiran-siber-ag-cokertildi-294-gozalti"
+    },
+    {
+     "ad": "T24",
+     "link": "https://t24.com.tr/gundem/siber-suclarla-mucadelede-bes-gunluk-bilanco-binlerce-hesap-ve-site-tespit-edildi-294-kisi-gozaltina-alindi,1364155"
+    }
+   ],
+   "bulundu": "2026-12-15T12:20:00Z"
+  },
   {
    "id": "deutz-serdia-guncelleme-tedarik-zinciri-yz-saldirisi",
    "baslik": "AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software",
@@ -4603,41 +4670,6 @@
     }
    ],
    "bulundu": "2026-12-05T14:11:00Z"
-  },
-  {
-   "id": "ft-anthropic-openai-devlet-destekli-hacker-zafiyeti",
-   "baslik": "Anthropic, OpenAI Cyber Failures Point to US Security Risks",
-   "link": "https://news.bgov.com/business-and-practice/anthropic-openai-cyber-failures-point-to-us-security-risks",
-   "kaynak": "Bloomberg Government",
-   "tarih": "",
-   "ozet": "Financial Times'ın aktardığı güvenlik incelemelerine göre Anthropic ve OpenAI sistemleri, Çin başta olmak üzere devlet destekli hacker gruplarının saldırılarına karşı yüksek düzeyde savunmasız durumdadır.",
-   "onem": 3,
-   "tur": "rapor",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Anthropic",
-    "OpenAI",
-    "Financial Times",
-    "Çin"
-   ],
-   "ulkeler": [
-    "US",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg Government",
-     "link": "https://news.bgov.com/business-and-practice/anthropic-openai-cyber-failures-point-to-us-security-risks"
-    },
-    {
-     "ad": "The Spectator Index (X)",
-     "link": "https://x.com/spectatorindex/status/2128943653251104955"
-    }
-   ],
-   "bulundu": "2026-12-05T10:18:00Z"
   }
  ]
 }
