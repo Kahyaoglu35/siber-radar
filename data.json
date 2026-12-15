@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-15T06:25:00Z",
-  "sonDurum": "22 arama, 4 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-15T08:12:17Z",
+  "sonDurum": "20 arama, 5 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-15T06:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, çok sayıda yerli şirket fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve siber dolandırıcılık şebekelerine yönelik kolluk operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerinin arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve hacim kazandığı, kamu hizmetlerinin, finans kuruluşlarının ve perakende şirketlerinin ciddi kesintiler ile veri sızıntılarıyla karşılaştığı gözlenmekte; öte yandan uluslararası kolluk iş birliğiyle büyük fidye yazılımı gruplarının altyapılarına yönelik operasyonlar da yoğunlaşmaktadır. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, çalışanların sahte teknik destek aramalarına karşı bilgilendirilmesi ve çevrim dışı yedeklerin düzenli olarak sınanması önerilmektedir.",
+  "guncellendi": "2026-12-15T08:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, çok sayıda yerli şirket fidye yazılımı gruplarının sızıntı sitelerinde yer almakta ve siber dolandırıcılık şebekelerine yönelik operasyonlar devam etmektedir; bu durum, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte aynı açığın yapay zekâ destekli saldırılarda ABD'de yaklaşık seksen kamu kurumunu hedef almak için kullanıldığı, finans, perakende ve kamu hizmetlerinde ciddi kesinti ve veri sızıntılarının yaşandığı, yazılım geliştirmede kullanılan yapay zekâ araçlarının da yeni bir saldırı yüzeyine dönüştüğü gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, yazılım ekiplerinin kullandığı yapay zekâ araçları ile erişim anahtarlarının denetlenmesi ve çevrim dışı yedeklerin düzenli olarak sınanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart",
@@ -15,6 +15,143 @@
   ]
  },
  "haberler": [
+  {
+   "id": "ai-hulud-zararlisi-yz-kodlama-araclari-400-depo",
+   "baslik": "AI Hulud Malware Targets Claude, Gemini and Cursor Through 400+ GitHub Repositories",
+   "link": "https://cybersecuritynews.com/ai-hulud-malware/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-14",
+   "ozet": "Çalınan GitHub erişim anahtarlarıyla 400'den fazla depoya yerleştirilen AI Hulud zararlısı, Claude Code, Gemini CLI ve Cursor gibi yapay zekâ kodlama araçlarında proje açıldığında çalışarak kimlik bilgilerini hedefliyor.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "GitHub",
+    "Shai-Hulud",
+    "Claude Code",
+    "Cursor"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ai-hulud-malware/"
+    }
+   ],
+   "bulundu": "2026-12-15T08:21:00Z"
+  },
+  {
+   "id": "microsoft-365-acigi-100-marka-sahte-e-posta",
+   "baslik": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-14",
+   "ozet": "Microsoft 365 altyapısındaki bir açık, ekim ayından bu yana GitHub, Cisco ve UBS dâhil 100'den fazla markayı taklit eden ve e-posta doğrulamalarını aşan on milyonlarca oltalama iletisinin gönderilmesine imkân verdi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Guardio",
+    "SoftSeal"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    }
+   ],
+   "bulundu": "2026-12-15T08:21:00Z"
+  },
+  {
+   "id": "barnes-noble-yotpo-ihlali-musteri-verileri",
+   "baslik": "Barnes & Noble discloses data breach exposing customer info",
+   "link": "https://bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-15",
+   "ozet": "Barnes & Noble, yorum ve puanlama hizmeti aldığı Yotpo platformunun ihlal edildiğini açıkladı; müşterilerin ad, e-posta, telefon ve sipariş bilgileri açığa çıktı, ödeme verileri etkilenmedi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Barnes & Noble",
+    "Yotpo"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info"
+    }
+   ],
+   "bulundu": "2026-12-15T08:21:00Z"
+  },
+  {
+   "id": "iphone-hotd0g-sifir-gun-acigi-uygulama-dosyalari",
+   "baslik": "New iPhone Zero-Day Lets Malicious Apps Access Private Data From Other Apps",
+   "link": "https://cybersecuritynews.com/new-iphone-zero-day",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-14",
+   "ozet": "Bir araştırmacı, iOS 15 ile iOS 27.3 arasındaki sürümleri etkileyen ve kötü amaçlı bir uygulamanın diğer uygulamaların dosyalarını okuyup değiştirmesine imkân veren yamasız bir sıfır gün açığını kamuoyuyla paylaştı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Apple",
+    "Hotd0g"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/new-iphone-zero-day"
+    }
+   ],
+   "bulundu": "2026-12-15T08:21:00Z"
+  },
+  {
+   "id": "siber-guvenlik-baskanligi-255-sozlesmeli-personel",
+   "baslik": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
+   "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/14/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak",
+   "kaynak": "Yeni Asır",
+   "tarih": "2026-12-14",
+   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, 251'i Ankara'daki merkez teşkilatında, 4'ü İstanbul'da görevlendirilmek üzere mühendis ve avukat dâhil 255 sözleşmeli personel alacak; başvurular 25 Aralık'a kadar sürecek.",
+   "onem": 3,
+   "tur": "diger",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Siber Güvenlik Başkanlığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yeni Asır",
+     "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/14/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak"
+    }
+   ],
+   "bulundu": "2026-12-15T08:21:00Z"
+  },
   {
    "id": "nepal-hukumet-e-postasi-cin-baglantili-zararli-yazilim",
    "baslik": "Chinese Hackers Hijack Nepal Government Email to Spread Malware Using Fake Flood Victim Appeals",
@@ -2369,7 +2506,7 @@
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari/4153610",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-09",
-   "ozet": "Siber Güvenlik Başkanlığı, IIS sunucularını etkileyen NemesIIS adlı kritik açık için ulusal tarama başlattı; açık üzerinden dünyada 3 binden fazla sunucuya sızıldı ve fidye yazılımı saldırıları başladı.",
+   "ozet": "Siber Güvenlik Başkanlığı, IIS sunucularını etkileyen NemesIIS açığı için ulusal tarama başlattı; açık, ABD'de NASA dâhil yaklaşık 80 kamu kurumuna yönelik yapay zekâ destekli saldırılarda kullanıldı.",
    "onem": 5,
    "tur": "acik",
    "gruplar": [
@@ -4504,134 +4641,6 @@
     {
      "ad": "Cybersecurity News",
      "link": "https://cybersecuritynews.com/g-skills-official-website-hacked"
-    }
-   ],
-   "bulundu": "2026-12-05T06:11:00Z"
-  },
-  {
-   "id": "eagerbee-arka-kapisi-rusya-belarus",
-   "baslik": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-04",
-   "ozet": "Rusya ve Belarus'taki hedeflere, 52 komutlu casusluk eklentisi içeren gelişmiş bir arka kapı yazılımıyla siber casusluk saldırıları düzenlendiği tespit edildi.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "EAGERBEE",
-    "Rusya",
-    "Belarus"
-   ],
-   "ulkeler": [
-    "RU",
-    "BY"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
-    }
-   ],
-   "bulundu": "2026-12-05T06:11:00Z"
-  },
-  {
-   "id": "github-commit-gecmisi-cince-konusan-hackerlar",
-   "baslik": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-04",
-   "ozet": "Çince konuşan bir tehdit grubunun GitHub'daki kayıt geçmişi incelendi; casusluk faaliyetlerine ait 80 binden fazla komut gün yüzüne çıktı.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "GitHub",
-    "Çin"
-   ],
-   "ulkeler": [
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
-    }
-   ],
-   "bulundu": "2026-12-05T06:11:00Z"
-  },
-  {
-   "id": "cisa-kev-pingidm-azure-api-management",
-   "baslik": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-05",
-   "ozet": "CISA, PingIDM ve Azure API Management'taki üç kritik açığı aktif istismar listesine ekledi; Azure açığının Norveç'teki enerji şirketlerine yönelik saldırılarda kullanıldığı bildirildi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CISA",
-    "Ping Identity",
-    "Microsoft",
-    "CVE-2026-139934"
-   ],
-   "ulkeler": [
-    "NO",
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    },
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    }
-   ],
-   "bulundu": "2026-12-05T06:11:00Z"
-  },
-  {
-   "id": "microsoft-cyberstrikeai-linux-sunucular",
-   "baslik": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
-   "link": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/",
-   "kaynak": "Cybersecurity News",
-   "tarih": "",
-   "ozet": "Microsoft, yapay zekâ ile yönetilen bir saldırı aracının Linux sunuculara sızmak ve müşteri verilerine erişmek için kullanıldığı konusunda kurumları uyardı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "CyberStrikeAI"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cybersecurity News",
-     "link": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/"
-    },
-    {
-     "ad": "Microsoft Tech Community",
-     "link": "https://techcommunity.microsoft.com/blog/MicrosoftDefenderATPBlog/defending-linux-in-the-age-of-ai-operated-attacks/4557210"
     }
    ],
    "bulundu": "2026-12-05T06:11:00Z"
