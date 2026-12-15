@@ -2,19 +2,152 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-15T12:24:00Z",
-  "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-15T14:26:00Z",
+  "sonDurum": "23 arama, 4 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-15T12:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, yerli şirketler fidye yazılımı gruplarının sızıntı sitelerinde yer almaya devam etmekte ve son bir haftada 18 ilde yürütülen operasyonlarla siber dolandırıcılık şebekelerine yönelik mücadele yoğunlaşmaktadır; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarını, finans ve perakende sektörlerini hedef aldığı, büyük bir perakende zincirinde siber saldırının tedarik ve satış süreçlerini doğrudan aksattığı ve güvenilir yazılım güncellemeleri üzerinden yürütülen tedarik zinciri saldırılarının yaygınlaştığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucuların güncelleme durumunun derhâl gözden geçirilmesi, siber saldırı kaynaklı kesinti senaryolarını kapsayan iş sürekliliği planlarının sınanması ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-15T14:24:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, yerli şirketler fidye yazılımı gruplarının sızıntı sitelerinde yer almaya devam etmekte ve son bir haftada çok sayıda ilde yürütülen operasyonlarla siber dolandırıcılık şebekelerine yönelik mücadele yoğunlaşmaktadır; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırganların yaygın kullanılan bir sunucu yazılımındaki açığı, yamanın yayımlanmasından yalnızca bir gün sonra istismar ederek ABD'de 80'i aşkın kamu kurumunun sistemlerine sızdığı, perakende ve finans sektörlerinde saldırıların doğrudan satış kaybına yol açtığı ve güvenilir yazılım güncellemeleri üzerinden yürütülen tedarik zinciri saldırılarının yaygınlaştığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunuculardaki kritik güncellemelerin en geç bir gün içinde uygulanması, siber saldırı kaynaklı kesinti senaryolarını kapsayan iş sürekliliği planlarının sınanması ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "icisleri-18-ilde-siber-suc-294-gozalti-130-tutuklama",
-   "fidye-sizinti-sitesi-thegentlemen-polat-yol-dorak-komart"
+   "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi",
+   "icisleri-18-ilde-siber-suc-294-gozalti-130-tutuklama"
   ]
  },
  "haberler": [
+  {
+   "id": "ab-iran-shahid-kaveh-supermarket-sogutma-yaptirim",
+   "baslik": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-15",
+   "ozet": "AB Konseyi, 700'ü aşkın Avrupa süpermarketinin soğutma sistemlerine yönelik saldırılar nedeniyle İran Devrim Muhafızlarına bağlı Shahid Kaveh siber birimine ve üç yetkiliye yaptırım uyguladı.",
+   "onem": 3,
+   "tur": "mevzuat",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Avrupa Birliği",
+    "Shahid Kaveh",
+    "İran Devrim Muhafızları",
+    "Fransa"
+   ],
+   "ulkeler": [
+    "FR",
+    "BE",
+    "IR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
+    },
+    {
+     "ad": "CyberScoop",
+     "link": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/"
+    }
+   ],
+   "bulundu": "2026-12-15T14:22:00Z"
+  },
+  {
+   "id": "citrix-netscaler-svm-yz-ajani-alti-saatlik-saldiri",
+   "baslik": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-15",
+   "ozet": "Yapay zekâ ajanı olduğu değerlendirilen bir saldırgan, Citrix NetScaler SVM'deki kritik kimlik doğrulama atlatma açığını istismar ederek altı saat içinde keşif yaptı ve yapılandırma dosyalarını çaldı.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Citrix",
+    "NetScaler",
+    "CVE-2026-141110",
+    "Defused Cyber"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+    }
+   ],
+   "bulundu": "2026-12-15T14:22:00Z"
+  },
+  {
+   "id": "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi",
+   "baslik": "ABD'de hackerların, Microsoft yazılımındaki zafiyetle federal kurumları hedef aldığı bildirildi",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-hackerlarin-microsoft-yazilimindaki-zafiyetle-federal-kurumlari-hedef-aldigi-bildirildi/4159303",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-15",
+   "ozet": "Microsoft IIS sunucularındaki NemesIIS açığını yapay zekâ desteğiyle istismar eden saldırganlar, NASA ve ABD Enerji Bakanlığı dâhil 80'i aşkın kamu kurumunun sunucularına sızdı.",
+   "onem": 4,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "NemesIIS",
+    "Microsoft",
+    "NASA",
+    "Infrawatch",
+    "SOCRadar"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/abdde-hackerlarin-microsoft-yazilimindaki-zafiyetle-federal-kurumlari-hedef-aldigi-bildirildi/4159303"
+    },
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+    },
+    {
+     "ad": "Security Affairs (96 kuruluş)",
+     "link": "https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html"
+    },
+    {
+     "ad": "Crypto Briefing",
+     "link": "https://cryptobriefing.com/chinese-speaking-hackers-ai-breach-us-government-websites"
+    }
+   ],
+   "bulundu": "2026-12-15T14:22:00Z"
+  },
+  {
+   "id": "apple-347-acik-chrome-istismar-libxslt",
+   "baslik": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-15",
+   "ozet": "Apple, 347 güvenlik açığını kapatan güncellemeler yayımladı; bunlar arasında Chrome kullanıcılarına yönelik saldırılarda istismar edilen libxslt açığı ve macOS'te uzaktan kod çalıştırmaya imkân veren açıklar bulunuyor.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Apple",
+    "Google Chrome",
+    "CVE-2026-125350",
+    "libxslt"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
+    }
+   ],
+   "bulundu": "2026-12-15T14:22:00Z"
+  },
   {
    "id": "kryptos-logic-intellexa-predator-sifir-gun-istismarlari",
    "baslik": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
@@ -382,6 +515,10 @@
     {
      "ad": "Help Net Security",
      "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
     }
    ],
    "bulundu": "2026-12-15T06:21:00Z"
@@ -1275,6 +1412,10 @@
     {
      "ad": "Cyber Security News (CISA uyarısı)",
      "link": "https://cybersecuritynews.com/vite-improper-encoding-rce-vulnerability/"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/"
     }
    ],
    "bulundu": "2026-12-13T06:19:00Z"
@@ -4543,133 +4684,6 @@
     }
    ],
    "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "ingiliz-istihbarat-sefi-yz-felaket-riski",
-   "baslik": "British Spy Chief Warns of AI's 'Catastrophic Risks' and Cyber Disruption Ahead",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "kaynak": "SecurityWeek",
-   "tarih": "",
-   "ozet": "İngiliz istihbarat şefi, yapay zekânın felaket boyutunda riskler taşıdığını ve önümüzdeki dönemde ciddi siber aksaklıklara yol açabileceğini belirterek uyarıda bulundu.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Birleşik Krallık"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "openemr-sekiz-acik-aktif-istismar",
-   "baslik": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-05",
-   "ozet": "Sağlık kayıt yazılımı OpenEMR'deki sekiz açığın aktif olarak istismar edildiği bildirildi; saldırganlar veritabanı kimlik bilgilerini çalıp web kabuğu ve arka kapı yerleştiriyor. Güncel sürüme geçilmesi önerilmektedir.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "OpenEMR",
-    "VulnCheck",
-    "CVE-2026-24849",
-    "CVE-2026-32238"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-    }
-   ],
-   "bulundu": "2026-12-05T14:11:00Z"
-  },
-  {
-   "id": "cin-baglantili-hackerlar-artex-abd-kurumlari",
-   "baslik": "Çin bağlantılı hackerların, yapay zeka kullanarak bazı ABD kurumlarına sızmış olabileceği iddiası",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-05",
-   "ozet": "The New York Times'ın aktardığı iddiaya göre Çin bağlantılı hackerlar, ARTEX adlı yapay zekâ aracıyla ABD devlet sistemlerine sızmış olabilir; FBI da otonom yapay zekâ saldırılarına karşı uyardı.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ARTEX",
-    "CIA",
-    "FBI",
-    "ABD Tarım Bakanlığı",
-    "Çin"
-   ],
-   "ulkeler": [
-    "US",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-baglantili-hackerlarin-yapay-zeka-kullanarak-bazi-abd-kurumlarina-sizmis-olabilecegi-iddiasi/4148745"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
-    },
-    {
-     "ad": "Bloomberg",
-     "link": "https://bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    }
-   ],
-   "bulundu": "2026-12-05T14:11:00Z"
-  },
-  {
-   "id": "alibaba-cloud-cli-yz-ajanlari-istem-enjeksiyonu",
-   "baslik": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-04",
-   "ozet": "Alibaba Cloud'un komut satırı aracı, hata yanıtları üzerinden yapay zekâ ajanlarından kullanıcı ve sistem bilgisi talep etti; şirket bunun otomatik kötüye kullanıma karşı alınmış bir önlem olduğunu açıkladı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Alibaba Cloud",
-    "V2EX",
-    "Çin"
-   ],
-   "ulkeler": [
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-    }
-   ],
-   "bulundu": "2026-12-05T14:11:00Z"
   }
  ]
 }
