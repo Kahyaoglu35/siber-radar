@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-16T10:18:00Z",
-  "sonDurum": "24 arama, 1 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-16T12:23:00Z",
+  "sonDurum": "23 arama, 3 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-16T10:17:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülürken enerji, savunma ve kamu kurumlarını hedef alan devlet destekli siber casusluk faaliyetleri tespit edilmiş, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve çok sayıda ilde yürütülen siber dolandırıcılık operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırılarla ABD'de 80'i aşkın kamu kurumunun sistemlerine sızıldığı ve büyük bir sigorta şirketinin hizmetlerinin haftalarca aksadığı, sanallaştırma altyapılarındaki kritik açıkların ise fidye yazılımı gruplarınca kısa sürede istismar edildiği gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucular ile sanallaştırma sistemlerindeki kritik güncellemelerin en geç bir gün içinde uygulanması, uzun süreli hizmet kesintilerine karşı iş sürekliliği planlarının gözden geçirilmesi ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-16T12:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülürken enerji, savunma ve kamu kurumlarını hedef alan devlet destekli siber casusluk faaliyetleri tespit edilmiş, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve çok sayıda ilde yürütülen siber dolandırıcılık operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırılarla ABD'de 80'i aşkın kamu kurumunun sistemlerine sızıldığı, sigorta sektöründe birden fazla büyük şirketin saldırı bildirdiği ve aynı web sunucusu açığının güvenlik firmaları dâhil özel sektör kuruluşlarında da veri ihlallerine yol açtığı gözlenmektedir; bazı ülkelerin vatandaşlarını olası hizmet kesintilerine karşı hazırlıklı olmaya çağırması, tehdidin toplumsal bir boyut kazandığını göstermektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucular ile kurumsal iş uygulamalarındaki kritik güncellemelerin en geç bir gün içinde uygulanması, uzun süreli hizmet kesintilerine karşı iş sürekliliği planlarının gözden geçirilmesi ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "caspian-raven-rus-casusluk-turkiye-36-kurum",
@@ -16,12 +16,95 @@
  },
  "haberler": [
   {
+   "id": "sap-netweaver-saml-acigi-istismar-girisimleri",
+   "baslik": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-16",
+   "ozet": "SAP NetWeaver'daki en yüksek önem derecesine sahip kimlik doğrulama açığının, sahte oturum yanıtlarıyla yönetici hesaplarını ele geçirmeye yönelik otomatik saldırı girişimlerinde hedef alındığı bildirildi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "SAP",
+    "Onapsis",
+    "CVE-2026-120017"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+    }
+   ],
+   "bulundu": "2026-12-16T12:17:00Z"
+  },
+  {
+   "id": "kanada-vatandaslara-siber-kesinti-hazirlik-cagrisi",
+   "baslik": "Kanada'dan siber saldırılara karşı hazırlıklı olma çağrısı",
+   "link": "https://ensonhaber.com/kanadadan-siber-saldirilara-karsi-hazirlikli-olma-cagrisi-h1591660",
+   "kaynak": "Ensonhaber",
+   "tarih": "2026-12-16",
+   "ozet": "Kanada hükümeti, olası siber saldırı kaynaklı kesintilere karşı vatandaşlara güçlü parola, çok faktörlü doğrulama, bir miktar nakit ve önemli belgelerin basılı kopyalarını bulundurma çağrısı yaptı.",
+   "onem": 3,
+   "tur": "diger",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Kanada hükümeti"
+   ],
+   "ulkeler": [
+    "CA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Ensonhaber",
+     "link": "https://ensonhaber.com/kanadadan-siber-saldirilara-karsi-hazirlikli-olma-cagrisi-h1591660"
+    },
+    {
+     "ad": "Türkgün",
+     "link": "https://www.turkgun.com/bilim-teknoloji/kanadadan-siber-saldiri-uyarisi-vatandaslara-hazirlikli-olun-cagrisi/426586"
+    }
+   ],
+   "bulundu": "2026-12-16T12:17:00Z"
+  },
+  {
+   "id": "etherscan-nemesiis-iis2bleed-sunucu-ihlali",
+   "baslik": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-14",
+   "ozet": "Ethereum blok zinciri gezgini Etherscan, NemesIIS ve IIS2Bleed açıklarının istismarıyla bazı sunucularının ele geçirildiğini açıkladı; anahtar ve kimlik bilgileri yenilenirken etkinin kapsamı araştırılıyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Etherscan",
+    "NemesIIS",
+    "IIS2Bleed",
+    "CVE-2026-142748"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+    }
+   ],
+   "bulundu": "2026-12-16T12:17:00Z"
+  },
+  {
    "id": "allstate-yz-destekli-siber-saldiri-hizmet-kesintisi",
    "baslik": "Allstate blames service disruptions on AI-driven cyberattacks",
    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
    "kaynak": "BleepingComputer",
    "tarih": "2026-12-16",
-   "ozet": "ABD'nin büyük sigorta şirketlerinden Allstate, kasım ortasından bu yana süren hizmet kesintilerinin yapay zekâ destekli siber saldırılardan kaynaklandığını ABD Menkul Kıymetler ve Borsa Komisyonuna bildirdi.",
+   "ozet": "ABD'li sigorta şirketi Allstate, kasım ortasından bu yana süren hizmet kesintilerinin yapay zekâ destekli siber saldırılardan kaynaklandığını açıkladı; MetLife ve Athene'in de olay bildirmesiyle sektörde bir saldırı dalgası dikkat çekiyor.",
    "onem": 4,
    "tur": "saldiri",
    "gruplar": [
@@ -30,6 +113,8 @@
    ],
    "varliklar": [
     "Allstate",
+    "MetLife",
+    "Athene",
     "SEC"
    ],
    "ulkeler": [
@@ -43,6 +128,10 @@
     {
      "ad": "SEC (Form 8-K)",
      "link": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+    },
+    {
+     "ad": "SecurityWeek (sigorta sektörü)",
+     "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
     }
    ],
    "bulundu": "2026-12-16T10:15:00Z"
@@ -282,6 +371,10 @@
     {
      "ad": "Security Affairs",
      "link": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
     }
    ],
    "bulundu": "2026-12-16T06:27:00Z"
@@ -3001,7 +3094,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
    "kaynak": "BleepingComputer",
    "tarih": "",
-   "ozet": "Yapay zekâ bağlantılı saldırılar ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; Maryland acil durum ilan etti, Sosyal Güvenlik İdaresi ise eyalet sistemleriyle bağlantılarını geçici olarak kesti.",
+   "ozet": "Yapay zekâ bağlantılı saldırılar ABD'de en az 17 eyaletin işsizlik yardımı sistemlerini hedef aldı; Maryland acil durum ilan etti, Missouri ve Virginia valileri de ek önlemler açıkladı.",
    "onem": 4,
    "tur": "saldiri",
    "gruplar": [
@@ -3011,8 +3104,9 @@
    "varliklar": [
     "Texas",
     "Maryland",
-    "Sosyal Güvenlik İdaresi",
-    "ABD Çalışma Bakanlığı"
+    "Missouri",
+    "Virginia",
+    "Sosyal Güvenlik İdaresi"
    ],
    "ulkeler": [
     "US"
@@ -4579,120 +4673,6 @@
     }
    ],
    "bulundu": "2026-12-07T10:24:00Z"
-  },
-  {
-   "id": "microsoft-exchange-sifir-gun-acigi-aktif-istismar",
-   "baslik": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-07",
-   "ozet": "Microsoft'un şirket içi Exchange sunucularının web posta arayüzündeki sıfırıncı gün açığı aktif olarak istismar ediliyor; aralık güncellemeleri açığı kapatmadı, CISA federal kurumlara acil önlem talimatı verdi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "Exchange Server",
-    "CVE-2026-145693",
-    "Proofpoint"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/exchange-server-0-day-exploited"
-    },
-    {
-     "ad": "Cyber Security News (X)",
-     "link": "https://x.com/The_Cyber_News/status/2129789997163388941"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-    }
-   ],
-   "bulundu": "2026-12-07T08:11:27Z"
-  },
-  {
-   "id": "lg-energy-solution-siber-saldiri-kuresel-uretim-durdu",
-   "baslik": "Güney Koreli LG Energy Solution, siber saldırı nedeniyle dünya genelindeki üretimini durdurdu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/guney-koreli-lg-energy-solution-siber-saldiri-nedeniyle-dunya-genelindeki-uretimini-durdurdu/4150007",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-07",
-   "ozet": "Güney Koreli batarya üreticisi LG Energy Solution, siber saldırı nedeniyle dünya genelindeki fabrikalarında durdurduğu üretime yeniden başladı; veri sızıntısı olup olmadığı henüz doğrulanmadı.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "LG Energy Solution",
-    "LG CNS",
-    "Güney Kore"
-   ],
-   "ulkeler": [
-    "KR",
-    "US",
-    "CN",
-    "PL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/ekonomi/guney-koreli-lg-energy-solution-siber-saldiri-nedeniyle-dunya-genelindeki-uretimini-durdurdu/4150007"
-    },
-    {
-     "ad": "WMTW (AP)",
-     "link": "https://www.wmtw.com/article/south-korea-lg-energy-solution-cyberattack/74625966"
-    },
-    {
-     "ad": "CNBC-e",
-     "link": "https://cnbce.com/haberler/batarya-devine-siber-saldiri-tum-fabrikalarda-uretim-durdu-h43421"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/"
-    }
-   ],
-   "bulundu": "2026-12-07T06:25:00Z"
-  },
-  {
-   "id": "transnet-guney-afrika-limanlari-siber-olay-mucbir-sebep",
-   "baslik": "Transnet declares force majeure after cyber incident disrupts South African ports",
-   "link": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-07",
-   "ozet": "Güney Afrika'nın liman işletmecisi Transnet, terminal işletim sisteminde zararlı yazılım tespit edilmesi üzerine sistemleri izole etti; beş konteyner terminalinde aksama yaşanınca mücbir sebep ilan edildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Transnet",
-    "Transnet Port Terminals",
-    "Güney Afrika"
-   ],
-   "ulkeler": [
-    "ZA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/ekonomi/guney-afrikada-limanlara-yonelik-siber-saldiri-nedeniyle-mucbir-sebep-ilan-edildi/4150417"
-    }
-   ],
-   "bulundu": "2026-12-07T06:25:00Z"
   }
  ]
 }
