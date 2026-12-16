@@ -2,19 +2,180 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-15T14:26:00Z",
-  "sonDurum": "23 arama, 4 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-16T06:33:00Z",
+  "sonDurum": "27 arama, 5 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-15T14:24:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülmekte, yerli şirketler fidye yazılımı gruplarının sızıntı sitelerinde yer almaya devam etmekte ve son bir haftada çok sayıda ilde yürütülen operasyonlarla siber dolandırıcılık şebekelerine yönelik mücadele yoğunlaşmaktadır; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırganların yaygın kullanılan bir sunucu yazılımındaki açığı, yamanın yayımlanmasından yalnızca bir gün sonra istismar ederek ABD'de 80'i aşkın kamu kurumunun sistemlerine sızdığı, perakende ve finans sektörlerinde saldırıların doğrudan satış kaybına yol açtığı ve güvenilir yazılım güncellemeleri üzerinden yürütülen tedarik zinciri saldırılarının yaygınlaştığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunuculardaki kritik güncellemelerin en geç bir gün içinde uygulanması, siber saldırı kaynaklı kesinti senaryolarını kapsayan iş sürekliliği planlarının sınanması ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-16T06:31:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülürken enerji, savunma ve kamu kurumlarını hedef alan devlet destekli siber casusluk faaliyetleri tespit edilmiş, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve çok sayıda ilde yürütülen siber dolandırıcılık operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırganların aynı açığı istismar ederek ABD'de nükleer araştırma tesisleri dâhil 80'i aşkın kamu kurumunun sistemlerine sızdığı, siber güvenlik şirketlerinin ve ödeme altyapılarının da veri ihlallerinden etkilendiği gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunuculardaki kritik güncellemelerin en geç bir gün içinde uygulanması, yapay zekâ araçlarının kullanımında kişisel verilerin korunmasına yönelik kurum içi kuralların netleştirilmesi ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi",
-   "icisleri-18-ilde-siber-suc-294-gozalti-130-tutuklama"
+   "caspian-raven-rus-casusluk-turkiye-36-kurum",
+   "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi"
   ]
  },
  "haberler": [
+  {
+   "id": "trend-micro-nemesiis-is-ortagi-portali-veri-ihlali",
+   "baslik": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-15",
+   "ozet": "Trend Micro, NemesIIS açığının istismarı sonucunda bir sunucudaki iş ortağı portalı verilerinin (ad, e-posta, kullanıcı adı ve parola) ele geçirildiğini açıkladı; ürünlerin etkilenmediği belirtildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Trend Micro",
+    "NemesIIS",
+    "CVE-2026-142748"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/trend-micro-data-breach/"
+    },
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html"
+    }
+   ],
+   "bulundu": "2026-12-16T06:27:00Z"
+  },
+  {
+   "id": "redsys-odeme-ag-gecidi-ihlali-500-bin-kart",
+   "baslik": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-15",
+   "ozet": "İspanyol ödeme altyapısı Redsys, e-ticaret ödeme ağ geçidinin bir bölümüne sızıldığını doğruladı; yerel basına göre yaklaşık 500 bin kartın numara, son kullanma tarihi ve güvenlik kodu açığa çıkmış olabilir.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Redsys",
+    "İspanya"
+   ],
+   "ulkeler": [
+    "ES"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+    }
+   ],
+   "bulundu": "2026-12-16T06:27:00Z"
+  },
+  {
+   "id": "kvkk-baskani-bilir-yz-veri-koruma-yukumlulugu",
+   "baslik": "KVKK Başkanı Bilir'den \"Yapay zeka kullanımı veri koruma yükümlülüğünü ortadan kaldırmaz\" uyarısı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kvkk-baskani-bilirden-yapay-zeka-kullanimi-veri-koruma-yukumlulugunu-ortadan-kaldirmaz-uyarisi/4156569",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-12",
+   "ozet": "KVKK Başkanı Faruk Bilir, yapay zekâ kullanımının kişisel verileri koruma yükümlülüğünü ortadan kaldırmadığını vurgulayarak hukuka uygunluk, amaçla sınırlılık ve şeffaflık ilkelerine uyulması gerektiğini belirtti.",
+   "onem": 3,
+   "tur": "mevzuat",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "KVKK",
+    "Faruk Bilir"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kvkk-baskani-bilirden-yapay-zeka-kullanimi-veri-koruma-yukumlulugunu-ortadan-kaldirmaz-uyarisi/4156569"
+    }
+   ],
+   "bulundu": "2026-12-16T06:27:00Z"
+  },
+  {
+   "id": "bilisim-altyapilari-acik-tehdidi-yapay-zekayla-buyuyor",
+   "baslik": "Bilişim altyapılarındaki güvenlik açığı tehdidi yapay zekayla büyüyor",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bilisim-altyapilarindaki-guvenlik-acigi-tehdidi-yapay-zekayla-buyuyor/4155418",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-11",
+   "ozet": "Google verilerine göre açıklanan güvenlik açıkları ocakta 5.045'ten ağustosta 10.740'a çıktı; yapay zekâyla bulunan açıkların yarısı uzaktan komut çalıştırmaya imkân veriyor.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Google Threat Intelligence Group",
+    "Siber Güvenlik Başkanlığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bilisim-altyapilarindaki-guvenlik-acigi-tehdidi-yapay-zekayla-buyuyor/4155418"
+    }
+   ],
+   "bulundu": "2026-12-16T06:27:00Z"
+  },
+  {
+   "id": "caspian-raven-rus-casusluk-turkiye-36-kurum",
+   "baslik": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-09",
+   "ozet": "Rusya bağlantılı olduğu değerlendirilen Caspian Raven grubu, nisandan bu yana Türkiye dâhil altı ülkede enerji, savunma, kamu ve havacılık alanlarındaki 36 kurumu siber casusluk amacıyla hedef aldı.",
+   "onem": 4,
+   "tur": "saldiri",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Caspian Raven",
+    "Check Point Research",
+    "Rusya",
+    "Kazakistan"
+   ],
+   "ulkeler": [
+    "KZ",
+    "TR",
+    "UZ",
+    "AZ",
+    "GE",
+    "AM",
+    "RU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+    },
+    {
+     "ad": "The Record",
+     "link": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
+    }
+   ],
+   "bulundu": "2026-12-16T06:27:00Z"
+  },
   {
    "id": "ab-iran-shahid-kaveh-supermarket-sogutma-yaptirim",
    "baslik": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
@@ -84,7 +245,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/abdde-hackerlarin-microsoft-yazilimindaki-zafiyetle-federal-kurumlari-hedef-aldigi-bildirildi/4159303",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-15",
-   "ozet": "Microsoft IIS sunucularındaki NemesIIS açığını yapay zekâ desteğiyle istismar eden saldırganlar, NASA ve ABD Enerji Bakanlığı dâhil 80'i aşkın kamu kurumunun sunucularına sızdı.",
+   "ozet": "NemesIIS açığını yapay zekâ desteğiyle istismar eden saldırganlar, NASA, ABD Enerji Bakanlığı ve nükleer laboratuvarlar dâhil 80'i aşkın kamu kurumunun sunucularına sızdı.",
    "onem": 4,
    "tur": "saldiri",
    "gruplar": [
@@ -4542,145 +4703,6 @@
     {
      "ad": "Malwarebytes",
      "link": "https://malwarebytes.com/blog/news/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "college-board-veri-ihlali-sifre-degisikligi",
-   "baslik": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "kaynak": "BleepingComputer",
-   "tarih": "",
-   "ozet": "ABD'de üniversite giriş sınavlarını düzenleyen College Board, yetkisiz şifre değişikliklerinin ardından veri ihlali yaşandığını doğruladı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "College Board"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "mixpanel-yeni-guvenlik-ihlali",
-   "baslik": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "kaynak": "BleepingComputer",
-   "tarih": "",
-   "ozet": "Analitik hizmeti sağlayıcısı Mixpanel, müşterilerini etkileyen yeni bir güvenlik ihlali yaşandığını duyurdu.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Mixpanel"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "pypi-sekiz-zararli-paket-gizli-yazilim",
-   "baslik": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Python paket deposu PyPI'da, gizli zararlı yazılımı bağımlılıkları anahtar olarak kullanarak etkinleştiren sekiz kötü amaçlı paket tespit edildi.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "PyPI"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "glinet-ihlal-mudahalesinde-ters-kabuk",
-   "baslik": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "kaynak": "BleepingComputer",
-   "tarih": "",
-   "ozet": "Yönlendirici üreticisi GL.iNet, bir güvenlik ihlaline müdahale sürecinde müşterilerine ait cihazlarda uzaktan erişim sağlayan ters kabuk bağlantıları kullandığını kabul etti.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "GL.iNet"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-    }
-   ],
-   "bulundu": "2026-12-06T06:22:00Z"
-  },
-  {
-   "id": "yunanistan-vergi-portali-siber-saldiri",
-   "baslik": "Greece takes tax portal offline after cyberattack on government systems",
-   "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
-   "kaynak": "Security Affairs",
-   "tarih": "",
-   "ozet": "Yunanistan, kamu sistemlerine yönelik siber saldırının ardından vergi portalını erişime kapattı; vatandaşların dijital hizmet şifrelerini artık altı ayda bir değiştirmeleri gerekecek.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Yunanistan",
-    "AADE"
-   ],
-   "ulkeler": [
-    "GR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html"
-    },
-    {
-     "ad": "To Vima",
-     "link": "https://tovima.com/society/greek-authorities-probe-new-cyberattack-on-state-systems-taxpayer-data-breach"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-enformasyon-sistemlerine-yonelik-siber-saldiri-nedeniyle-vatandaslara-sifre-degistirme-tavsiyesi/4150241"
-    },
-    {
-     "ad": "Anadolu Ajansı (şifre kuralı)",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yunanistanda-vatandaslar-siber-saldirilara-karsi-dijital-hizmet-sifrelerini-6-ayda-bir-degistirecek/4154668"
     }
    ],
    "bulundu": "2026-12-06T06:22:00Z"
