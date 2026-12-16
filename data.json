@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-16T12:23:00Z",
-  "sonDurum": "23 arama, 3 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-16T14:15:00Z",
+  "sonDurum": "21 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-16T12:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülürken enerji, savunma ve kamu kurumlarını hedef alan devlet destekli siber casusluk faaliyetleri tespit edilmiş, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve çok sayıda ilde yürütülen siber dolandırıcılık operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırılarla ABD'de 80'i aşkın kamu kurumunun sistemlerine sızıldığı, sigorta sektöründe birden fazla büyük şirketin saldırı bildirdiği ve aynı web sunucusu açığının güvenlik firmaları dâhil özel sektör kuruluşlarında da veri ihlallerine yol açtığı gözlenmektedir; bazı ülkelerin vatandaşlarını olası hizmet kesintilerine karşı hazırlıklı olmaya çağırması, tehdidin toplumsal bir boyut kazandığını göstermektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesinin ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucular ile kurumsal iş uygulamalarındaki kritik güncellemelerin en geç bir gün içinde uygulanması, uzun süreli hizmet kesintilerine karşı iş sürekliliği planlarının gözden geçirilmesi ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-16T14:14:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürdürülürken enerji, savunma ve kamu kurumlarını hedef alan devlet destekli siber casusluk faaliyetleri tespit edilmiş, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve çok sayıda ilde yürütülen siber dolandırıcılık operasyonları devam etmektedir; bu tablo, kurumlar açısından hizmet kesintisi, kişisel veri ihlalinden doğan yasal yükümlülük ve itibar risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırılarla ABD'de 80'i aşkın kamu kurumunun sistemlerine sızıldığı, sigorta sektöründe birden fazla büyük şirketin saldırı bildirdiği ve yaygın kullanılan web sitesi eklentileri ile yazılım paketlerinin ele geçirilerek çok sayıda kuruluşa zararlı yazılım dağıtıldığı gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesi, kendi kendine yayılan zararlı yazılımların etki alanını genişletmesi ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık sunucular ile kurumsal iş uygulamalarındaki kritik güncellemelerin en geç bir gün içinde uygulanması, kullanılan üçüncü taraf yazılım ve eklentilerin güvenilirliğinin sürekli denetlenmesi ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "caspian-raven-rus-casusluk-turkiye-36-kurum",
@@ -15,6 +15,63 @@
   ]
  },
  "haberler": [
+  {
+   "id": "popup-maker-bildirim-akisi-wordpress-arka-kapi",
+   "baslik": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-14",
+   "ozet": "Popup Maker eklentisinin bildirim akışı ele geçirilerek yönetici oturumları üzerinden sahte eklenti kuruldu; yaklaşık 300 bin WordPress sitesinin risk altında olduğu değerlendiriliyor.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "WordPress",
+    "Popup Maker",
+    "Wordfence"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+    }
+   ],
+   "bulundu": "2026-12-16T14:12:00Z"
+  },
+  {
+   "id": "zotero-mcp-sunucusu-ele-gecirilmis-surum-zararli",
+   "baslik": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-14",
+   "ozet": "Yapay zekâ asistanlarıyla kullanılan zotero-mcp-server paketinin bakımcı hesabı ele geçirildi; yayımlanan 0.18.1 sürümü Windows ve macOS sistemlerine zararlı yazılım bulaştırdı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Zotero",
+    "PyPI",
+    "Endor Labs"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+    },
+    {
+     "ad": "Endor Labs",
+     "link": "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper"
+    }
+   ],
+   "bulundu": "2026-12-16T14:12:00Z"
+  },
   {
    "id": "sap-netweaver-saml-acigi-istismar-girisimleri",
    "baslik": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
@@ -4613,63 +4670,6 @@
     {
      "ad": "Karar",
      "link": "https://www.karar.com/guncel-haberler/icisleri-bakanligi-siber-suc-operasyonlarinda-5-gunde-221-supheli-2088556"
-    }
-   ],
-   "bulundu": "2026-12-07T10:24:00Z"
-  },
-  {
-   "id": "openmage-magento-sifir-gun-web-kabugu",
-   "baslik": "Hackers Exploit OpenMage Magento Zero-Day Flaw to Install Web Shells on E-Commerce Servers",
-   "link": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Saldırganlar, OpenMage Magento e-ticaret platformundaki bir sıfırıncı gün açığını istismar ederek e-ticaret sunucularına web kabuğu yerleştiriyor.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "OpenMage",
-    "Magento"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/"
-    }
-   ],
-   "bulundu": "2026-12-07T10:24:00Z"
-  },
-  {
-   "id": "nvidia-gpu-acigi-guney-kore-yz-veri-merkezi",
-   "baslik": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea's AI Data Center and Install Malware",
-   "link": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Saldırganlar, NVIDIA grafik sürücüsündeki açıkları kullanarak NHN Cloud'un sanallaştırma altyapısına ve Güney Kore'nin Ulusal Yapay Zekâ Veri Merkezi'ne sızdı ve zararlı yazılım yerleştirdi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "NVIDIA",
-    "Güney Kore"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
     }
    ],
    "bulundu": "2026-12-07T10:24:00Z"
