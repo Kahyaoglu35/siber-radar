@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-17T06:23:00Z",
-  "sonDurum": "22 arama, 14 yeni, 5 birleştirildi"
+  "sonTarama": "2026-12-17T08:06:37Z",
+  "sonDurum": "21 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-17T06:21:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de internete açık kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürerken kamu, enerji ve savunma alanlarındaki kurumları hedef alan devlet destekli casusluk faaliyetleri, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve üçüncü taraf hizmet sağlayıcılardan kaynaklanan kişisel veri ihlalleri öne çıkmakta; bu durum kurumlar açısından hizmet kesintisi, yasal yükümlülük ve itibar kaybı risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırıların ABD Adalet Bakanlığı dâhil çok sayıda kamu kurumunun sistemlerine ulaştığı, yaygın kullanılan güvenlik duvarı ve uzaktan erişim ürünlerindeki en yüksek önem derecesine sahip açıkların aktif olarak istismar edildiği ve yazılım geliştirme altyapılarının ele geçirilmesiyle tedarik zinciri risklerinin büyüdüğü gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesi ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık güvenlik duvarı, uzaktan erişim ve web sunucularındaki kritik güncellemelerin en geç bir gün içinde uygulanması, yazılım geliştirme ve dağıtım hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-17T08:07:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de internete açık kurumsal web sunucularını etkileyen kritik bir açığa yönelik ulusal tarama sürerken kamu, enerji ve savunma alanlarındaki kurumları hedef alan devlet destekli casusluk faaliyetleri, yerli şirketlerin fidye yazılımı gruplarınca hedef alınması ve üçüncü taraf hizmet sağlayıcılardan kaynaklanan kişisel veri ihlalleri öne çıkmakta; bu durum kurumlar açısından hizmet kesintisi, yasal yükümlülük ve itibar kaybı risklerini artırmaktadır. Küresel ölçekte yapay zekâ destekli saldırıların ABD Adalet Bakanlığı dâhil çok sayıda kamu kurumunun sistemlerine ulaştığı, yaygın kullanılan güvenlik duvarı ve uzaktan erişim ürünlerindeki en yüksek önem derecesine sahip açıkların aktif olarak istismar edildiği, yazılım geliştirme altyapılarının ele geçirilmesiyle tedarik zinciri risklerinin büyüdüğü ve yapay zekâ modellerinin açıkları istismar etme yeteneğinin hızla geliştiği gözlenmektedir. Kısa vadede yeni duyurulan kritik açıkların saatler içinde istismar edilmesi ve yıl sonu döneminde fidye yazılımı ile oltalama girişimlerinin artarak sürmesi beklenmektedir. Bu çerçevede internete açık güvenlik duvarı, uzaktan erişim ve web sunucularındaki kritik güncellemelerin en geç bir gün içinde uygulanması, yazılım geliştirme ve dağıtım hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve çevrim dışı yedeklerin düzenli olarak doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "abd-adalet-bakanligi-acil-iletisim-sistemi-nemesiis-ihlali",
@@ -15,6 +15,68 @@
   ]
  },
  "haberler": [
+  {
+   "id": "omega-cevrim-ici-magaza-veri-ihlali",
+   "baslik": "OMEGA says hackers accessed customer data in breach",
+   "link": "https://mezha.net/eng/news/mezha-e072eaf712125b643da2eacd_omega_says_hackers",
+   "kaynak": "Mezha",
+   "tarih": "2026-12-17",
+   "ozet": "İsviçreli saat üreticisi OMEGA, çevrim içi mağazasını ödeme sağlayıcılarına bağlayan üçüncü taraf bileşendeki açık nedeniyle 2017-2021 dönemine ait sipariş verilerine yetkisiz erişildiğini açıkladı; kart bilgileri etkilenmedi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "OMEGA",
+    "Swatch Group"
+   ],
+   "ulkeler": [
+    "CH"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Mezha",
+     "link": "https://mezha.net/eng/news/mezha-e072eaf712125b643da2eacd_omega_says_hackers"
+    }
+   ],
+   "bulundu": "2026-12-17T08:06:30Z"
+  },
+  {
+   "id": "openai-gpt-6-cyber-nginx-istismari-calisma-aninda-uyarlama",
+   "baslik": "OpenAI shows GPT-6 Cyber adapting an NGINX exploit at runtime",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "kaynak": "OpenAI",
+   "tarih": "2026-12-15",
+   "ozet": "OpenAI, GPT-6 Cyber modelinin yoğun yük altındaki test sunucusunda NGINX açığına yönelik istismarı çalışma anında uyarlayarak her denemede kod çalıştırmayı başardığını açıkladı; geleneksel istismar betiği ise başarısız oldu.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "OpenAI",
+    "GPT-6 Cyber",
+    "NGINX"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "OpenAI",
+     "link": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+     "ad": "Unite.AI",
+     "link": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"
+    },
+    {
+     "ad": "OpenAI (X)",
+     "link": "https://x.com/OpenAI/status/2132963443158511930"
+    }
+   ],
+   "bulundu": "2026-12-17T08:06:30Z"
+  },
   {
    "id": "oracle-aralik-2026-797-acik-yamasi",
    "baslik": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
@@ -4579,71 +4641,6 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
-    }
-   ],
-   "bulundu": "2026-12-08T06:25:00Z"
-  },
-  {
-   "id": "nato-rutte-yz-sifreleme-sistemleri-uyarisi",
-   "baslik": "NATO Genel Sekreteri Rutte: Yapay zeka ittifakın şifreleme sistemlerini beklenenden daha erken kırabilir",
-   "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "",
-   "ozet": "NATO Genel Sekreteri Mark Rutte, yapay zekâdaki hızlı ilerlemenin ittifakın şifreleme sistemlerini beklenenden daha erken kırabileceği uyarısında bulundu.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "NATO",
-    "Mark Rutte"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093"
-    }
-   ],
-   "bulundu": "2026-12-08T06:25:00Z"
-  },
-  {
-   "id": "nestle-emperador-fidye-80-milyon-dolar",
-   "baslik": "Nestlé Faces $80 Million Ransom Demand After Alleged Cyber Breach",
-   "link": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Nestlé, iki hacker grubunun yaklaşık bir milyon kaydı çaldığını iddia ettiği saldırıda çalışan, tüketici ve iş ortağı verilerine erişildiğini doğruladı; Emperador grubu 80 milyon dolar fidye talep etmişti.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Nestlé",
-    "Emperador"
-   ],
-   "ulkeler": [
-    "CH"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/"
-    },
-    {
-     "ad": "Cyber Security News (X)",
-     "link": "https://x.com/The_Cyber_News/status/2130140228174434777"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/"
     }
    ],
    "bulundu": "2026-12-08T06:25:00Z"
