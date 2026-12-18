@@ -2,19 +2,138 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-18T09:28:00Z",
-  "sonDurum": "22 arama, 9 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-18T08:22:00Z",
+  "sonDurum": "24 arama, 4 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-18T09:25:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de son bir haftada kişisel veri ihlali bildirimleri, fidye yazılımı gruplarının yerli şirketleri hedef alan sızıntı ilanları ve geniş çaplı siber dolandırıcılık operasyonları öne çıkmış; bu tablo, kurumların müşteri ve çalışan verilerinin korunması ile tedarikçi kaynaklı riskler bakımından yasal ve itibari sorumluluklarının arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarına ve büyük şirketlere yönelik sızmaları hızlandırdığı, ağ ve güvenlik cihazlarındaki kritik açıkların duyurulmasının hemen ardından istismar edildiği ve yazılım geliştirme altyapılarını hedef alan tedarik zinciri saldırılarının sürdüğü görülmektedir. Kısa vadede bu açıkların daha fazla kurumda fidye yazılımı ve veri sızıntısı olaylarına dönüşmesi olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin öncelikli olarak uygulanması, yıl sonu dönemi için olay müdahale ve nöbet planlarının gözden geçirilmesi ve kritik tedarikçilerin güvenlik durumlarının teyit edilmesi önerilmektedir.",
+  "guncellendi": "2026-12-18T08:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının yaygın kullanılan bir kurumsal yazılımdaki kritik açığa ilişkin ulusal ölçekte tarama başlatması, kişisel veri ihlali bildirimleri ve birçok ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları öne çıkmış; bu durum, kurumların internete açık sistemlerinin ve müşteri verilerinin korunmasına yönelik yasal ve itibari sorumluluklarının arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarında ve büyük şirketlerde sızma sürelerini kısalttığı, finans ve sağlık kuruluşlarının fidye yazılımı ve veri hırsızlığının başlıca hedefleri arasında yer aldığı, sahte iş görüşmesi ve sahte teknik destek gibi aldatma yöntemlerinin ise çalışanlar üzerinden kurum ağlarına erişmek için yoğun biçimde kullanıldığı görülmektedir. Kısa vadede, yıl sonu tatil dönemindeki personel azlığından yararlanılarak fidye yazılımı ve veri sızıntısı olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin öncelikli olarak uygulanması, çalışanlara sahte destek ve işe alım temaslarına karşı kısa bir farkındalık uyarısı iletilmesi ve tatil dönemi için olay müdahale ve nöbet planlarının teyit edilmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
-   "kvkk-nespresso-turkiye-calisan-verileri-ihlali",
-   "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi"
+   "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi",
+   "1password-sahte-is-gorusmesi-github-musteri-verileri"
   ]
  },
  "haberler": [
+  {
+   "id": "1password-sahte-is-gorusmesi-github-musteri-verileri",
+   "baslik": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-18",
+   "ozet": "1Password'de, sahte iş görüşmesiyle bir geliştiricinin bilgisayarını ele geçiren saldırgan, GitHub erişimiyle müşteri adlarını, e-posta adreslerini ve oturum açma verilerini çaldı; şifreli kasalara erişilmediği bildirildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "1Password",
+    "GitHub"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
+   "id": "ardian-whitearmor-581-gb-veri-fidye-talebi",
+   "baslik": "Ardian Confirms Major Cybersecurity Incident After WhiteArmor Claims 581GB Data Theft",
+   "link": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/",
+   "kaynak": "BreachNews",
+   "tarih": "2026-12-17",
+   "ozet": "Paris merkezli yatırım şirketi Ardian, bazı iç sistemlerini etkileyen büyük bir siber olayı doğruladı; WhiteArmor grubu 581 GB veri çaldığını öne sürerek 10 milyon dolar fidye talep ediyor.",
+   "onem": 3,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Ardian",
+    "WhiteArmor"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BreachNews",
+     "link": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
+    },
+    {
+     "ad": "The420",
+     "link": "https://the420.in/hacking-group-whitearmor-claims-581-gb-data-theft-from-ardian-demands-rs-90-crore/"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
+   "id": "nova-scotia-hukumeti-saglik-siber-saldiri-fidye-iddiasi",
+   "baslik": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+   "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
+   "kaynak": "Global News",
+   "tarih": "2026-12-17",
+   "ozet": "Kanada'nın Nova Scotia eyaletinde bilgi teknolojileri destek personeli taklidiyle gerçekleştirilen saldırıda 17 binden fazla hükümet dosyası çalındı; bir fidye grubu yaklaşık bir milyon hastanın kayıtlarını ele geçirdiğini iddia ediyor.",
+   "onem": 3,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Nova Scotia Health",
+    "IWK"
+   ],
+   "ulkeler": [
+    "CA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Global News",
+     "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
+   "id": "ta393-kiralik-hackerlar-korfez-microsoft-365-signal",
+   "baslik": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+   "link": "https://cybersecuritynews.com/hackers-for-hire/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-17",
+   "ozet": "Proofpoint, kiralık hacker olduğu değerlendirilen bir grubun Birleşik Arap Emirlikleri ve Suudi Arabistan'daki bakanlıkları, enerji şirketlerini ve hukuk bürolarını Microsoft 365 ve Signal hesapları üzerinden hedef alan casusluk kampanyasını ortaya çıkardı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "TA393",
+    "Proofpoint",
+    "Microsoft 365",
+    "Signal"
+   ],
+   "ulkeler": [
+    "AE",
+    "SA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/hackers-for-hire/"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
   {
    "id": "abd-disisleri-bakanligi-cevrim-ici-sistemler-kapatildi",
    "baslik": "ABD Dışişleri Bakanlığı siber saldırı endişesiyle bazı çevrim içi sistemlerini kapattı",
@@ -42,27 +161,27 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
-   "id": "booking-com-ucuncu-taraf-kimlik-dogrulama-ihlali",
-   "baslik": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "kaynak": "BleepingComputer",
+   "id": "cisa-kev-uc-yeni-acik-17-aralik",
+   "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
    "tarih": "2026-12-17",
-   "ozet": "Booking.com, kimlik doğrulama hizmeti aldığı üçüncü taraf bir sağlayıcıda ihlal yaşandığını duyurdu; kimlik belgesi bilgileri, doğrulama görselleri ve sonuçlarının açığa çıkmış olabileceği belirtildi.",
+   "ozet": "CISA, aktif olarak istismar edildiğine dair kanıt bulunan üç yeni güvenlik açığını kataloğuna ekledi; federal kurumların bu açıkları belirlenen süre içinde kapatması gerekiyor.",
    "onem": 3,
-   "tur": "sizinti",
+   "tur": "acik",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "Booking.com"
+    "CISA"
    ],
    "ulkeler": [
-    "NL"
+    "US"
    ],
    "kaynaklar": [
     {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -95,27 +214,27 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
-   "id": "cisa-kev-uc-yeni-acik-17-aralik",
-   "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
+   "id": "booking-com-ucuncu-taraf-kimlik-dogrulama-ihlali",
+   "baslik": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "kaynak": "BleepingComputer",
    "tarih": "2026-12-17",
-   "ozet": "CISA, aktif olarak istismar edildiğine dair kanıt bulunan üç yeni güvenlik açığını kataloğuna ekledi; federal kurumların bu açıkları belirlenen süre içinde kapatması gerekiyor.",
+   "ozet": "Booking.com, kimlik doğrulama hizmeti aldığı üçüncü taraf bir sağlayıcıda ihlal yaşandığını duyurdu; kimlik belgesi bilgileri, doğrulama görselleri ve sonuçlarının açığa çıkmış olabileceği belirtildi.",
    "onem": 3,
-   "tur": "acik",
+   "tur": "sizinti",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "CISA"
+    "Booking.com"
    ],
    "ulkeler": [
-    "US"
+    "NL"
    ],
    "kaynaklar": [
     {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -157,6 +276,32 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
+   "id": "yz-uretimli-bitcoin-ethereum-kriptografi-saldirisi",
+   "baslik": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Bitcoin ve Ethereum'un kullandığı kriptografiye yönelik, yapay zekâ ile üretilmiş bir saldırı yöntemi kamuoyuyla paylaşıldı; uzmanlar yöntemin şimdilik pratikte uygulanabilir olmadığını belirtiyor.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    }
+   ],
+   "bulundu": "2026-12-18T09:20:00Z"
+  },
+  {
    "id": "nodejs-26-json-parse-kritik-uzaktan-kod-calistirma",
    "baslik": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -176,36 +321,6 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "whitearmor-kolombiya-bes-klinik-896-gb-veri",
-   "baslik": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
-   "link": "https://cybersecuritynews.com/whitearmor-hackers/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "WhiteArmor adlı saldırgan grubun Kolombiya'daki beş klinikten 896 GB veri çaldığı ve bunlardan üçünde veritabanlarını sildiği bildirildi.",
-   "onem": 2,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "WhiteArmor"
-   ],
-   "ulkeler": [
-    "CO"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/whitearmor-hackers/"
-    },
-    {
-     "ad": "DeXpose",
-     "link": "https://www.dexpose.io/whitearmor-strikes-momentum-holdings-colombian-clinics/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -236,27 +351,31 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
-   "id": "yz-uretimli-bitcoin-ethereum-kriptografi-saldirisi",
-   "baslik": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "kaynak": "The Hacker News",
+   "id": "whitearmor-kolombiya-bes-klinik-896-gb-veri",
+   "baslik": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
+   "link": "https://cybersecuritynews.com/whitearmor-hackers/",
+   "kaynak": "Cyber Security News",
    "tarih": "",
-   "ozet": "Bitcoin ve Ethereum'un kullandığı kriptografiye yönelik, yapay zekâ ile üretilmiş bir saldırı yöntemi kamuoyuyla paylaşıldı; uzmanlar yöntemin şimdilik pratikte uygulanabilir olmadığını belirtiyor.",
+   "ozet": "WhiteArmor adlı saldırgan grubun Kolombiya'daki beş klinikten 896 GB veri çaldığı ve bunlardan üçünde veritabanlarını sildiği bildirildi.",
    "onem": 2,
-   "tur": "yz",
+   "tur": "fidye",
    "gruplar": [
-    "siber",
-    "yapay_zeka"
+    "siber"
    ],
    "varliklar": [
-    "Bitcoin",
-    "Ethereum"
+    "WhiteArmor"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "CO"
+   ],
    "kaynaklar": [
     {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/whitearmor-hackers/"
+    },
+    {
+     "ad": "DeXpose",
+     "link": "https://www.dexpose.io/whitearmor-strikes-momentum-holdings-colombian-clinics/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -4514,123 +4633,6 @@
     }
    ],
    "bulundu": "2026-12-09T14:20:00Z"
-  },
-  {
-   "id": "ulb-brukselsiber-saldiri-ag-kapatildi",
-   "baslik": "L'Université libre de Bruxelles victime d'une cyberattaque",
-   "link": "https://www.dhnet.be/dernieres-depeches/2026/12/07/luniversite-libre-de-bruxelles-victime-dune-cyberattaque-MOVEROZS3BD5ZM6OWOBPSKEXPI/",
-   "kaynak": "DH Les Sports+",
-   "tarih": "2026-12-07",
-   "ozet": "Brüksel Özgür Üniversitesi (ULB), 7 Aralık'ta tespit edilen siber saldırının ardından ağını kapattı; ağ erişimi ve birçok hizmet henüz tam olarak yeniden sağlanamadı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Université libre de Bruxelles",
-    "Belçika"
-   ],
-   "ulkeler": [
-    "BE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "DH Les Sports+",
-     "link": "https://www.dhnet.be/dernieres-depeches/2026/12/07/luniversite-libre-de-bruxelles-victime-dune-cyberattaque-MOVEROZS3BD5ZM6OWOBPSKEXPI/"
-    },
-    {
-     "ad": "BX1",
-     "link": "https://bx1.be/news/lulb-relance-ses-serveurs-apres-avoir-ete-ciblee-par-une-cyberattaque/"
-    },
-    {
-     "ad": "Dark Web Intelligence (X)",
-     "link": "https://x.com/DailyDarkWeb/status/2130274802720030799"
-    }
-   ],
-   "bulundu": "2026-12-09T12:22:00Z"
-  },
-  {
-   "id": "opencode-yz-ajani-clickfix-tarayici-verisi-hirsizligi",
-   "baslik": "Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users",
-   "link": "https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-09",
-   "ozet": "Saldırganlar, kripto para kullanıcılarını sahte CAPTCHA sayfalarıyla kandırarak meşru OpenCode yapay zekâ kodlama ajanını yönlendiriyor; zararlı tarayıcı eklentisi çerezleri, geçmişi ve form verilerini çalıyor.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "OpenCode",
-    "Microsoft"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/"
-    }
-   ],
-   "bulundu": "2026-12-09T10:22:00Z"
-  },
-  {
-   "id": "kaspersky-turkiye-golge-yapay-zeka-yuzde-97",
-   "baslik": "Şirketlerde yeni siber tehlike: Türkiye'deki kurumların yüzde 97'si \"gölge yapay zekâ\" sorunu yaşıyor",
-   "link": "https://www.karar.com/teknoloji-haberleri/sirketlerde-yeni-siber-tehlike-turkiyedeki-kurumlarin-yuzde-97si-2089042",
-   "kaynak": "Karar",
-   "tarih": "2026-12-09",
-   "ozet": "Kaspersky araştırmasına göre Türkiye'deki şirketlerin yüzde 97'si, çalışanların onaysız kullandığı yapay zekâ araçları nedeniyle sorun yaşıyor; en yaygın sorun hatalı yapay zekâ çıktılarından kaynaklanan operasyonel hatalar.",
-   "onem": 4,
-   "tur": "rapor",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Kaspersky",
-    "Türkiye"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Karar",
-     "link": "https://www.karar.com/teknoloji-haberleri/sirketlerde-yeni-siber-tehlike-turkiyedeki-kurumlarin-yuzde-97si-2089042"
-    }
-   ],
-   "bulundu": "2026-12-09T10:22:00Z"
-  },
-  {
-   "id": "ingiltere-sirketlere-yz-siber-tehdit-uyarisi",
-   "baslik": "Britain Warns Businesses to Strengthen Cyber Defenses Against AI Threats",
-   "link": "https://bloomberg.com/news/articles/2026-12-09/uk-warns-firms-they-face-moment-of-reckoning-on-cybersecurity",
-   "kaynak": "Bloomberg",
-   "tarih": "2026-12-09",
-   "ozet": "İngiltere hükümeti, yapay zekâ destekli tehditlerin arttığı uyarısıyla işletmeleri siber savunmalarını güçlendirmeye çağırdı ve şirketlerin siber güvenlikte bir hesaplaşma anıyla karşı karşıya olduğunu vurguladı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "İngiltere"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg",
-     "link": "https://bloomberg.com/news/articles/2026-12-09/uk-warns-firms-they-face-moment-of-reckoning-on-cybersecurity"
-    }
-   ],
-   "bulundu": "2026-12-09T10:22:00Z"
   }
  ]
 }
