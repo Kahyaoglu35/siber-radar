@@ -2,137 +2,80 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-18T08:22:00Z",
-  "sonDurum": "24 arama, 4 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-18T10:06:22Z",
+  "sonDurum": "20 arama, 2 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-18T08:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının yaygın kullanılan bir kurumsal yazılımdaki kritik açığa ilişkin ulusal ölçekte tarama başlatması, kişisel veri ihlali bildirimleri ve birçok ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları öne çıkmış; bu durum, kurumların internete açık sistemlerinin ve müşteri verilerinin korunmasına yönelik yasal ve itibari sorumluluklarının arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarında ve büyük şirketlerde sızma sürelerini kısalttığı, finans ve sağlık kuruluşlarının fidye yazılımı ve veri hırsızlığının başlıca hedefleri arasında yer aldığı, sahte iş görüşmesi ve sahte teknik destek gibi aldatma yöntemlerinin ise çalışanlar üzerinden kurum ağlarına erişmek için yoğun biçimde kullanıldığı görülmektedir. Kısa vadede, yıl sonu tatil dönemindeki personel azlığından yararlanılarak fidye yazılımı ve veri sızıntısı olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin öncelikli olarak uygulanması, çalışanlara sahte destek ve işe alım temaslarına karşı kısa bir farkındalık uyarısı iletilmesi ve tatil dönemi için olay müdahale ve nöbet planlarının teyit edilmesi önerilmektedir.",
+  "guncellendi": "2026-12-18T10:16:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de Siber Güvenlik Başkanlığının yaygın kullanılan bir kurumsal yazılımdaki kritik açığa ilişkin ulusal ölçekte tarama başlatması, kişisel veri ihlali bildirimleri ve birçok ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları öne çıkmış; bu durum, kurumların internete açık sistemlerini ve müşteri verilerini koruma yönündeki yasal ve itibari sorumluluklarının arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumlarında, bankalarda ve büyük şirketlerde sızma sürelerini kısalttığı, uzaktan erişim ve e-posta güvenliği cihazlarındaki açıkların hızla istismar edildiği, sahte iş görüşmesi ve sahte teknik destek gibi aldatma yöntemlerinin ise çalışanlar üzerinden kurum ağlarına erişmek için yoğun biçimde kullanıldığı görülmektedir. Kısa vadede, yıl sonu tatil dönemindeki personel azlığından yararlanılarak fidye yazılımı ve veri sızıntısı olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki, özellikle uzaktan erişim cihazlarındaki kritik güncellemelerin öncelikli olarak uygulanması, çalışanlara sahte destek ve işe alım temaslarına karşı kısa bir farkındalık uyarısı iletilmesi ve tatil dönemi için olay müdahale ve nöbet planlarının teyit edilmesi önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "nemesiis-iis-acigi-abd-devlet-kurumlari-yz-saldirisi",
-   "1password-sahte-is-gorusmesi-github-musteri-verileri"
+   "sonicwall-sma1000-kritik-acik-istismar-girisimleri"
   ]
  },
  "haberler": [
   {
-   "id": "1password-sahte-is-gorusmesi-github-musteri-verileri",
-   "baslik": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "kaynak": "The Hacker News",
+   "id": "sonicwall-sma1000-kritik-acik-istismar-girisimleri",
+   "baslik": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+   "kaynak": "BleepingComputer",
    "tarih": "2026-12-18",
-   "ozet": "1Password'de, sahte iş görüşmesiyle bir geliştiricinin bilgisayarını ele geçiren saldırgan, GitHub erişimiyle müşteri adlarını, e-posta adreslerini ve oturum açma verilerini çaldı; şifreli kasalara erişilmediği bildirildi.",
-   "onem": 3,
-   "tur": "sizinti",
+   "ozet": "SonicWall, SMA 1000 serisi uzaktan erişim cihazlarının yönetim arayüzündeki kritik kimlik doğrulama atlatma açığına yönelik istismar girişimleri tespit ettiğini bildirdi ve acil güncelleme önerdi.",
+   "onem": 4,
+   "tur": "acik",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "1Password",
-    "GitHub"
+    "SonicWall",
+    "Shadowserver"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+    }
+   ],
+   "bulundu": "2026-12-18T10:14:00Z"
+  },
+  {
+   "id": "abd-bankalari-yz-saldirilari-siber-guvenlik-guclendirme",
+   "baslik": "US banks scramble to strengthen cybersecurity as AI drives attacks",
+   "link": "https://securityboulevard.com/2026/12/us-banks-scramble-to-strengthen-cybersecurity-as-ai-drives-attacks/",
+   "kaynak": "Security Boulevard",
+   "tarih": "2026-12-16",
+   "ozet": "ABD'li düzenleyiciler Senato'da, yapay zekâ destekli saldırıların bankaları siber güvenlik yaklaşımlarını yeniden gözden geçirmeye zorladığını açıkladı; bankaların eski yazılım açıklarını kapatma çalışmalarını hızlandırdığı bildirildi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "JPMorgan Chase",
+    "ABD Senatosu",
+    "Federal Rezerv"
    ],
    "ulkeler": [
     "US"
    ],
    "kaynaklar": [
     {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+     "ad": "Security Boulevard",
+     "link": "https://securityboulevard.com/2026/12/us-banks-scramble-to-strengthen-cybersecurity-as-ai-drives-attacks/"
     },
     {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach"
+     "ad": "CBS Austin",
+     "link": "https://cbsaustin.com/news/nation-world/banks-confront-growing-risks-as-ai-reshapes-cybersecurity-threats-financial-system-cyberattacks-encryption-federal-reserve"
     }
    ],
-   "bulundu": "2026-12-18T08:17:00Z"
-  },
-  {
-   "id": "ardian-whitearmor-581-gb-veri-fidye-talebi",
-   "baslik": "Ardian Confirms Major Cybersecurity Incident After WhiteArmor Claims 581GB Data Theft",
-   "link": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/",
-   "kaynak": "BreachNews",
-   "tarih": "2026-12-17",
-   "ozet": "Paris merkezli yatırım şirketi Ardian, bazı iç sistemlerini etkileyen büyük bir siber olayı doğruladı; WhiteArmor grubu 581 GB veri çaldığını öne sürerek 10 milyon dolar fidye talep ediyor.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Ardian",
-    "WhiteArmor"
-   ],
-   "ulkeler": [
-    "FR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BreachNews",
-     "link": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
-    },
-    {
-     "ad": "The420",
-     "link": "https://the420.in/hacking-group-whitearmor-claims-581-gb-data-theft-from-ardian-demands-rs-90-crore/"
-    }
-   ],
-   "bulundu": "2026-12-18T08:17:00Z"
-  },
-  {
-   "id": "nova-scotia-hukumeti-saglik-siber-saldiri-fidye-iddiasi",
-   "baslik": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
-   "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
-   "kaynak": "Global News",
-   "tarih": "2026-12-17",
-   "ozet": "Kanada'nın Nova Scotia eyaletinde bilgi teknolojileri destek personeli taklidiyle gerçekleştirilen saldırıda 17 binden fazla hükümet dosyası çalındı; bir fidye grubu yaklaşık bir milyon hastanın kayıtlarını ele geçirdiğini iddia ediyor.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Nova Scotia Health",
-    "IWK"
-   ],
-   "ulkeler": [
-    "CA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Global News",
-     "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/"
-    }
-   ],
-   "bulundu": "2026-12-18T08:17:00Z"
-  },
-  {
-   "id": "ta393-kiralik-hackerlar-korfez-microsoft-365-signal",
-   "baslik": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
-   "link": "https://cybersecuritynews.com/hackers-for-hire/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-17",
-   "ozet": "Proofpoint, kiralık hacker olduğu değerlendirilen bir grubun Birleşik Arap Emirlikleri ve Suudi Arabistan'daki bakanlıkları, enerji şirketlerini ve hukuk bürolarını Microsoft 365 ve Signal hesapları üzerinden hedef alan casusluk kampanyasını ortaya çıkardı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "TA393",
-    "Proofpoint",
-    "Microsoft 365",
-    "Signal"
-   ],
-   "ulkeler": [
-    "AE",
-    "SA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/hackers-for-hire/"
-    }
-   ],
-   "bulundu": "2026-12-18T08:17:00Z"
+   "bulundu": "2026-12-18T10:14:00Z"
   },
   {
    "id": "abd-disisleri-bakanligi-cevrim-ici-sistemler-kapatildi",
@@ -156,6 +99,14 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanligi-siber-saldiri-endisesiyle-bazi-cevrim-ici-sistemlerini-kapatti/4163328"
+    },
+    {
+     "ad": "Yahoo News",
+     "link": "https://www.yahoo.com/news/us/articles/state-dept-takes-systems-offline-003723986.html"
+    },
+    {
+     "ad": "Sowetan",
+     "link": "https://www.sowetan.co.za/news/world/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -381,12 +332,131 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
+   "id": "1password-sahte-is-gorusmesi-github-musteri-verileri",
+   "baslik": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-18",
+   "ozet": "1Password'de, sahte iş görüşmesiyle bir geliştiricinin bilgisayarını ele geçiren saldırgan, GitHub erişimiyle müşteri adlarını, e-posta adreslerini ve oturum açma verilerini çaldı; şifreli kasalara erişilmediği bildirildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "1Password",
+    "GitHub"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
+   "id": "ardian-whitearmor-581-gb-veri-fidye-talebi",
+   "baslik": "Ardian Confirms Major Cybersecurity Incident After WhiteArmor Claims 581GB Data Theft",
+   "link": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/",
+   "kaynak": "BreachNews",
+   "tarih": "2026-12-17",
+   "ozet": "Paris merkezli yatırım şirketi Ardian, bazı iç sistemlerini etkileyen büyük bir siber olayı doğruladı; WhiteArmor grubu 581 GB veri çaldığını öne sürerek 10 milyon dolar fidye talep ediyor.",
+   "onem": 3,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Ardian",
+    "WhiteArmor"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BreachNews",
+     "link": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
+    },
+    {
+     "ad": "The420",
+     "link": "https://the420.in/hacking-group-whitearmor-claims-581-gb-data-theft-from-ardian-demands-rs-90-crore/"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
+   "id": "nova-scotia-hukumeti-saglik-siber-saldiri-fidye-iddiasi",
+   "baslik": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+   "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
+   "kaynak": "Global News",
+   "tarih": "2026-12-17",
+   "ozet": "Kanada'nın Nova Scotia eyaletinde bilgi teknolojileri destek personeli taklidiyle gerçekleştirilen saldırıda 17 binden fazla hükümet dosyası çalındı; bir fidye grubu yaklaşık bir milyon hastanın kayıtlarını ele geçirdiğini iddia ediyor.",
+   "onem": 3,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Nova Scotia Health",
+    "IWK"
+   ],
+   "ulkeler": [
+    "CA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Global News",
+     "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
+   "id": "ta393-kiralik-hackerlar-korfez-microsoft-365-signal",
+   "baslik": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+   "link": "https://cybersecuritynews.com/hackers-for-hire/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-17",
+   "ozet": "Proofpoint, kiralık hacker olduğu değerlendirilen bir grubun Birleşik Arap Emirlikleri ve Suudi Arabistan'daki bakanlıkları, enerji şirketlerini ve hukuk bürolarını Microsoft 365 ve Signal hesapları üzerinden hedef alan casusluk kampanyasını ortaya çıkardı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "TA393",
+    "Proofpoint",
+    "Microsoft 365",
+    "Signal"
+   ],
+   "ulkeler": [
+    "AE",
+    "SA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/hackers-for-hire/"
+    }
+   ],
+   "bulundu": "2026-12-18T08:17:00Z"
+  },
+  {
    "id": "barracuda-esg-kritik-acik-aktif-istismar",
    "baslik": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-17",
-   "ozet": "Barracuda, e-posta güvenlik ağ geçidi cihazlarındaki kritik komut enjeksiyonu açığının sınırlı sayıda cihazda istismar edildiğini doğruladı; 9.4.0.033 öncesi tüm yazılım sürümleri etkileniyor.",
+   "ozet": "Barracuda, e-posta güvenlik ağ geçidi cihazlarındaki kritik komut enjeksiyonu açığının sınırlı sayıda cihazda istismar edildiğini doğruladı; bu, kasım ayından bu yana istismar edilen üçüncü açıktır.",
    "onem": 4,
    "tur": "acik",
    "gruplar": [
@@ -402,6 +472,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
     }
    ],
    "bulundu": "2026-12-17T14:11:00Z"
@@ -4577,62 +4651,6 @@
     }
    ],
    "bulundu": "2026-12-10T06:11:00Z"
-  },
-  {
-   "id": "redwire-abd-saglik-kurumlari-hasta-verisi-santaj",
-   "baslik": "Hackers Email Patients Links to Stolen Health Data as Redwire Targets US Healthcare Providers",
-   "link": "https://cybersecuritynews.com/hackers-email-patients-links/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-09",
-   "ozet": "Redwire adlı şantaj grubu, ABD'de LifeStance Health ve üç akademik tıp merkezi dâhil altı kuruluşun verilerini çaldığını iddia etti; grup, hastalara sızdırılan verilerin bağlantılarını e-postayla gönderdi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Redwire",
-    "LifeStance Health",
-    "Mount Sinai",
-    "UChicago Medicine"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/hackers-email-patients-links/"
-    }
-   ],
-   "bulundu": "2026-12-09T14:20:00Z"
-  },
-  {
-   "id": "neural-override-yz-destekli-zararli-yazilim",
-   "baslik": "New AI-Powered Malware Can Decide When to Encrypt Files and Disable Windows Security",
-   "link": "https://cybersecuritynews.com/ai-powered-malware-2/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-09",
-   "ozet": "Palo Alto Networks'ün Unit 42 ekibinin tespit ettiği Neural Override adlı zararlı yazılım, yapay zekâ modeli yardımıyla operatör komutu olmadan dosyaları şifreleme ve Windows Defender'ı devre dışı bırakma kararı verebiliyor.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Neural Override",
-    "Unit 42",
-    "Palo Alto Networks"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ai-powered-malware-2/"
-    }
-   ],
-   "bulundu": "2026-12-09T14:20:00Z"
   }
  ]
 }
