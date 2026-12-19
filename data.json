@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-19T10:08:00Z",
-  "sonDurum": "21 arama, 1 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-19T12:16:00Z",
+  "sonDurum": "22 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-19T10:07:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar ve dolandırıcı hesaplarının kısa sürede bloke edilmesini sağlayan yapay zekâ destekli ulusal mekanizma öne çıkarken yerli şirketlerin fidye yazılımı gruplarının sızıntı sitelerinde listelenmeye devam etmesi, kişisel veri ihlali bildirimleri ve yaygın kurumsal yazılımlardaki kritik açıklara ilişkin resmî uyarılar, kurumların veri koruma ve sistem güncelleme yükümlülüklerinin ağırlaştığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu, finans, enerji ve sağlık sektörlerinde sızma sürelerini belirgin biçimde kısalttığı, güvenlik duvarı, e-posta ve sanallaştırma altyapılarındaki açıkların duyurulmalarının ardından kısa sürede istismar edildiği ve güncellenmeyen eski sistemler nedeniyle milyonlarca kişiyi etkileyen veri ihlallerinin yaşandığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak fidye yazılımı, veri sızıntısı ve hizmet kesintisi olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki ve sanallaştırma altyapılarındaki kritik güncellemelerin tatil öncesinde tamamlanması, ertelenen güncellemelere ilişkin risk kabullerinin üst yönetim düzeyinde yeniden gözden geçirilmesi ve yedeklerin çevrim dışı ortamda doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-19T12:15:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar ve dolandırıcı hesaplarının kısa sürede bloke edilmesini sağlayan yapay zekâ destekli ulusal mekanizma öne çıkarken yerli şirketlerin fidye yazılımı gruplarının sızıntı sitelerinde listelenmeye devam etmesi, kişisel veri ihlali bildirimleri ve yaygın kurumsal yazılımlardaki kritik açıklara ilişkin resmî uyarılar, kurumların veri koruma ve sistem güncelleme yükümlülüklerinin ağırlaştığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu, finans, enerji, sağlık ve perakende sektörlerinde sızma sürelerini belirgin biçimde kısalttığı, internete açık altyapılardaki açıkların duyurulmalarının ardından kısa sürede istismar edildiği ve tedarikçi sistemleri üzerinden gerçekleştirilen ihlallerin milyonlarca kişiyi etkilediği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak fidye yazılımı, veri sızıntısı ve hizmet kesintisi olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tedarikçilerin erişim yetkilerinin ve güvenlik yükümlülüklerinin gözden geçirilmesi ve yedeklerin çevrim dışı ortamda doğrulanması önerilmektedir.",
   "one": [
    "siber-guvenlik-baskanligi-aspnet-kritik-acik-ulusal-tarama",
    "dolunay-projesi-dolandirici-hesaplari-18-dakikada-bloke",
@@ -15,6 +15,58 @@
   ]
  },
  "haberler": [
+  {
+   "id": "aldi-avustralya-ic-tedarikci-sistemleri-guvenlik-olayi",
+   "baslik": "Aldi confirms a security incident hit its internal and supplier systems in Australia",
+   "link": "https://startupfortune.com/aldi-confirms-a-security-incident-hit-its-internal-and-supplier-systems-in-australia/",
+   "kaynak": "Startup Fortune",
+   "tarih": "2026-12-19",
+   "ozet": "Aldi Avustralya, iç uygulamalarını ve bazı tedarikçi sistemlerini etkileyen bir güvenlik olayını doğruladı. Şirket, müşteri verilerinin etkilenmediğini ve tedarik zincirinin aksamadığını açıkladı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Aldi"
+   ],
+   "ulkeler": [
+    "AU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Startup Fortune",
+     "link": "https://startupfortune.com/aldi-confirms-a-security-incident-hit-its-internal-and-supplier-systems-in-australia/"
+    }
+   ],
+   "bulundu": "2026-12-19T12:13:00Z"
+  },
+  {
+   "id": "pick-n-pay-asap-alti-gunluk-siber-saldiri-kesintisi",
+   "baslik": "Pick n Pay asap! back online after six-day cyberattack shutdown",
+   "link": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown",
+   "kaynak": "IOL",
+   "tarih": "2026-12-19",
+   "ozet": "Güney Afrikalı perakendeci Pick n Pay, otomatik bir siber saldırı nedeniyle altı gün kapalı kalan teslimat uygulamasını ve çevrim içi mağazasını yeniden açtı; 34 müşterinin kişisel verilerine erişildi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Pick n Pay"
+   ],
+   "ulkeler": [
+    "ZA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "IOL",
+     "link": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown"
+    }
+   ],
+   "bulundu": "2026-12-19T12:13:00Z"
+  },
   {
    "id": "hmrc-oracle-weblogic-ihlali-8-5-milyon-kisi",
    "baslik": "British tax agency was hacked and never told 8.5 million people their data was stolen",
@@ -4541,78 +4593,6 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/yeni-zelanda-merkez-bankasi-siber-tehdit-nedeniyle-internet-sitesini-erisime-kapatti-/4155295"
-    }
-   ],
-   "bulundu": "2026-12-11T08:22:00Z"
-  },
-  {
-   "id": "kvkk-deichmann-mediamarkt-volt-lines-veri-ihlalleri",
-   "baslik": "Deichmann Data Breach Hits 841,059 Customers in Turkey, KVKK Says",
-   "link": "https://shiftdelete.net/en/deichmann-data-breach-turkey-kvkk-lg-mediamarkt-volt-lines",
-   "kaynak": "ShiftDelete.Net",
-   "tarih": "2026-12-10",
-   "ozet": "KVKK, aralarında Deichmann, MediaMarkt Türkiye, Volt Lines, Diyanet Vakfı ve bir üniversitenin bulunduğu 12 yeni veri ihlali bildirimini yayımladı; ihlallerin bir kısmı üçüncü taraf hizmet sağlayıcılardan kaynaklandı.",
-   "onem": 5,
-   "tur": "sizinti",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "KVKK",
-    "Deichmann",
-    "MediaMarkt Türkiye",
-    "Volt Lines",
-    "Diyanet Vakfı"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "ShiftDelete.Net",
-     "link": "https://shiftdelete.net/en/deichmann-data-breach-turkey-kvkk-lg-mediamarkt-volt-lines"
-    },
-    {
-     "ad": "Memurlar.Net",
-     "link": "https://www.memurlar.net/haber/1186775/kvkk-12-yeni-veri-ihlalini-duyurdu-listede-diyanet-vakfi-da-var.html"
-    },
-    {
-     "ad": "Habermeydan",
-     "link": "https://www.habermeydan.com/gundem/kvkk-12-yeni-veri-ihlalini-duyurdu-listede-diyanet-vakfi-ve-universite-de-var-h233028/"
-    }
-   ],
-   "bulundu": "2026-12-11T08:22:00Z"
-  },
-  {
-   "id": "nato-siber-savunma-harcamasi-on-kat-yz-tehditleri",
-   "baslik": "NATO cyberdefense spending rises tenfold as AI threats grow, official says",
-   "link": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/",
-   "kaynak": "Nextgov/FCW",
-   "tarih": "2026-12-02",
-   "ozet": "NATO İletişim ve Bilgi Ajansı, yapay zekâ destekli saldırıların artmasıyla ittifakın siber savunma harcamalarının yaklaşık on katına çıktığını ve kendi sistemlerinde de yapay zekâ kullandığını açıkladı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "NATO",
-    "NCIA",
-    "AWS"
-   ],
-   "ulkeler": [
-    "BE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Nextgov/FCW",
-     "link": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/"
-    },
-    {
-     "ad": "Defense One",
-     "link": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/"
     }
    ],
    "bulundu": "2026-12-11T08:22:00Z"
