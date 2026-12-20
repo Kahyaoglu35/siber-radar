@@ -2,19 +2,46 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-19T14:08:26Z",
-  "sonDurum": "28 arama, 10 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-20T06:21:00Z",
+  "sonDurum": "24 arama, 1 yeni, 3 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-19T14:10:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar ve dolandırıcı hesaplarının kısa sürede bloke edilmesini sağlayan yapay zekâ destekli ulusal mekanizma olumlu gelişmeler olarak öne çıkarken yerli şirketlerin fidye yazılımı gruplarının sızıntı sitelerinde listelenmeye devam etmesi ve çalışan verilerini etkileyen ihlal bildirimleri, kurumların veri koruma ve tedarikçi yönetimi yükümlülüklerinin ağırlaştığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların kamu kurumları, istihbarat birimleri, enerji ve finans sektörlerinde etkisini artırdığı, internete açık güvenlik ve uzaktan erişim cihazları ile kurumsal yapay zekâ platformlarındaki kritik açıkların duyurulmalarının ardından kısa sürede istismar edildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak fidye yazılımı, veri sızıntısı ve hizmet kesintisi olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, kurum içinde kullanılan yapay zekâ araçlarının kullanıcı yetkilerinin ve erişim anahtarlarının gözden geçirilmesi ve yedeklerin çevrim dışı ortamda doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-20T06:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de siber dolandırıcılık şebekelerine yönelik çok sayıda ilde eş zamanlı operasyonlar sürdürülürken yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi, uluslararası bir gıda şirketinin Türkiye'deki çalışanlarına ait verilerin ele geçirilmesi ve kamu ile savunma kurumlarını hedef alan yabancı kaynaklı casusluk faaliyetleri, kurumlar açısından riskin yalnızca kendi sistemlerinde değil tedarikçi ve iş ortaklarında da arttığını göstermektedir. Küresel ölçekte güvenlik duvarı, uzaktan erişim, e-posta güvenliği ve yedekleme ürünlerindeki kritik açıkların duyurulduktan kısa süre sonra istismar edildiği, yapay zekâ destekli saldırıların ise kamu kurumları ile enerji, finans ve perakende sektörlerinde hizmet kesintilerine ve veri kayıplarına yol açtığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak fidye yazılımı ve veri sızıntısı olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil süresince olağan dışı erişimleri izleyecek bir nöbet düzeninin oluşturulması ve kritik verilerin yedeklerinin çevrim dışı ortamda doğrulanması önerilmektedir.",
   "one": [
-   "dolunay-projesi-dolandirici-hesaplari-18-dakikada-bloke",
    "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil",
-   "servicenow-yz-platformu-kritik-acik-aktif-istismar"
+   "dolunay-projesi-dolandirici-hesaplari-18-dakikada-bloke",
+   "cisco-asa-ftd-cvss-10-vpn-acigi-aktif-istismar"
   ]
  },
  "haberler": [
+  {
+   "id": "google-project-zero-linux-cekirdegi-acigi-yeni-tetikleme",
+   "baslik": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-19",
+   "ozet": "Google Project Zero araştırmacısı, kritik Linux çekirdeği açığının Multipath TCP gerektirmeden tek bir TCP bağlantısıyla tetiklenebildiğini gösterdi; bu durum, etkilenebilecek sistemlerin kapsamını genişletiyor.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Google",
+    "Project Zero",
+    "Linux",
+    "CVE-2026-98432"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    }
+   ],
+   "bulundu": "2026-12-20T06:17:00Z"
+  },
   {
    "id": "sahte-meta-muse-uygulamalari-app-store-facebook",
    "baslik": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -298,14 +325,15 @@
    "link": "https://startupfortune.com/aldi-confirms-a-security-incident-hit-its-internal-and-supplier-systems-in-australia/",
    "kaynak": "Startup Fortune",
    "tarih": "2026-12-19",
-   "ozet": "Aldi Avustralya, iç uygulamalarını ve bazı tedarikçi sistemlerini etkileyen bir güvenlik olayını doğruladı. Şirket, müşteri verilerinin etkilenmediğini ve tedarik zincirinin aksamadığını açıkladı.",
+   "ozet": "Avustralya'da perakende zincirleri Aldi ve Kmart'ın siber güvenlik ihlallerinden etkilendiği doğrulandı. Aldi, müşteri verilerinin etkilenmediğini ve tedarik zincirinin aksamadığını açıkladı.",
    "onem": 2,
    "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "Aldi"
+    "Aldi",
+    "Kmart"
    ],
    "ulkeler": [
     "AU"
@@ -314,6 +342,10 @@
     {
      "ad": "Startup Fortune",
      "link": "https://startupfortune.com/aldi-confirms-a-security-incident-hit-its-internal-and-supplier-systems-in-australia/"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/avustralyada-perakende-zincirleri-aldi-ve-kmart-siber-guvenlik-ihlallerinden-etkilendi/4164874"
     }
    ],
    "bulundu": "2026-12-19T12:13:00Z"
@@ -2028,6 +2060,10 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
     }
    ],
    "bulundu": "2026-12-17T06:18:00Z"
@@ -4536,35 +4572,6 @@
     {
      "ad": "Blesk",
      "link": "https://www.blesk.cz/clanek/854664"
-    }
-   ],
-   "bulundu": "2026-12-12T06:11:40Z"
-  },
-  {
-   "id": "nato-ccdcoe-hassas-verileri-cevrim-disi-tasima-cagrisi",
-   "baslik": "NATO urges moving sensitive data offline amid AI hacking threat (Bloomberg)",
-   "link": "https://ua.news/en/world/u-nato-zaklikali-perenositi-konfidentsiini-dani-v-oflain-cherez-zagrozu-shi-khakerstva-bloomberg",
-   "kaynak": "UA.NEWS (Bloomberg)",
-   "tarih": "2026-12-10",
-   "ozet": "NATO Siber Savunma Mükemmeliyet Merkezi Direktörü Tõnis Saar, yapay zekâ destekli saldırıların artması nedeniyle kurumlara ve bireylere hassas verileri mümkün olduğunca çevrim dışı ortama taşımalarını önerdi.",
-   "onem": 3,
-   "tur": "diger",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "NATO",
-    "CCDCOE",
-    "Tõnis Saar"
-   ],
-   "ulkeler": [
-    "EE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "UA.NEWS (Bloomberg)",
-     "link": "https://ua.news/en/world/u-nato-zaklikali-perenositi-konfidentsiini-dani-v-oflain-cherez-zagrozu-shi-khakerstva-bloomberg"
     }
    ],
    "bulundu": "2026-12-12T06:11:40Z"
