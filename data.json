@@ -2,19 +2,81 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-20T10:30:00Z",
-  "sonDurum": "28 arama, 5 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-20T12:23:00Z",
+  "sonDurum": "24 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-20T10:28:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve birçok ilde sürdürülen siber dolandırıcılık operasyonları, kurumlar açısından riskin hem kendi sistemlerinde hem de tedarikçi ve iş ortaklarında arttığını göstermektedir. Küresel ölçekte kritik yazılım açıklarının duyurulmasının hemen ardından istismar edildiği, yapay zekâ destekli saldırıların ise kamu kurumlarında, enerji ve sağlık sektörlerinde ve finans kuruluşlarında hizmet kesintilerine ve veri kayıplarına yol açtığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapıya yönelik saldırıların ve veri sızıntısı olaylarının artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil süresince kullanılmayacak sistemlerin kapatılması ve kritik verilerin yedeklerinin çevrim dışı ortamda doğrulanması önerilmektedir.",
+  "guncellendi": "2026-12-20T12:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve birçok ilde sürdürülen siber dolandırıcılık operasyonları, kurumlar açısından riskin hem kendi sistemlerinde hem de tedarikçi ve iş ortaklarında arttığını göstermektedir. Küresel ölçekte kritik yazılım açıklarının duyurulmasının hemen ardından istismar edildiği, yapay zekâ destekli saldırıların kamu kurumlarında, enerji ve sağlık sektörlerinde hizmet kesintilerine yol açtığı, bir ülkede ise tehdit seviyesinin ulusal düzeyde yükseltilmesiyle bankacılık işlemlerine geçici sınırlamalar getirildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapıya ve finansal hizmetlere yönelik saldırıların artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil süresince kullanılmayacak sistemlerin kapatılması, kritik verilerin yedeklerinin çevrim dışı ortamda doğrulanması ve ödeme süreçlerinde telefonla iletilen talimatlar için ek doğrulama adımlarının uygulanması önerilmektedir.",
   "one": [
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil",
-   "orlen-siber-saldiri-gaz-ticareti-durdu-plock-rafinerisi"
+   "malezya-siber-tehdit-seviyesi-banka-islem-limiti",
+   "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil"
   ]
  },
  "haberler": [
+  {
+   "id": "malezya-siber-tehdit-seviyesi-banka-islem-limiti",
+   "baslik": "Malezya'da siber saldırı: Bankalar işlem limiti getirdi",
+   "link": "https://trthaber.com/haber/dunya/malezyada-siber-saldiri-bankalar-islem-limiti-getirdi-967216.html",
+   "kaynak": "TRT Haber",
+   "tarih": "2026-12-20",
+   "ozet": "Malezya Ulusal Güvenlik Konseyi'nin siber tehdit seviyesini yükseltmesinin ardından bankalar ve ödeme ağı PayNet, bireysel ve kurumsal işlemlere geçici olarak 10 bin ringgitlik limit getirdi.",
+   "onem": 4,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Malezya Ulusal Güvenlik Konseyi",
+    "PayNet",
+    "Malezya Bankalar Birliği"
+   ],
+   "ulkeler": [
+    "MY"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "TRT Haber",
+     "link": "https://trthaber.com/haber/dunya/malezyada-siber-saldiri-bankalar-islem-limiti-getirdi-967216.html"
+    },
+    {
+     "ad": "Free Malaysia Today",
+     "link": "https://freemalaysiatoday.com/category/nation/2026/12/18/malaysia-goes-on-alert-for-cybersecurity-threats"
+    }
+   ],
+   "bulundu": "2026-12-20T12:20:00Z"
+  },
+  {
+   "id": "jugged-sesli-oltalama-kiti-40-banka",
+   "baslik": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+   "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-18",
+   "ozet": "Urlscan araştırmacıları, ABD ve İngiltere'deki yaklaşık 40 bankanın müşterilerini hedef alan, canlı telefon dolandırıcılığı sırasında operatör onayıyla devreye giren Jugged adlı oltalama kitini tespit etti.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Jugged",
+    "urlscan",
+    "Chase",
+    "Barclays"
+   ],
+   "ulkeler": [
+    "US",
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
+    }
+   ],
+   "bulundu": "2026-12-20T12:20:00Z"
+  },
   {
    "id": "avustralya-icisleri-bakanligi-siber-saldiri-cevrim-ici-hizmetler",
    "baslik": "Avustralya, siber saldırı nedeniyle bazı çevrim içi hizmetlerini devre dışı bıraktı",
@@ -1826,7 +1888,7 @@
    ],
    "kaynaklar": [
     {
-     "ad": "Breach News",
+     "ad": "BreachNews",
      "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/"
     },
     {
@@ -1836,6 +1898,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html"
     }
    ],
    "bulundu": "2026-12-17T14:11:00Z"
@@ -4503,61 +4569,6 @@
     }
    ],
    "bulundu": "2026-12-12T14:22:00Z"
-  },
-  {
-   "id": "shadowwraith-turla-windows-arka-kapisi",
-   "baslik": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-12",
-   "ozet": "Microsoft, Rusya bağlantılı Turla grubuyla ilişkilendirilen ve C# kodunu bellekte derleyip çalıştıran ShadowWraith adlı Windows arka kapısını açıkladı; Asya, Orta Doğu ve Ukrayna'daki ağlar hedef alınıyor.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "Turla",
-    "Secret Blizzard",
-    "Storm-2453"
-   ],
-   "ulkeler": [
-    "UA",
-    "RU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
-    }
-   ],
-   "bulundu": "2026-12-12T12:24:00Z"
-  },
-  {
-   "id": "orjson-python-kutuphanesi-kritik-aciklar",
-   "baslik": "Unpatched critical orjson Python library flaws allow code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-11",
-   "ozet": "Yaygın kullanılan Python kütüphanesi orjson'da kod çalıştırmaya imkân veren kritik güvenlik açıkları bulundu; açıklar için henüz yama yayımlanmadı.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "orjson",
-    "Python"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
-    }
-   ],
-   "bulundu": "2026-12-12T12:24:00Z"
   }
  ]
 }
