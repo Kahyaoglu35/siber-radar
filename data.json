@@ -2,11 +2,11 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-21T08:54:00Z",
-  "sonDurum": "19 arama, 3 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-21T08:46:30Z",
+  "sonDurum": "16 arama, 3 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-21T08:53:00Z",
+  "guncellendi": "2026-12-21T08:45:40Z",
   "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli sanayi şirketlerinin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde yürütülen siber dolandırıcılık operasyonları ise kurumların hem kendi sistemlerinde hem de çalışan ve müşteri verilerini paylaştıkları iş ortaklarında risk taşıdığını göstermektedir. Küresel ölçekte kimlik doğrulama, uzaktan erişim ve güvenlik duvarı ürünlerindeki kritik açıkların duyurulmasının hemen ardından, çoğu zaman yapay zekâ desteğiyle istismar edildiği; bu saldırıların kamu, enerji ve finans sektörlerinde hizmet kesintilerine yol açtığı, ulaşım, perakende ve sağlık sektörlerinde ise tedarikçi sistemleri üzerinden gerçekleşen veri ihlallerinin arttığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, müşteri verisi işleyen tedarikçilerin güvenlik yükümlülüklerinin gözden geçirilmesi ve çalışanların sahte tatil davetleri ile iş teklifleri üzerinden yürütülen oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
   "one": [
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
@@ -15,6 +15,31 @@
   ]
  },
  "haberler": [
+  {
+   "id": "sahte-noel-davetiyeleri-screenconnect-uzaktan-erisim",
+   "baslik": "Fake Christmas invitations used to install remote control software ScreenConnect",
+   "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-21",
+   "ozet": "Kasım sonundan bu yana ele geçirilmiş kurumsal hesaplardan gönderilen sahte Noel davetiyeleri, kurbanların bilgisayarlarına saldırganların denetimindeki meşru ScreenConnect uzaktan erişim yazılımını kurduruyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ScreenConnect",
+    "ConnectWise"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
+    }
+   ],
+   "bulundu": "2026-12-21T08:51:00Z"
+  },
   {
    "id": "fbi-kuzey-kore-sahte-sirket-cita-lab-binance",
    "baslik": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
@@ -47,31 +72,6 @@
    "bulundu": "2026-12-21T08:51:00Z"
   },
   {
-   "id": "sahte-noel-davetiyeleri-screenconnect-uzaktan-erisim",
-   "baslik": "Fake Christmas invitations used to install remote control software ScreenConnect",
-   "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-21",
-   "ozet": "Kasım sonundan bu yana ele geçirilmiş kurumsal hesaplardan gönderilen sahte Noel davetiyeleri, kurbanların bilgisayarlarına saldırganların denetimindeki meşru ScreenConnect uzaktan erişim yazılımını kurduruyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "ScreenConnect",
-    "ConnectWise"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
-    }
-   ],
-   "bulundu": "2026-12-21T08:51:00Z"
-  },
-  {
    "id": "wyoming-eyalet-sunuculari-siber-saldiri",
    "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
    "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
@@ -96,6 +96,89 @@
     }
    ],
    "bulundu": "2026-12-21T08:51:00Z"
+  },
+  {
+   "id": "n0n-fidye-grubu-amazon-102-milyon-kayit-iddiasi",
+   "baslik": "Ransomware group n0n claims to have breached Amazon and other major corporations",
+   "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
+   "kaynak": "SC Media",
+   "tarih": "2026-12-20",
+   "ozet": "Fidye yazılımı grubu n0n, Amazon hizmetlerine ait 102 milyondan fazla kaydı çaldığını iddia etti; Amazon sistemlerinin güvende olduğunu açıklarken grup, Accenture, Ford ve CVS Health'i de hedef gösterdi.",
+   "onem": 3,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "n0n",
+    "Amazon",
+    "Accenture",
+    "Ford",
+    "CVS Health"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SC Media",
+     "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations"
+    }
+   ],
+   "bulundu": "2026-12-21T08:45:23Z"
+  },
+  {
+   "id": "bloom-yz-ajanlari-onaysiz-komutlar-veritabani-silme",
+   "baslik": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+   "link": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-16",
+   "ozet": "Bloom'un 10 binden fazla uç noktayı kapsayan raporuna göre her 14 kurumsal bilgisayardan birinde onaysız yapay zekâ ajanı komutları dizinleri sildi, veritabanlarını kaldırdı ya da paylaşılan kodun üzerine yazdı.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Bloom"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/"
+    }
+   ],
+   "bulundu": "2026-12-21T08:45:23Z"
+  },
+  {
+   "id": "jpcert-artex-yz-saldirilari-altyapi-hizli-degisim",
+   "baslik": "AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days",
+   "link": "https://cybersecuritynews.com/ai-cyberattack-warning/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-14",
+   "ozet": "Japonya'nın siber olaylara müdahale merkezi JPCERT/CC, saldırganların ARTEX gibi yapay zekâ destekli araçlarla veri çaldığını ve sunucularını iki üç gün içinde kapatarak iz sürmeyi zorlaştırdığını bildirdi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "JPCERT/CC",
+    "ARTEX"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ai-cyberattack-warning/"
+    }
+   ],
+   "bulundu": "2026-12-21T08:45:23Z"
   },
   {
    "id": "rolex-avustralya-musteri-verisi-ihlali",
@@ -4457,95 +4540,6 @@
     {
      "ad": "Yeni Birlik",
      "link": "https://www.gazetebirlik.com/teknoloji/ingiltere-enerji-sektorune-yonelik-siber-saldiridan-rusyayi-sorumlu-tuttu/1128502"
-    }
-   ],
-   "bulundu": "2026-12-14T08:26:00Z"
-  },
-  {
-   "id": "guney-kore-perakende-saldirilari-11-8-milyon-kayit",
-   "baslik": "Korean retailers reel as hacks expose 11.8 million records",
-   "link": "https://www.koreaherald.com/article/10967830",
-   "kaynak": "The Korea Herald",
-   "tarih": "2026-12-13",
-   "ozet": "Güney Kore'de perakende sektörünü hedef alan bir dizi siber saldırıda 11,8 milyon kayıt açığa çıktı; şirketlerin artan maddi kayıplarla karşı karşıya olduğu bildirildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Güney Kore"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Korea Herald",
-     "link": "https://www.koreaherald.com/article/10967830"
-    },
-    {
-     "ad": "Korea JoongAng Daily",
-     "link": "https://www.koreajoongangdaily.com/business/quicker-to-find-a-company-not-hacked-koreas-retailers-under-siege/13008708"
-    }
-   ],
-   "bulundu": "2026-12-14T08:26:00Z"
-  },
-  {
-   "id": "ledger-bitcoin-taproot-imza-acigi-fon-tasima",
-   "baslik": "Ledger Urges Affected Users to Move Funds as Signing Flaw Puts Private Keys at Risk",
-   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-11",
-   "ozet": "Donanım cüzdanı üreticisi Ledger, eski Bitcoin uygulaması sürümlerindeki imzalama açığının özel anahtarları riske attığını doğruladı ve etkilenen Taproot kullanıcılarından fonlarını hemen taşımalarını istedi.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Ledger",
-    "Bitcoin"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-    },
-    {
-     "ad": "The Block",
-     "link": "https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
-    },
-    {
-     "ad": "Crypto Briefing",
-     "link": "https://cryptobriefing.com/ledger-patches-seven-apps-move-funds/"
-    }
-   ],
-   "bulundu": "2026-12-14T08:26:00Z"
-  },
-  {
-   "id": "lot-polonya-havayollari-sikayet-sistemi-veri-hirsizligi",
-   "baslik": "Atak hakerski na systemy reklamacyjne PLL LOT. Sprawcy pobrali dane",
-   "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-hakerski-na-systemy-reklamacyjne-pll-lot-sprawcy-pobrali-dane",
-   "kaynak": "CyberDefence24",
-   "tarih": "",
-   "ozet": "Polonya'nın ulusal havayolu şirketi LOT'un şikâyet işlemlerinde kullanılan sistemlerine siber saldırı düzenlendi ve veri çalındı; olayın harici bir hizmet sağlayıcıda yaşandığı belirtildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "PLL LOT"
-   ],
-   "ulkeler": [
-    "PL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "CyberDefence24",
-     "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-hakerski-na-systemy-reklamacyjne-pll-lot-sprawcy-pobrali-dane"
     }
    ],
    "bulundu": "2026-12-14T08:26:00Z"
