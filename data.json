@@ -2,11 +2,11 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-21T12:09:00Z",
-  "sonDurum": "24 arama, 5 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-21T11:54:32Z",
+  "sonDurum": "11 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-21T12:07:00Z",
+  "guncellendi": "2026-12-21T11:54:20Z",
   "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, 15 ilde eş zamanlı yürütülen ve yüzlerce tutuklamayla sonuçlanan operasyonlar ise çevrim içi dolandırıcılığın kurumlar ve müşterileri açısından yaygın bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle saldırıların hızlanıp ucuzladığı, kritik güvenlik açıklarının duyurulmasının hemen ardından istismar edildiği ve Avrupa ile Asya'da kamu kurumları, enerji şirketleri, bankalar ve büyük firmalara yönelik saldırıların belirgin biçimde arttığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi ve tedarikçilere tanınan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması önerilmektedir.",
   "one": [
    "15-ilde-siber-suc-operasyonu-196-tutuklama",
@@ -66,6 +66,14 @@
     {
      "ad": "NTV",
      "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks"
+    },
+    {
+     "ad": "CTV News",
+     "link": "https://ctvnews.ca/sci-tech/article/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
@@ -149,6 +157,58 @@
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
+  },
+  {
+   "id": "kaspersky-ics-cert-2026-ucuncu-ceyrek-endustriyel-bilgisayar-zararli",
+   "baslik": "Kaspersky Finds Malware on 19.17% of Monitored Industrial Computers in Q3 2026",
+   "link": "https://cyberpress.org/industrial-malware-detections-rise",
+   "kaynak": "Cyber Press",
+   "tarih": "2026-12-21",
+   "ozet": "Kaspersky ICS CERT raporuna göre 2026'nın üçüncü çeyreğinde izlenen endüstriyel kontrol sistemi bilgisayarlarının yüzde 19,17'sinde zararlı nesneler engellendi; artış en çok Doğu Asya'da görüldü.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Kaspersky",
+    "XRed"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Press",
+     "link": "https://cyberpress.org/industrial-malware-detections-rise"
+    }
+   ],
+   "bulundu": "2026-12-21T11:54:07Z"
+  },
+  {
+   "id": "mopsstealer-sahte-yz-kodlama-becerileri-20-github-deposu",
+   "baslik": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
+   "link": "https://cybersecuritynews.com/password-stealing-malware-fake/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-21",
+   "ozet": "Saldırganlar, parola çalan MopsStealer zararlısını sahte yapay zekâ kodlama becerilerine gizledi ve çalınan bir erişim anahtarıyla 20 meşru GitHub deposuna zararlı değişiklikler gönderdi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "MopsStealer",
+    "GitHub",
+    "Notepad++"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/password-stealing-malware-fake/"
+    }
+   ],
+   "bulundu": "2026-12-21T11:54:07Z"
   },
   {
    "id": "lavazza-siteleri-darksword-iphone-istismar-kiti",
@@ -4433,70 +4493,6 @@
     {
      "ad": "Healthcare IT News",
      "link": "https://healthcareitnews.com/news/anz/suspect-managemyhealth-cyberattack-arrested-morocco"
-    }
-   ],
-   "bulundu": "2026-12-15T06:21:00Z"
-  },
-  {
-   "id": "akira-fidye-yazilimi-300-sunucu-europol-operasyonu",
-   "baslik": "Police disrupt over 300 servers and domains used by Akira ransomware",
-   "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-14",
-   "ozet": "Europol koordinasyonundaki operasyonda Akira fidye yazılımı grubuna ait 300'ü aşkın sunucu ve alan adı ele geçirildi; Romanya'da bir şüpheli yakalandı, grubun 355 milyon avro gasp ettiği tahmin ediliyor.",
-   "onem": 3,
-   "tur": "operasyon",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Akira",
-    "Europol",
-    "Romanya",
-    "Almanya"
-   ],
-   "ulkeler": [
-    "RO",
-    "DE",
-    "UA",
-    "RU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
-    }
-   ],
-   "bulundu": "2026-12-15T06:21:00Z"
-  },
-  {
-   "id": "nepal-hukumet-e-postasi-cin-baglantili-zararli-yazilim",
-   "baslik": "Chinese Hackers Hijack Nepal Government Email to Spread Malware Using Fake Flood Victim Appeals",
-   "link": "https://cybersecuritynews.com/nepal-government-email/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Çin bağlantılı hackerlar, ele geçirdikleri Nepal hükümeti e-posta hesaplarından sel mağdurlarına yardım çağrısı görünümlü iletiler göndererek zararlı yazılım yaydı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Nepal hükümeti",
-    "Çin"
-   ],
-   "ulkeler": [
-    "NP",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/nepal-government-email/"
     }
    ],
    "bulundu": "2026-12-15T06:21:00Z"
