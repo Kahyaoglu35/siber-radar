@@ -2,19 +2,154 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-21T10:20:00Z",
-  "sonDurum": "23 arama, 3 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-21T12:09:00Z",
+  "sonDurum": "24 arama, 5 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-21T10:18:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli sanayi şirketlerinin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde yürütülen siber dolandırıcılık operasyonları ise kurumların hem kendi sistemlerinde hem de veri paylaştıkları iş ortaklarında risk taşıdığını göstermektedir. Küresel ölçekte kritik güvenlik açıklarının duyurulmasının hemen ardından, çoğu zaman yapay zekâ desteğiyle istismar edildiği; Avrupa'da kamu kurumları, enerji şirketleri ve bankalara yönelik ardışık saldırıların hizmet kesintilerine ve geniş çaplı kişisel veri kayıplarına yol açtığı, tanınmış şirketlerin internet sitelerinin ise ziyaretçilerin mobil cihazlarına zararlı kod bulaştırmak amacıyla ele geçirildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, kurumsal internet sitelerine eklenen üçüncü taraf kodların ve veri işleyen tedarikçilerin güvenlik denetiminden geçirilmesi ile çalışanların mobil cihazlarının güncel tutulması ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-21T12:07:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, 15 ilde eş zamanlı yürütülen ve yüzlerce tutuklamayla sonuçlanan operasyonlar ise çevrim içi dolandırıcılığın kurumlar ve müşterileri açısından yaygın bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle saldırıların hızlanıp ucuzladığı, kritik güvenlik açıklarının duyurulmasının hemen ardından istismar edildiği ve Avrupa ile Asya'da kamu kurumları, enerji şirketleri, bankalar ve büyük firmalara yönelik saldırıların belirgin biçimde arttığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi ve tedarikçilere tanınan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması önerilmektedir.",
   "one": [
+   "15-ilde-siber-suc-operasyonu-196-tutuklama",
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil",
-   "belcika-kamu-kurumlari-sirketler-ardisik-siber-saldirilar"
+   "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil"
   ]
  },
  "haberler": [
+  {
+   "id": "native-instruments-veri-ihlali-musteri-bilgileri",
+   "baslik": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-21",
+   "ozet": "Native Instruments, ilişkili bir tarafa ait erişim bilgisinin kasım ayında kullanılarak müşterilerin ad, adres, e-posta ve lisans seri numarası bilgilerinin kopyalandığını açıkladı; ödeme bilgileri etkilenmedi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Native Instruments"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:04:00Z"
+  },
+  {
+   "id": "nadella-yz-hackerlar-devlet-gucu-uyarisi",
+   "baslik": "Microsoft CEO'su Nadella'dan yapay zeka uyarısı: Hackerlar devleti aratmayacak güce ulaştı",
+   "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500",
+   "kaynak": "NTV",
+   "tarih": "2026-12-21",
+   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekânın siber saldırıları hızlandırıp ucuzlattığını belirterek savunmacıların gelişmiş yapay zekâ araçlarına daha erken ve uygun maliyetle erişmesi gerektiğini vurguladı.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Satya Nadella",
+    "ARTEX"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "NTV",
+     "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500"
+    }
+   ],
+   "bulundu": "2026-12-21T12:04:00Z"
+  },
+  {
+   "id": "auroraex-yatirim-dolandiriciligi-android-ios-kripto-cuzdan",
+   "baslik": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-21",
+   "ozet": "ESET, yatırım dolandırıcılığı görünümündeki AuroraEx platformunun Android ve iOS cihazlara zararlı yazılım yükleyerek 150'yi aşkın kripto cüzdan uygulamasından veri çalmaya çalıştığını tespit etti.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ESET",
+    "AuroraEx",
+    "GhostBroker"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    }
+   ],
+   "bulundu": "2026-12-21T12:04:00Z"
+  },
+  {
+   "id": "guney-kore-buyuk-firmalara-siber-saldirilar-10-kat-kisa",
+   "baslik": "Rapor: Güney Kore'de büyük firmalara yönelik siber saldırılar yaklaşık 10 katına çıktı",
+   "link": "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-21",
+   "ozet": "Güney Kore İnternet ve Güvenlik Ajansı verilerine göre büyük firmalara yönelik bildirilen siber saldırılar 1-15 Aralık döneminde 68'e ulaşarak geçen yılın yaklaşık 10 katına çıktı.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "KISA",
+    "Güney Kore"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657"
+    }
+   ],
+   "bulundu": "2026-12-21T12:04:00Z"
+  },
+  {
+   "id": "15-ilde-siber-suc-operasyonu-196-tutuklama",
+   "baslik": "Siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 196 şüpheli tutuklandı",
+   "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-21",
+   "ozet": "Emniyet birimlerinin 15 ilde yürüttüğü siber suç operasyonlarında 249 şüpheli yakalandı, 196'sı tutuklandı; soruşturma nitelikli dolandırıcılık, yasa dışı bahis ve suç gelirlerinin aklanmasını kapsıyor.",
+   "onem": 5,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Emniyet Genel Müdürlüğü"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816"
+    }
+   ],
+   "bulundu": "2026-12-21T12:04:00Z"
+  },
   {
    "id": "lavazza-siteleri-darksword-iphone-istismar-kiti",
    "baslik": "DarkSword iPhone Exploit Kit Hid on Lavazza's Websites. Volvo May Be Next",
@@ -4365,159 +4500,6 @@
     }
    ],
    "bulundu": "2026-12-15T06:21:00Z"
-  },
-  {
-   "id": "acsc-teams-sahte-it-destek-aramalari-uyarisi",
-   "baslik": "Act now! Aussie cyber agency issues critical alert warning about fake IT support calls",
-   "link": "https://www.cyberdaily.au/security/14567-act-now-aussie-cyber-agency-issues-critical-alert-warning-of-fake-it-support-calls",
-   "kaynak": "Cyber Daily",
-   "tarih": "",
-   "ozet": "Avustralya Siber Güvenlik Merkezi, Microsoft Teams üzerinden sahte bilgi teknolojileri destek aramalarıyla on dakikadan kısa sürede kurumsal veri çalan saldırılara karşı kritik uyarı yayımladı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "ACSC",
-    "Microsoft Teams",
-    "Avustralya"
-   ],
-   "ulkeler": [
-    "AU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Daily",
-     "link": "https://www.cyberdaily.au/security/14567-act-now-aussie-cyber-agency-issues-critical-alert-warning-of-fake-it-support-calls"
-    },
-    {
-     "ad": "ACSC",
-     "link": "https://cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/fake-microsoft-teams-call"
-    }
-   ],
-   "bulundu": "2026-12-15T06:21:00Z"
-  },
-  {
-   "id": "ingiltere-aj-bell-new-look-boots-siber-saldirilar",
-   "baslik": "İngiltere'de iki şirkete daha siber saldırı yapıldı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-14",
-   "ozet": "İngiltere'de yatırım platformu AJ Bell'de müşteri bilgilerine yetkisiz erişildi, New Look ise olası saldırı nedeniyle çevrim içi satışlarını durdurdu; Boots ve Vestiaire Collective de veri ihlali bildirdi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "AJ Bell",
-    "New Look",
-    "Boots",
-    "Vestiaire Collective"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403"
-    }
-   ],
-   "bulundu": "2026-12-14T17:22:00Z"
-  },
-  {
-   "id": "liberty-mutual-redwire-veri-ihlali-ev-fotograflari",
-   "baslik": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "kaynak": "BleepingComputer",
-   "tarih": "",
-   "ozet": "ABD sigorta şirketi Liberty Mutual, Redwire grubunun müşterilere e-posta göndermesi ve ev fotoğrafları ile hasar kayıtlarını sızdırdığını iddia etmesinin ardından veri ihlali soruşturması başlattı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Liberty Mutual",
-    "Redwire"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-    },
-    {
-     "ad": "Malwarebytes",
-     "link": "https://malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos"
-    }
-   ],
-   "bulundu": "2026-12-14T17:22:00Z"
-  },
-  {
-   "id": "nabu-veri-sizintisi-personel-ve-aile-adresleri",
-   "baslik": "Wyciek danych z NABU. Ujawniono adresy funkcjonariuszy i ich rodzin",
-   "link": "https://cyberdefence24.pl/armia-i-sluzby/wojna-w-ukrainie/wyciek-danych-z-nabu-ujawniono-adresy-funkcjonariuszy-i-ich-rodzin",
-   "kaynak": "CyberDefence24",
-   "tarih": "",
-   "ozet": "Ukrayna Ulusal Yolsuzlukla Mücadele Bürosu (NABU) kaynaklı bir veri sızıntısında kurum personelinin ve ailelerinin adres bilgileri ifşa edildi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "NABU",
-    "Ukrayna"
-   ],
-   "ulkeler": [
-    "UA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "CyberDefence24",
-     "link": "https://cyberdefence24.pl/armia-i-sluzby/wojna-w-ukrainie/wyciek-danych-z-nabu-ujawniono-adresy-funkcjonariuszy-i-ich-rodzin"
-    }
-   ],
-   "bulundu": "2026-12-14T12:22:00Z"
-  },
-  {
-   "id": "obi-veri-sizintisi-musteri-siparis-bilgileri",
-   "baslik": "OBI meldet Datenleck: Bestelldaten von Kunden betroffen",
-   "link": "https://www.mobiflip.de/obi-meldet-datenleck-bestelldaten-von-kunden-betroffen/",
-   "kaynak": "mobiFlip",
-   "tarih": "",
-   "ozet": "Alman yapı market zinciri OBI, yaşanan bir veri sızıntısı sonucunda bazı müşterilere ait sipariş bilgilerinin yetkisiz kişilerce erişilebilir hâle geldiğini duyurdu.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "OBI"
-   ],
-   "ulkeler": [
-    "DE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "mobiFlip",
-     "link": "https://www.mobiflip.de/obi-meldet-datenleck-bestelldaten-von-kunden-betroffen/"
-    },
-    {
-     "ad": "Golem.de",
-     "link": "https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html"
-    }
-   ],
-   "bulundu": "2026-12-14T12:22:00Z"
   }
  ]
 }
