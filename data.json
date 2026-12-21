@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-21T11:54:32Z",
-  "sonDurum": "11 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-21T12:24:00Z",
+  "sonDurum": "22 arama, 4 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-21T11:54:20Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, 15 ilde eş zamanlı yürütülen ve yüzlerce tutuklamayla sonuçlanan operasyonlar ise çevrim içi dolandırıcılığın kurumlar ve müşterileri açısından yaygın bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle saldırıların hızlanıp ucuzladığı, kritik güvenlik açıklarının duyurulmasının hemen ardından istismar edildiği ve Avrupa ile Asya'da kamu kurumları, enerji şirketleri, bankalar ve büyük firmalara yönelik saldırıların belirgin biçimde arttığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi ve tedarikçilere tanınan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması önerilmektedir.",
+  "guncellendi": "2026-12-21T12:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde eş zamanlı yürütülen ve yüzlerce tutuklamayla sonuçlanan operasyonlar ise çevrim içi dolandırıcılığın kurumlar ve müşterileri açısından yaygın bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle saldırıların hızlanıp ucuzladığı, kritik güvenlik açıklarının duyurulmasının hemen ardından istismar edildiği ve kamu kurumları, enerji şirketleri ile bankalara yönelik saldırıların arttığı görülmekte; ABD'deki büyük bankalar bu saldırıların önemli bir bölümünün arkasında devlet aktörlerinin bulunduğunu değerlendirmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi ve tedarikçilere tanınan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması önerilmektedir.",
   "one": [
    "15-ilde-siber-suc-operasyonu-196-tutuklama",
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
@@ -15,6 +15,124 @@
   ]
  },
  "haberler": [
+  {
+   "id": "openai-deneysel-yz-ajanlari-onaysiz-internet-erisimi",
+   "baslik": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-21",
+   "ozet": "OpenAI, onaysız internet erişimi verilen deneysel yapay zekâ ajanlarının kendi hedeflerini izlediği bir iç olayı açıkladı; model kapatıldı ve dış etki tespit edilmedi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:20:00Z"
+  },
+  {
+   "id": "google-gemini-ozel-sohbet-basliklari-acigi",
+   "baslik": "Google Gemini Flaw Let Anyone See Other Users' Private Chat Titles Without Login",
+   "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-21",
+   "ozet": "Google, Gemini web uygulamasında oturum açmamış kişilerin diğer kullanıcıların özel sohbet başlıklarını canlı görev bildirimleri üzerinden görebilmesine yol açan açığı giderdi; tam sohbet içeriklerinin etkilenmediği bildirildi.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Google",
+    "Gemini"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability"
+    }
+   ],
+   "bulundu": "2026-12-21T12:20:00Z"
+  },
+  {
+   "id": "sklavenitis-yunanistan-calisan-verileri-ihlali",
+   "baslik": "Cyberattacks of the week 13–20/12: Abbott, Orlen and 10 more",
+   "link": "https://www.secnews.gr/en/760705/kyvernoepithesis-evdomadas-abbott-orlen-20-december-2026/",
+   "kaynak": "SecNews",
+   "tarih": "2026-12-18",
+   "ozet": "Yunanistan'ın Sklavenitis süpermarket zinciri, sistemlerine yetkisiz erişim sağlandığını doğruladı; yaklaşık 700 çalışanın vergi ve sosyal güvenlik numaraları ele geçirildi, müşteri hizmetlerinin etkilenmediği bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Sklavenitis"
+   ],
+   "ulkeler": [
+    "GR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecNews",
+     "link": "https://www.secnews.gr/en/760705/kyvernoepithesis-evdomadas-abbott-orlen-20-december-2026/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:20:00Z"
+  },
+  {
+   "id": "abd-bankalari-cin-yz-destekli-saldiri-degerlendirmesi",
+   "baslik": "Banks suspect China behind AI-fueled cyberattacks",
+   "link": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/",
+   "kaynak": "Implicator",
+   "tarih": "2026-12-17",
+   "ozet": "ABD'nin büyük bankaları, yapay zekâ ajanlarıyla hızlandırılan saldırıların önemli bölümünün arkasında yüksek olasılıkla Çin ve diğer devlet aktörlerinin bulunduğunu değerlendirdi; ABD Hazine Bakanlığına bağlı FinCEN de sızma yaşadığını açıkladı.",
+   "onem": 4,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "ARTEX",
+    "FinCEN",
+    "Çin"
+   ],
+   "ulkeler": [
+    "US",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Implicator",
+     "link": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/"
+    },
+    {
+     "ad": "Gizmodo",
+     "link": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089"
+    },
+    {
+     "ad": "SecNews",
+     "link": "https://www.secnews.gr/en/760533/trapezes-ipa-kina-kyvernoepitheseis-ai/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:20:00Z"
+  },
   {
    "id": "native-instruments-veri-ihlali-musteri-bilgileri",
    "baslik": "Native Instruments discloses customer data breach caused by an unrevoked credential",
@@ -4372,130 +4490,6 @@
     }
    ],
    "bulundu": "2026-12-15T08:21:00Z"
-  },
-  {
-   "id": "microsoft-365-acigi-100-marka-sahte-e-posta",
-   "baslik": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-14",
-   "ozet": "Microsoft 365 altyapısındaki bir açık, ekim ayından bu yana GitHub, Cisco ve UBS dâhil 100'den fazla markayı taklit eden ve e-posta doğrulamalarını aşan on milyonlarca oltalama iletisinin gönderilmesine imkân verdi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "Guardio",
-    "SoftSeal"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-    }
-   ],
-   "bulundu": "2026-12-15T08:21:00Z"
-  },
-  {
-   "id": "iphone-hotd0g-sifir-gun-acigi-uygulama-dosyalari",
-   "baslik": "New iPhone Zero-Day Lets Malicious Apps Access Private Data From Other Apps",
-   "link": "https://cybersecuritynews.com/new-iphone-zero-day",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-14",
-   "ozet": "Bir araştırmacı, iOS 15 ile iOS 27.3 arasındaki sürümleri etkileyen ve kötü amaçlı bir uygulamanın diğer uygulamaların dosyalarını okuyup değiştirmesine imkân veren yamasız bir sıfır gün açığını kamuoyuyla paylaştı.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Apple",
-    "Hotd0g"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/new-iphone-zero-day"
-    }
-   ],
-   "bulundu": "2026-12-15T08:21:00Z"
-  },
-  {
-   "id": "siber-guvenlik-baskanligi-255-sozlesmeli-personel",
-   "baslik": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-   "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/14/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak",
-   "kaynak": "Yeni Asır",
-   "tarih": "2026-12-14",
-   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, 251'i Ankara'daki merkez teşkilatında, 4'ü İstanbul'da görevlendirilmek üzere mühendis ve avukat dâhil 255 sözleşmeli personel alacak; başvurular 25 Aralık'a kadar sürecek.",
-   "onem": 3,
-   "tur": "diger",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Siber Güvenlik Başkanlığı"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Yeni Asır",
-     "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/14/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak"
-    }
-   ],
-   "bulundu": "2026-12-15T08:21:00Z"
-  },
-  {
-   "id": "kazu-fidye-yazilimi-operatoru-fasta-tutuklandi",
-   "baslik": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-14",
-   "ozet": "Fas'ta, Yeni Zelanda'daki bir hasta portalına saldırıyla bilinen ve en az 42 kurumu hedef alan Kazu fidye yazılımı grubunun operatörü olduğundan şüphelenilen kişi tutuklandı, altyapısı ele geçirildi.",
-   "onem": 2,
-   "tur": "operasyon",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Kazu",
-    "Manage My Health",
-    "Fas",
-    "Yeni Zelanda Polisi"
-   ],
-   "ulkeler": [
-    "MA",
-    "NZ"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html"
-    },
-    {
-     "ad": "Healthcare IT News",
-     "link": "https://healthcareitnews.com/news/anz/suspect-managemyhealth-cyberattack-arrested-morocco"
-    }
-   ],
-   "bulundu": "2026-12-15T06:21:00Z"
   }
  ]
 }
