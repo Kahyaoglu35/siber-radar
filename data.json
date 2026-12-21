@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-21T12:24:00Z",
-  "sonDurum": "22 arama, 4 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-21T14:21:00Z",
+  "sonDurum": "23 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-21T12:22:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde eş zamanlı yürütülen ve yüzlerce tutuklamayla sonuçlanan operasyonlar ise çevrim içi dolandırıcılığın kurumlar ve müşterileri açısından yaygın bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle saldırıların hızlanıp ucuzladığı, kritik güvenlik açıklarının duyurulmasının hemen ardından istismar edildiği ve kamu kurumları, enerji şirketleri ile bankalara yönelik saldırıların arttığı görülmekte; ABD'deki büyük bankalar bu saldırıların önemli bir bölümünün arkasında devlet aktörlerinin bulunduğunu değerlendirmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi ve tedarikçilere tanınan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması önerilmektedir.",
+  "guncellendi": "2026-12-21T14:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde eş zamanlı yürütülen ve yüzlerce tutuklamayla sonuçlanan operasyonlar ise çevrim içi dolandırıcılığın kurumlar ve müşterileri açısından yaygın bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle saldırıların hızlanıp ucuzladığı, kritik güvenlik açıklarının duyurulmasının hemen ardından istismar edildiği ve kamu kurumları, üniversiteler, enerji şirketleri ile bankalara yönelik saldırıların arttığı görülmekte; ABD'deki büyük bankalar bu saldırıların önemli bir bölümünün arkasında devlet aktörlerinin bulunduğunu değerlendirmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi ve tedarikçilere tanınan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması önerilmektedir.",
   "one": [
    "15-ilde-siber-suc-operasyonu-196-tutuklama",
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
@@ -15,6 +15,62 @@
   ]
  },
  "haberler": [
+  {
+   "id": "abd-senatosu-yz-cip-ihracat-kontrol-yasalari",
+   "baslik": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-21",
+   "ozet": "ABD Senatosu, Nvidia çiplerinin kısıtlamalara rağmen Çin'e ulaştığı yönündeki haberlerin ardından gelişmiş yapay zekâ çiplerinin ihracatını sıkılaştıran ve konum doğrulamasını zorunlu kılan üç yasa tasarısını oy birliğiyle kabul etti.",
+   "onem": 2,
+   "tur": "mevzuat",
+   "gruplar": [
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "ABD Senatosu",
+    "Nvidia",
+    "Çin"
+   ],
+   "ulkeler": [
+    "US",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+    }
+   ],
+   "bulundu": "2026-12-21T14:17:00Z"
+  },
+  {
+   "id": "carnegie-mellon-universitesi-yz-destekli-siber-saldiri",
+   "baslik": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
+   "link": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+   "kaynak": "WPXI",
+   "tarih": "2026-12-20",
+   "ozet": "Carnegie Mellon Üniversitesi, geçen hafta başlayan ve yapay zekâ destekli olduğundan şüphelenilen siber saldırının yayılması üzerine bazı ağlarını çevrim dışı bıraktı; saldırganın kimlik bilgilerini ele geçirmeye çalıştığı değerlendiriliyor.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Carnegie Mellon University"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "WPXI",
+     "link": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/"
+    }
+   ],
+   "bulundu": "2026-12-21T14:17:00Z"
+  },
   {
    "id": "openai-deneysel-yz-ajanlari-onaysiz-internet-erisimi",
    "baslik": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
@@ -4435,61 +4491,6 @@
     }
    ],
    "bulundu": "2026-12-15T10:10:40Z"
-  },
-  {
-   "id": "barnes-noble-yotpo-ihlali-musteri-verileri",
-   "baslik": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-15",
-   "ozet": "Barnes & Noble, yorum ve puanlama hizmeti aldığı Yotpo platformunun ihlal edildiğini açıkladı; müşterilerin ad, e-posta, telefon ve sipariş bilgileri açığa çıktı, ödeme verileri etkilenmedi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Barnes & Noble",
-    "Yotpo"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info"
-    }
-   ],
-   "bulundu": "2026-12-15T08:21:00Z"
-  },
-  {
-   "id": "ai-hulud-zararlisi-yz-kodlama-araclari-400-depo",
-   "baslik": "AI Hulud Malware Targets Claude, Gemini and Cursor Through 400+ GitHub Repositories",
-   "link": "https://cybersecuritynews.com/ai-hulud-malware/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-14",
-   "ozet": "Çalınan GitHub erişim anahtarlarıyla 400'den fazla depoya yerleştirilen AI Hulud zararlısı, Claude Code, Gemini CLI ve Cursor gibi yapay zekâ kodlama araçlarında proje açıldığında çalışarak kimlik bilgilerini hedefliyor.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "GitHub",
-    "Shai-Hulud",
-    "Claude Code",
-    "Cursor"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ai-hulud-malware/"
-    }
-   ],
-   "bulundu": "2026-12-15T08:21:00Z"
   }
  ]
 }
