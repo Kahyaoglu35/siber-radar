@@ -2,19 +2,46 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-20T14:07:17Z",
-  "sonDurum": "22 arama, 6 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-21T06:20:00Z",
+  "sonDurum": "23 arama, 1 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-20T14:09:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve birçok ilde sürdürülen siber dolandırıcılık operasyonları, kurumlar açısından riskin hem kendi sistemlerinde hem de tedarikçi ve iş ortaklarında arttığını göstermektedir. Küresel ölçekte kritik yazılım açıklarının duyurulmasının hemen ardından istismar edildiği, yapay zekâ destekli olanlar da dâhil olmak üzere çok sayıda saldırının kamu, enerji, ulaştırma ve finans sektörlerinde hizmet kesintilerine ve müşteri verilerinin ele geçirilmesine yol açtığı, yazılım geliştiricilerin ise sahte teknik destek içerikleriyle hedef alındığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapıya ve finansal hizmetlere yönelik saldırıların artması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, tatil süresince kullanılmayacak sistemlerin kapatılması, kritik verilerin yedeklerinin çevrim dışı ortamda doğrulanması ve çalışanların doğrulanmamış kaynaklardan gelen komut ya da talimatları uygulamaması konusunda uyarılması önerilmektedir.",
+  "guncellendi": "2026-12-21T06:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu, savunma ve enerji kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi sürerken birçok ilde yürütülen siber dolandırıcılık operasyonları, kurumların hem kendi sistemlerinde hem de çalışan ve müşteri verilerini paylaştıkları iş ortaklarında risk taşıdığını göstermektedir. Küresel ölçekte kimlik doğrulama, uzaktan erişim ve güvenlik duvarı ürünlerindeki kritik açıkların duyurulmasının hemen ardından, çoğu zaman yapay zekâ desteğiyle istismar edildiği; bu saldırıların kamu, enerji, finans ve sağlık sektörlerinde hizmet kesintilerine ve büyük çaplı veri kayıplarına yol açtığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, yönetici hesapları ile kimlik doğrulama sistemlerinin olağan dışı girişlere karşı izlenmesi ve kritik verilerin çevrim dışı yedeklerinin doğrulanması önerilmektedir.",
   "one": [
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "malezya-siber-tehdit-seviyesi-banka-islem-limiti",
-   "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil"
+   "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil",
+   "orlen-siber-saldiri-gaz-ticareti-durdu-plock-rafinerisi"
   ]
  },
  "haberler": [
+  {
+   "id": "keycloak-kritik-acik-hesap-ele-gecirme-istismar",
+   "baslik": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-20",
+   "ozet": "Kimlik yönetimi yazılımı Keycloak'taki kritik açığın, parola ve çok faktörlü doğrulama gerekmeden yönetici dâhil başka kullanıcıların hesaplarını ele geçirmek için istismar edildiğinden şüpheleniliyor.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Keycloak",
+    "Red Hat",
+    "CERT-EU",
+    "CVE-2026-127227"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    }
+   ],
+   "bulundu": "2026-12-21T06:16:00Z"
+  },
   {
    "id": "freshbooks-guvenlik-tehdidi-platform-cevrim-disi",
    "baslik": "FreshBooks Takes Accounting Platform Offline After Security Threat",
@@ -1167,6 +1194,45 @@
     }
    ],
    "bulundu": "2026-12-19T06:18:00Z"
+  },
+  {
+   "id": "acronis-cpanel-eklentisi-aktif-istismar",
+   "baslik": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-19",
+   "ozet": "Saldırganlar, cPanel ve WHM için Acronis yedekleme eklentisindeki açıkları aktif olarak istismar etmeye devam ediyor; CISA, iki yeni yetki yükseltme açığını da aktif istismar listesine ekledi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Acronis",
+    "cPanel",
+    "CVE-2026-87886",
+    "CVE-2026-87887"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+    },
+    {
+     "ad": "Cybersecurity News",
+     "link": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/"
+    }
+   ],
+   "bulundu": "2026-12-04T06:43:20Z"
   },
   {
    "id": "storm-3358-yz-ajani-artex-kredi-kuruluslari",
@@ -4499,70 +4565,6 @@
     }
    ],
    "bulundu": "2026-12-13T10:21:00Z"
-  },
-  {
-   "id": "wizz-air-veri-ihlali-e-posta-parola-ozetleri",
-   "baslik": "Ryanair Wasn't Alone: Wizz Air and Jet2 Confirm Data Breaches",
-   "link": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-12",
-   "ozet": "Ryanair, Jet2, Virgin Atlantic, Wizz Air ve LOT olmak üzere beş Avrupa hava yolu şirketi müşteri verisi ihlali açıkladı; ilk üçü ödeme şirketi APEXX Global'deki ihlalden etkilendi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Wizz Air",
-    "Ryanair",
-    "Jet2",
-    "Virgin Atlantic",
-    "APEXX Global"
-   ],
-   "ulkeler": [
-    "HU",
-    "IE",
-    "GB",
-    "PL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html"
-    },
-    {
-     "ad": "SecurityWeek (beş hava yolu şirketi)",
-     "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
-    }
-   ],
-   "bulundu": "2026-12-13T08:22:00Z"
-  },
-  {
-   "id": "wardenstealer-chatgpt-claude-erisim-anahtarlari",
-   "baslik": "WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale",
-   "link": "https://cybersecuritynews.com/wardenstealer-malware/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "WardenStealer adlı bilgi hırsızı zararlı yazılım, ChatGPT ve Claude hesaplarına ait erişim anahtarlarını çalıyor; ele geçirilen yapay zekâ hesap erişimleri yeraltı pazarlarında satışa sunuluyor.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "WardenStealer",
-    "ChatGPT",
-    "Claude"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/wardenstealer-malware/"
-    }
-   ],
-   "bulundu": "2026-12-13T06:19:00Z"
   }
  ]
 }
