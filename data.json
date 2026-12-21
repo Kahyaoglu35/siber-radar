@@ -2,19 +2,115 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-21T08:46:30Z",
-  "sonDurum": "16 arama, 3 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-21T10:20:00Z",
+  "sonDurum": "23 arama, 3 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-21T08:45:40Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli sanayi şirketlerinin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde yürütülen siber dolandırıcılık operasyonları ise kurumların hem kendi sistemlerinde hem de çalışan ve müşteri verilerini paylaştıkları iş ortaklarında risk taşıdığını göstermektedir. Küresel ölçekte kimlik doğrulama, uzaktan erişim ve güvenlik duvarı ürünlerindeki kritik açıkların duyurulmasının hemen ardından, çoğu zaman yapay zekâ desteğiyle istismar edildiği; bu saldırıların kamu, enerji ve finans sektörlerinde hizmet kesintilerine yol açtığı, ulaşım, perakende ve sağlık sektörlerinde ise tedarikçi sistemleri üzerinden gerçekleşen veri ihlallerinin arttığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, müşteri verisi işleyen tedarikçilerin güvenlik yükümlülüklerinin gözden geçirilmesi ve çalışanların sahte tatil davetleri ile iş teklifleri üzerinden yürütülen oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-21T10:18:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri ile yerli sanayi şirketlerinin fidye yazılımı gruplarınca hedef gösterilmesi sürmekte, birçok ilde yürütülen siber dolandırıcılık operasyonları ise kurumların hem kendi sistemlerinde hem de veri paylaştıkları iş ortaklarında risk taşıdığını göstermektedir. Küresel ölçekte kritik güvenlik açıklarının duyurulmasının hemen ardından, çoğu zaman yapay zekâ desteğiyle istismar edildiği; Avrupa'da kamu kurumları, enerji şirketleri ve bankalara yönelik ardışık saldırıların hizmet kesintilerine ve geniş çaplı kişisel veri kayıplarına yol açtığı, tanınmış şirketlerin internet sitelerinin ise ziyaretçilerin mobil cihazlarına zararlı kod bulaştırmak amacıyla ele geçirildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı ve finansal hizmetlere yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, kurumsal internet sitelerine eklenen üçüncü taraf kodların ve veri işleyen tedarikçilerin güvenlik denetiminden geçirilmesi ile çalışanların mobil cihazlarının güncel tutulması ve oltalama girişimlerine karşı bilgilendirilmesi önerilmektedir.",
   "one": [
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
    "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil",
-   "orlen-siber-saldiri-gaz-ticareti-durdu-plock-rafinerisi"
+   "belcika-kamu-kurumlari-sirketler-ardisik-siber-saldirilar"
   ]
  },
  "haberler": [
+  {
+   "id": "lavazza-siteleri-darksword-iphone-istismar-kiti",
+   "baslik": "DarkSword iPhone Exploit Kit Hid on Lavazza's Websites. Volvo May Be Next",
+   "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-21",
+   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kiti, 27 Kasım ile 19 Aralık arasında Lavazza'nın 30 ülke sitesiyle en az 10 başka şirketin sitesine yerleştirilerek iOS 26 öncesi cihazları hedef aldı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Lavazza",
+    "DarkSword",
+    "Coruna",
+    "Apple",
+    "Volvo"
+   ],
+   "ulkeler": [
+    "IT",
+    "US",
+    "IN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
+    }
+   ],
+   "bulundu": "2026-12-21T10:16:00Z"
+  },
+  {
+   "id": "belcika-kamu-kurumlari-sirketler-ardisik-siber-saldirilar",
+   "baslik": "Belçika'da kamu kurumları ve şirketler peş peşe siber saldırıların hedefi oldu",
+   "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-21",
+   "ozet": "Belçika'da son haftalarda Federal Maliye İdaresi, sağlık sigortaları, Bpost, Carrefour ve Argenta Bankası dahil çok sayıda kurum ve şirket siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Federal Maliye İdaresi",
+    "Bpost",
+    "Carrefour",
+    "Argenta",
+    "INC Ransom"
+   ],
+   "ulkeler": [
+    "BE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781"
+    },
+    {
+     "ad": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125"
+    }
+   ],
+   "bulundu": "2026-12-21T10:16:00Z"
+  },
+  {
+   "id": "guitar-center-veri-ihlali-4-4-milyon",
+   "baslik": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-21",
+   "ozet": "ABD'li müzik aleti perakendecisi Guitar Center, 27 Kasım'da tespit edilen güvenlik olayında ödeme kartı bilgileri dahil verileri açığa çıkan yaklaşık 4,4 milyon kişinin etkilenebileceğini bildirdi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Guitar Center"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+    },
+    {
+     "ad": "ClaimDepot",
+     "link": "https://www.claimdepot.com/data-breach/guitar-center-2026-12"
+    }
+   ],
+   "bulundu": "2026-12-21T10:16:00Z"
+  },
   {
    "id": "sahte-noel-davetiyeleri-screenconnect-uzaktan-erisim",
    "baslik": "Fake Christmas invitations used to install remote control software ScreenConnect",
@@ -4422,127 +4518,6 @@
     }
    ],
    "bulundu": "2026-12-14T12:22:00Z"
-  },
-  {
-   "id": "atlas-copco-siber-saldiri-uygulamalar-cevrim-disi",
-   "baslik": "Cyber security incident remediation actions have been activated",
-   "link": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
-   "kaynak": "Atlas Copco",
-   "tarih": "2026-12-14",
-   "ozet": "İsveçli sanayi grubu Atlas Copco, devam eden bir siber güvenlik olayı nedeniyle müdahale önlemlerini devreye aldığını ve internete açık bazı uygulamalarını çevrim dışı bıraktığını açıkladı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Atlas Copco",
-    "İsveç"
-   ],
-   "ulkeler": [
-    "SE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Atlas Copco",
-     "link": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
-    },
-    {
-     "ad": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-14/swedish-industrial-group-atlas-copco-hit-by-ongoing-cyberattack"
-    },
-    {
-     "ad": "The Next Web",
-     "link": "https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline"
-    }
-   ],
-   "bulundu": "2026-12-14T10:11:40Z"
-  },
-  {
-   "id": "nijerya-goc-idaresi-pasaport-verisi-sizintisi",
-   "baslik": "İngiliz prens, Macron ve Sam Altman dahil birçok kişinin kimlik bilgilerinin sızdırıldığı iddiası",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiliz-prens-macron-ve-sam-altman-dahil-bircok-kisinin-kimlik-bilgilerinin-sizdirildigi-iddiasi/4155438",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-11",
-   "ozet": "Bir hacker, Nijerya göç idaresinin veri tabanındaki zafiyetlerden yararlanarak Prens Harry, Macron ve Sam Altman gibi tanınmış kişilerin pasaport bilgilerini internette yayımladığını iddia etti.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Nijerya Göç İdaresi",
-    "Prens Harry",
-    "Emmanuel Macron",
-    "Sam Altman"
-   ],
-   "ulkeler": [
-    "NG",
-    "GB",
-    "FR",
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/ingiliz-prens-macron-ve-sam-altman-dahil-bircok-kisinin-kimlik-bilgilerinin-sizdirildigi-iddiasi/4155438"
-    },
-    {
-     "ad": "Al Jazeera",
-     "link": "https://aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
-    },
-    {
-     "ad": "The Philadelphia Inquirer",
-     "link": "https://www.inquirer.com/news/nation-world/nigeria-immigration-breach-20261211.html"
-    },
-    {
-     "ad": "Siber Bülten",
-     "link": "https://siberbulten.com/siber-saldirilar-2/milyonlarca-vize-basvurusu-sizdi-listede-unluler-de-var/"
-    }
-   ],
-   "bulundu": "2026-12-14T10:11:40Z"
-  },
-  {
-   "id": "ingiltere-enerji-sektoru-saldirisi-fsb-yaptirim",
-   "baslik": "UK 'almost certain' Russia behind energy cyberattack, Burnham says",
-   "link": "https://uk.news.yahoo.com/uk-almost-certain-russia-behind-070345036.html",
-   "kaynak": "Yahoo News UK",
-   "tarih": "2026-12-14",
-   "ozet": "İngiltere hükümeti, haziran ayında enerji sektörüne yönelik siber saldırıyı büyük olasılıkla Rusya Federal Güvenlik Servisinin (FSB) gerçekleştirdiğini açıkladı ve FSB'nin 16. Merkezine yaptırım uyguladı. Saldırının enerji arzını tehdit etmediği belirtildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "İngiltere hükümeti",
-    "FSB",
-    "FSB 16. Merkez",
-    "Rusya"
-   ],
-   "ulkeler": [
-    "GB",
-    "RU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Yahoo News UK",
-     "link": "https://uk.news.yahoo.com/uk-almost-certain-russia-behind-070345036.html"
-    },
-    {
-     "ad": "ANI",
-     "link": "https://www.aninews.in/news/world/us/almost-certain-uk-pm-burnham-accuses-russia-of-cyberattack-on-energy-sector20261214132511/"
-    },
-    {
-     "ad": "Clash Report",
-     "link": "https://clashreport.com/world/articles/uk-russia-fsb-energy-cyberattack-sanctions-ek8p7o9vch"
-    },
-    {
-     "ad": "Yeni Birlik",
-     "link": "https://www.gazetebirlik.com/teknoloji/ingiltere-enerji-sektorune-yonelik-siber-saldiridan-rusyayi-sorumlu-tuttu/1128502"
-    }
-   ],
-   "bulundu": "2026-12-14T08:26:00Z"
   }
  ]
 }
