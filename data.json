@@ -2,16 +2,16 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-22T15:23:00Z",
-  "sonDurum": "21 arama, 3 yeni, 5 birleştirildi"
+  "sonTarama": "2026-12-22T14:08:29Z",
+  "sonDurum": "24 arama, 4 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-22T15:21:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürerken farklı illerde peş peşe yürütülen operasyonlar, kişisel verilerin yasa dışı sorgu sistemleri aracılığıyla satıldığını ve banka hesaplarının dolandırıcılık gelirlerinin aktarılmasında yoğun biçimde kullanıldığını göstermektedir; fidye amaçlı saldırıların yerli şirketlerin müşteri verilerini hedef almaya devam etmesi ise kurumlar için hukuki yaptırım ve itibar kaybı riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırılar yüzlerce kurumu aynı anda hedef alabilmekte, posta hizmetleri gibi geniş kitlelere hizmet veren kuruluşlar ile hizmet sağlayıcılar üzerinden müşteri verilerine erişilmekte ve tanınmış şirketlerin internet siteleri dahi ziyaretçilerin cep telefonlarına zararlı yazılım bulaştırmak amacıyla kullanılabilmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve perakende sektörlerine yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim bilgilerinin yenilenerek kullanılmayan yetkilerin kaldırılması ve tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-22T14:12:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürmekte, kişisel verilerin yasa dışı yollarla satışı ve fidye amaçlı saldırılar yerli şirketler için hukuki yaptırım ve itibar kaybı riskini artırmakta, üretim ve bina otomasyonu gibi alanlarda kullanılan endüstriyel sistemlerin önemli bir kısmının zararlı yazılım tehdidiyle karşılaştığı görülmektedir. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırılar savunma, kamu, sağlık ve perakende sektörlerinde yüzlerce kurumu aynı anda hedef alabilmekte, hizmet sağlayıcılar üzerinden çok sayıda müşterinin verilerine erişilebilmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve perakende sektörlerine yönelik saldırıların yoğunlaşması olasıdır; orta vadede ise yapay zekâ ve kuantum bilişimdeki gelişmelerin mevcut şifreleme yöntemlerini zayıflatması beklenmektedir. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması ve hassas verileri koruyan şifreleme altyapısının yenilenmesine yönelik bir geçiş planının hazırlanması önerilmektedir.",
   "one": [
-   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
+   "turkiye-endustriyel-sistemler-zararli-yazilim-yuzde-31",
+   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti"
   ]
  },
  "haberler": [
@@ -96,6 +96,116 @@
     }
    ],
    "bulundu": "2026-12-22T15:18:00Z"
+  },
+  {
+   "id": "yodeck-bulut-ihlali-ekranlara-kripto-madenci",
+   "baslik": "Attackers breach Yodeck cloud, push malware to devices running customers' screens",
+   "link": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-22",
+   "ozet": "Dijital tabela platformu Yodeck'in bulut altyapısına 19 Aralık'ta sızan saldırganlar, müşteri ekranlarına kripto para madenciliği yapan kod gönderdi; müşterilerin iletişim ve adres bilgilerine erişildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Yodeck"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
+    }
+   ],
+   "bulundu": "2026-12-22T14:10:00Z"
+  },
+  {
+   "id": "yz-destekli-saldirgan-130-savunma-havacilik-kurulusu",
+   "baslik": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+   "link": "https://cybersecuritynews.com/defense-suppliers/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-22",
+   "ozet": "Hunt.io'ya göre yapay zekâ ajanlarından yararlanan bir saldırgan, ABD ve Avrupa'daki 130 savunma ve havacılık kuruluşunu hedef aldı; Avrupalı bir havacılık üreticisinin yazılım deposu sunucusunda yönetici erişimi elde etti.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Hunt.io",
+    "ARTEX",
+    "Hermes",
+    "JFrog Artifactory"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/defense-suppliers/"
+    }
+   ],
+   "bulundu": "2026-12-22T14:10:00Z"
+  },
+  {
+   "id": "turkiye-endustriyel-sistemler-zararli-yazilim-yuzde-31",
+   "baslik": "Türkiye'de endüstriyel sistemler siber tehdit altında",
+   "link": "https://sigortacigazetesi.com.tr/turkiye-de-endustriyel-sistemler-siber-tehdit-altinda/",
+   "kaynak": "Sigortacı Gazetesi",
+   "tarih": "2026-12-22",
+   "ozet": "Uzman verilerine göre Türkiye'de endüstriyel kontrol sistemlerinde kullanılan bilgisayarların yüzde 31,78'i son 12 ayda zararlı yazılım tehdidiyle karşılaştı; oran bina otomasyonunda yüzde 37'yi aştı.",
+   "onem": 4,
+   "tur": "rapor",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Türkiye"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Sigortacı Gazetesi",
+     "link": "https://sigortacigazetesi.com.tr/turkiye-de-endustriyel-sistemler-siber-tehdit-altinda/"
+    }
+   ],
+   "bulundu": "2026-12-22T14:10:00Z"
+  },
+  {
+   "id": "mia-yz-kuantum-kriptografik-egemenlik-turkiye",
+   "baslik": "Dijital 'kilitler' büyük risk altında! Ulusal egemenliğe 'kuantum' tehdit",
+   "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916",
+   "kaynak": "Milliyet",
+   "tarih": "2026-12-21",
+   "ozet": "Milli İstihbarat Akademisi analizi, yapay zekâ ve kuantum bilişimdeki gelişmelerin şifrelemeyi zayıflatarak ulusal egemenliği tehdit ettiği uyarısında bulunuyor ve ulusal kuantum sonrası geçiş programı öneriyor.",
+   "onem": 4,
+   "tur": "rapor",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Milli İstihbarat Akademisi",
+    "Türkiye"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Milliyet",
+     "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916"
+    }
+   ],
+   "bulundu": "2026-12-22T14:10:00Z"
   },
   {
    "id": "abd-shinyhunters-breachforums-iki-fransiz-suclama",
@@ -1060,7 +1170,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-21",
-   "ozet": "Belçika'da son haftalarda Federal Maliye İdaresi, sağlık sigortaları, Bpost, Carrefour ve Argenta Bankası dahil çok sayıda kurum ve şirket siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
+   "ozet": "Belçika'da Federal Maliye İdaresi, Bpost, Carrefour, Argenta Bankası ve 3.500'den fazla okula hizmet veren Signpost dahil çok sayıda kurum siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -1071,7 +1181,7 @@
     "Bpost",
     "Carrefour",
     "Argenta",
-    "INC Ransom"
+    "Signpost"
    ],
    "ulkeler": [
     "BE"
@@ -1084,6 +1194,10 @@
     {
      "ad": "Anadolu Agency",
      "link": "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125"
+    },
+    {
+     "ad": "Anadolu Ajansı (Signpost)",
+     "link": "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291"
     }
    ],
    "bulundu": "2026-12-21T10:16:00Z"
@@ -1779,7 +1893,7 @@
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldiri-nedeniyle-bazi-cevrim-ici-hizmetlerini-devre-disi-birakti/4164950",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-20",
-   "ozet": "Avustralya İçişleri Bakanlığı, bir siber saldırı nedeniyle bazı çevrim içi portallarını ve formlarını önlem amacıyla devre dışı bıraktı; son haftalarda ülkede 60'tan fazla kurum saldırıya uğradı.",
+   "ozet": "Avustralya İçişleri Bakanlığı bir siber saldırı nedeniyle bazı çevrim içi hizmetlerini kapattı; yetkililer, ülkede onlarca kurumu etkileyen saldırı dalgasının devlet aktörlerince değil yurt dışındaki suç örgütlerince yürütüldüğünü açıkladı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -1796,6 +1910,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldiri-nedeniyle-bazi-cevrim-ici-hizmetlerini-devre-disi-birakti/4164950"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
     }
    ],
    "bulundu": "2026-12-20T10:25:00Z"
@@ -4351,131 +4469,6 @@
     }
    ],
    "bulundu": "2026-12-16T14:12:00Z"
-  },
-  {
-   "id": "sap-netweaver-saml-acigi-istismar-girisimleri",
-   "baslik": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-16",
-   "ozet": "SAP NetWeaver'daki en yüksek önem derecesine sahip kimlik doğrulama açığının, sahte oturum yanıtlarıyla yönetici hesaplarını ele geçirmeye yönelik otomatik saldırı girişimlerinde hedef alındığı bildirildi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "SAP",
-    "Onapsis",
-    "CVE-2026-120017"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
-    }
-   ],
-   "bulundu": "2026-12-16T12:17:00Z"
-  },
-  {
-   "id": "kanada-vatandaslara-siber-kesinti-hazirlik-cagrisi",
-   "baslik": "Kanada'dan siber saldırılara karşı hazırlıklı olma çağrısı",
-   "link": "https://ensonhaber.com/kanadadan-siber-saldirilara-karsi-hazirlikli-olma-cagrisi-h1591660",
-   "kaynak": "Ensonhaber",
-   "tarih": "2026-12-16",
-   "ozet": "Kanada hükümeti, olası siber saldırı kaynaklı kesintilere karşı vatandaşlara güçlü parola, çok faktörlü doğrulama, bir miktar nakit ve önemli belgelerin basılı kopyalarını bulundurma çağrısı yaptı.",
-   "onem": 3,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Kanada hükümeti"
-   ],
-   "ulkeler": [
-    "CA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Ensonhaber",
-     "link": "https://ensonhaber.com/kanadadan-siber-saldirilara-karsi-hazirlikli-olma-cagrisi-h1591660"
-    },
-    {
-     "ad": "Türkgün",
-     "link": "https://www.turkgun.com/bilim-teknoloji/kanadadan-siber-saldiri-uyarisi-vatandaslara-hazirlikli-olun-cagrisi/426586"
-    }
-   ],
-   "bulundu": "2026-12-16T12:17:00Z"
-  },
-  {
-   "id": "etherscan-nemesiis-iis2bleed-sunucu-ihlali",
-   "baslik": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-14",
-   "ozet": "Ethereum blok zinciri gezgini Etherscan, NemesIIS ve IIS2Bleed açıklarının istismarıyla bazı sunucularının ele geçirildiğini açıkladı; anahtar ve kimlik bilgileri yenilenirken etkinin kapsamı araştırılıyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Etherscan",
-    "NemesIIS",
-    "IIS2Bleed",
-    "CVE-2026-142748"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
-    }
-   ],
-   "bulundu": "2026-12-16T12:17:00Z"
-  },
-  {
-   "id": "allstate-yz-destekli-siber-saldiri-hizmet-kesintisi",
-   "baslik": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-16",
-   "ozet": "ABD'li sigorta şirketi Allstate, kasım ortasından bu yana süren hizmet kesintilerinin yapay zekâ destekli siber saldırılardan kaynaklandığını açıkladı; MetLife ve Athene'in de olay bildirmesiyle sektörde bir saldırı dalgası dikkat çekiyor.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Allstate",
-    "MetLife",
-    "Athene",
-    "SEC"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-    },
-    {
-     "ad": "SEC (Form 8-K)",
-     "link": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
-    },
-    {
-     "ad": "SecurityWeek (sigorta sektörü)",
-     "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
-    }
-   ],
-   "bulundu": "2026-12-16T10:15:00Z"
   }
  ]
 }
