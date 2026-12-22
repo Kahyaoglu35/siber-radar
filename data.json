@@ -2,19 +2,133 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-22T08:12:00Z",
-  "sonDurum": "24 arama, 8 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-22T10:20:00Z",
+  "sonDurum": "22 arama, 4 yeni, 3 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-22T08:10:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürmekte, turizm ve sanayi gibi sektörlerde yerli şirketlerin müşteri verilerinin fidye amaçlı saldırılarla ele geçirilmesi ve çok sayıda ilde yürütülen dolandırıcılık operasyonları ise kişisel veri güvenliğinin kurumlar için hukuki ve itibar açısından önemli bir risk olmaya devam ettiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırıların onlarca ülkede yüzlerce kurumu aynı anda hedef alabildiği, hizmet sağlayıcılardan çalınan erişim bilgileriyle müşteri sistemlerine sızıldığı ve yazılım geliştiricilerin kullandığı yapay zekâ araçlarının zararlı yazılım yaymak amacıyla kötüye kullanıldığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve turizm sektörlerine yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim bilgilerinin yenilenerek kullanılmayan yetkilerin kaldırılması ve tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-22T10:18:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürerken, çok sayıda ilde yürütülen operasyonlar, veri ihlallerinden elde edilen kişisel verilerin yasa dışı sorgu sistemleri aracılığıyla satıldığını ve fidye amaçlı saldırıların yerli şirketlerin müşteri verilerini hedef almaya devam ettiğini göstermektedir; bu durum kurumlar için hukuki yaptırım ve itibar kaybı riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırılar yüzlerce kurumu aynı anda hedef alabilmekte, hizmet sağlayıcılardan çalınan erişim bilgileriyle müşteri sistemlerine sızılmakta ve tanınmış şirketlerin internet siteleri bile ziyaretçilerin cep telefonlarına zararlı yazılım bulaştırmak amacıyla kullanılabilmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve perakende sektörlerine yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim bilgilerinin yenilenerek kullanılmayan yetkilerin kaldırılması ve tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi önerilmektedir.",
   "one": [
+   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "15-ilde-siber-suc-operasyonu-196-tutuklama",
    "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
   ]
  },
  "haberler": [
+  {
+   "id": "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
+   "baslik": "İstanbul merkezli 12 ilde kişisel veri operasyonu: Sorgu paneli üzerinden satış yapan 20 şüpheli yakalandı",
+   "link": "https://www.nefes.com.tr/istanbul-merkezli-12-ilde-kisisel-veri-operasyonu-sorgu-paneli-uzerinden-satis-yapan-20-supheli-yakalandi-172769",
+   "kaynak": "Nefes",
+   "tarih": "2026-12-22",
+   "ozet": "İstanbul Emniyeti siber suç birimi, yasa dışı sorgu panelleri üzerinden elde edilen kişisel verileri ücret karşılığında satan şebekeye 12 ilde eş zamanlı operasyon düzenledi; 20 şüpheli gözaltına alındı.",
+   "onem": 5,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "İstanbul Emniyet Müdürlüğü",
+    "İstanbul Anadolu Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Nefes",
+     "link": "https://www.nefes.com.tr/istanbul-merkezli-12-ilde-kisisel-veri-operasyonu-sorgu-paneli-uzerinden-satis-yapan-20-supheli-yakalandi-172769"
+    },
+    {
+     "ad": "Yeni Birlik",
+     "link": "https://www.gazetebirlik.com/gundem/sorgu-paneli-sorusturmasinda-12-ilde-20-gozalti/1130591"
+    },
+    {
+     "ad": "Yorumla",
+     "link": "https://www.yorumla.net/gundem/discord-daki-kisisel-veri-paneli-sorusturmasinda-12-ilde-20-gozalti/144887"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "abd-shinyhunters-breachforums-iki-fransiz-suclama",
+   "baslik": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-22",
+   "ozet": "ABD makamları, BreachForums forumunu kurup yönettiği iddia edilen ShinyHunters üyesi iki Fransız vatandaşını suçladı; şüphelilerden birinin en az 30 kurumdan 30 milyon dolardan fazla fidye istediği belirtildi.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ShinyHunters",
+    "BreachForums",
+    "ABD Adalet Bakanlığı"
+   ],
+   "ulkeler": [
+    "US",
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi yazılımındaki sıfır gün açığını istismar ederek sistemlerde gizli yönetici hesapları oluşturduğu tespit edildi.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "ikea-degerlendirme-is-ortagi-ihlali-musteri-verileri",
+   "baslik": "IKEA Data Breach Exposes Customers' Names and Emails in Hack of Review Partner",
+   "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "IKEA müşterilerine ait ad ve e-posta bilgilerinin, şirketin ürün değerlendirme iş ortağına yönelik bir siber saldırıda açığa çıktığı bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "IKEA"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ikea-customer-data-breach/"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
   {
    "id": "hindistan-fidye-yazilimi-245-kurban-cyble-raporu",
    "baslik": "Ransomware Attacks in India Surge to 245 Victims in 2026, Overtaking Australia",
@@ -269,6 +383,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/iphone-zero-day/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
@@ -425,6 +543,10 @@
     {
      "ad": "The Hacker News (Storm-3429)",
      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
@@ -804,7 +926,7 @@
    "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
    "kaynak": "Security Affairs",
    "tarih": "2026-12-21",
-   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kiti, 27 Kasım ile 19 Aralık arasında Lavazza'nın 30 ülke sitesiyle en az 10 başka şirketin sitesine yerleştirilerek iOS 26 öncesi cihazları hedef aldı.",
+   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kitleri, Lavazza ile en az 10 şirketin sitelerine yerleştirilerek eski iOS sürümlü cihazlarda kripto para çalmak ve sosyal medya hesaplarını ele geçirmek için kullanıldı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -826,6 +948,10 @@
     {
      "ad": "Security Affairs",
      "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/"
     }
    ],
    "bulundu": "2026-12-21T10:16:00Z"
@@ -4327,127 +4453,6 @@
     {
      "ad": "Help Net Security",
      "link": "https://helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
-  },
-  {
-   "id": "trezor-kargo-ortagi-ihlali-114-bin-musteri",
-   "baslik": "Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers",
-   "link": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-15",
-   "ozet": "Donanım cüzdanı üreticisi Trezor, kargo ortağı Skladon'daki ihlalde 114.133 müşterinin ad, adres, telefon ve sipariş bilgilerinin açığa çıktığını, cüzdan yedekleri ve PIN kodlarının etkilenmediğini açıkladı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Trezor",
-    "Skladon"
-   ],
-   "ulkeler": [
-    "CZ"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/trezor-shipping-data-breach/"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
-  },
-  {
-   "id": "cisa-kev-vmware-vcenter-onlyoffice-aktif-istismar",
-   "baslik": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
-   "tarih": "2026-12-15",
-   "ozet": "CISA, VMware vCenter Server'daki kimlik doğrulama atlatma açığı ile ONLYOFFICE Workspace'teki kod çalıştırma açığını kataloğuna ekledi; vCenter açığının yapay zekâ destekli saldırılarda ve fidye yazılımı çetelerince istismar edildiği bildirildi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "CISA",
-    "VMware",
-    "ONLYOFFICE",
-    "CVE-2026-123903",
-    "CVE-2026-142119"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
-  },
-  {
-   "id": "krebs-yz-saldiri-araclari-teknik-borc",
-   "baslik": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "kaynak": "KrebsOnSecurity",
-   "tarih": "2026-12-15",
-   "ozet": "KrebsOnSecurity'ye göre ARTEX gibi yapay zekâ destekli saldırı araçları, yeni açıklar yerine eski yapılandırma hatalarını ve açıkta kalan kimlik bilgilerini zincirleyerek küçük grupların büyük ölçekli saldırılar düzenlemesini sağlıyor.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ARTEX",
-    "KrebsOnSecurity"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "KrebsOnSecurity",
-     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
-  },
-  {
-   "id": "sivas-11-ilde-siber-dolandiricilik-49-gozalti",
-   "baslik": "Sivas Merkezli 11 İlde Siber Dolandırıcılık Operasyonu: 49 Gözaltı",
-   "link": "https://www.nethaber.com.tr/haber/sivas-merkezli-11-ilde-siber-dolandiricilik-operasyonu-49-gozalti-1067387",
-   "kaynak": "Net Haber",
-   "tarih": "2026-12-11",
-   "ozet": "Sivas merkezli 11 ilde düzenlenen operasyonda, sosyal medyada sahte yatırım reklamlarıyla vatandaşları dolandırıp kazancı kripto para borsaları üzerinden akladığı belirlenen 49 şüpheli gözaltına alındı.",
-   "onem": 4,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Sivas"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Net Haber",
-     "link": "https://www.nethaber.com.tr/haber/sivas-merkezli-11-ilde-siber-dolandiricilik-operasyonu-49-gozalti-1067387"
     }
    ],
    "bulundu": "2026-12-16T08:07:00Z"
