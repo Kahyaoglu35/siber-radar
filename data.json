@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-22T10:20:00Z",
-  "sonDurum": "22 arama, 4 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-22T15:23:00Z",
+  "sonDurum": "21 arama, 3 yeni, 5 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-22T10:18:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürerken, çok sayıda ilde yürütülen operasyonlar, veri ihlallerinden elde edilen kişisel verilerin yasa dışı sorgu sistemleri aracılığıyla satıldığını ve fidye amaçlı saldırıların yerli şirketlerin müşteri verilerini hedef almaya devam ettiğini göstermektedir; bu durum kurumlar için hukuki yaptırım ve itibar kaybı riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırılar yüzlerce kurumu aynı anda hedef alabilmekte, hizmet sağlayıcılardan çalınan erişim bilgileriyle müşteri sistemlerine sızılmakta ve tanınmış şirketlerin internet siteleri bile ziyaretçilerin cep telefonlarına zararlı yazılım bulaştırmak amacıyla kullanılabilmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve perakende sektörlerine yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim bilgilerinin yenilenerek kullanılmayan yetkilerin kaldırılması ve tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-22T15:21:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürerken farklı illerde peş peşe yürütülen operasyonlar, kişisel verilerin yasa dışı sorgu sistemleri aracılığıyla satıldığını ve banka hesaplarının dolandırıcılık gelirlerinin aktarılmasında yoğun biçimde kullanıldığını göstermektedir; fidye amaçlı saldırıların yerli şirketlerin müşteri verilerini hedef almaya devam etmesi ise kurumlar için hukuki yaptırım ve itibar kaybı riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırılar yüzlerce kurumu aynı anda hedef alabilmekte, posta hizmetleri gibi geniş kitlelere hizmet veren kuruluşlar ile hizmet sağlayıcılar üzerinden müşteri verilerine erişilmekte ve tanınmış şirketlerin internet siteleri dahi ziyaretçilerin cep telefonlarına zararlı yazılım bulaştırmak amacıyla kullanılabilmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve perakende sektörlerine yönelik saldırıların yoğunlaşması olasıdır. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim bilgilerinin yenilenerek kullanılmayan yetkilerin kaldırılması ve tatil dönemi için nöbetçi müdahale ekibi ile acil durum iletişim planının belirlenmesi önerilmektedir.",
   "one": [
    "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
    "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
@@ -15,6 +15,125 @@
   ]
  },
  "haberler": [
+  {
+   "id": "kirikkale-siber-suc-operasyonu-9-tutuklama",
+   "baslik": "598 milyon 495 bin 961 TL'lik işlem hacmi... Kırıkkale'de 'siber suç' operasyonu: 9 tutuklama",
+   "link": "https://cumhuriyet.com.tr/turkiye/598-milyon-495-bin-961-tl-lik-islem-hacmi-kirikkale-de-siber-suc-operasyonu-9-tutuklama-2567122",
+   "kaynak": "Cumhuriyet",
+   "tarih": "2026-12-22",
+   "ozet": "Kırıkkale'de jandarmanın düzenlediği siber suç operasyonunda gözaltına alınan 11 şüpheliden 9'u tutuklandı; şüphelilerin banka hesaplarında yaklaşık 598 milyon liralık işlem hacmi tespit edildi.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Kırıkkale İl Jandarma Komutanlığı",
+    "Kırıkkale Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://cumhuriyet.com.tr/turkiye/598-milyon-495-bin-961-tl-lik-islem-hacmi-kirikkale-de-siber-suc-operasyonu-9-tutuklama-2567122"
+    }
+   ],
+   "bulundu": "2026-12-22T15:18:00Z"
+  },
+  {
+   "id": "usps-the-cabal-siber-saldiri-postalone-iddiasi",
+   "baslik": "USPS is investigating a cyberattack after hackers claimed to have stolen internal databases",
+   "link": "https://cybersecuritynews.com/usps-cyberattack-data-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-22",
+   "ozet": "ABD Posta Servisi, The Cabal adlı grubun iş postası sistemine ait veritabanlarını çaldığını iddia etmesinin ardından siber saldırıya ilişkin soruşturma başlattı; veri sızıntısı henüz doğrulanmadı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "USPS",
+    "The Cabal",
+    "PostalOne"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/usps-cyberattack-data-breach/"
+    }
+   ],
+   "bulundu": "2026-12-22T15:18:00Z"
+  },
+  {
+   "id": "fransa-siber-saldiri-on-binlerce-gazeteci-verisi",
+   "baslik": "Fransa'da siber saldırı nedeniyle on binlerce gazetecinin verileri sızdırıldı",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-22",
+   "ozet": "Fransa'da düzenlenen bir siber saldırı sonucunda on binlerce gazeteciye ait kişisel verilerin sızdırıldığı bildirildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Fransa"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999"
+    }
+   ],
+   "bulundu": "2026-12-22T15:18:00Z"
+  },
+  {
+   "id": "abd-shinyhunters-breachforums-iki-fransiz-suclama",
+   "baslik": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-22",
+   "ozet": "ABD makamları, BreachForums forumunu kurup yönettiği iddia edilen ShinyHunters üyesi iki Fransız vatandaşını suçladı; şüphelilerden birinin en az 30 kurumdan 30 milyon dolardan fazla fidye istediği belirtildi.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ShinyHunters",
+    "BreachForums",
+    "ABD Adalet Bakanlığı"
+   ],
+   "ulkeler": [
+    "US",
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
+    },
+    {
+     "ad": "Krebs on Security",
+     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
   {
    "id": "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
    "baslik": "İstanbul merkezli 12 ilde kişisel veri operasyonu: Sorgu paneli üzerinden satış yapan 20 şüpheli yakalandı",
@@ -52,30 +171,25 @@
    "bulundu": "2026-12-22T10:15:00Z"
   },
   {
-   "id": "abd-shinyhunters-breachforums-iki-fransiz-suclama",
-   "baslik": "US charges ShinyHunters members of operating BreachForums hacker forum",
-   "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-22",
-   "ozet": "ABD makamları, BreachForums forumunu kurup yönettiği iddia edilen ShinyHunters üyesi iki Fransız vatandaşını suçladı; şüphelilerden birinin en az 30 kurumdan 30 milyon dolardan fazla fidye istediği belirtildi.",
-   "onem": 3,
-   "tur": "operasyon",
+   "id": "ikea-degerlendirme-is-ortagi-ihlali-musteri-verileri",
+   "baslik": "IKEA Data Breach Exposes Customers' Names and Emails in Hack of Review Partner",
+   "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "IKEA müşterilerine ait ad ve e-posta bilgilerinin, şirketin ürün değerlendirme iş ortağına yönelik bir siber saldırıda açığa çıktığı bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "ShinyHunters",
-    "BreachForums",
-    "ABD Adalet Bakanlığı"
+    "IKEA"
    ],
-   "ulkeler": [
-    "US",
-    "FR"
-   ],
+   "ulkeler": [],
    "kaynaklar": [
     {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ikea-customer-data-breach/"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -101,30 +215,6 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
-   "id": "ikea-degerlendirme-is-ortagi-ihlali-musteri-verileri",
-   "baslik": "IKEA Data Breach Exposes Customers' Names and Emails in Hack of Review Partner",
-   "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "IKEA müşterilerine ait ad ve e-posta bilgilerinin, şirketin ürün değerlendirme iş ortağına yönelik bir siber saldırıda açığa çıktığı bildirildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "IKEA"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ikea-customer-data-breach/"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -784,6 +874,10 @@
     {
      "ad": "CTV News",
      "link": "https://ctvnews.ca/sci-tech/article/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
@@ -952,6 +1046,10 @@
     {
      "ad": "Help Net Security",
      "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/"
+    },
+    {
+     "ad": "VirusTotal Blog",
+     "link": "https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html"
     }
    ],
    "bulundu": "2026-12-21T10:16:00Z"
@@ -3148,6 +3246,10 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+     "ad": "Techaeris",
+     "link": "https://techaeris.com/2026/12/21/booking-com-data-breach/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -4374,88 +4476,6 @@
     }
    ],
    "bulundu": "2026-12-16T10:15:00Z"
-  },
-  {
-   "id": "metlife-grup-yan-haklari-portallari-ihlali",
-   "baslik": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-16",
-   "ozet": "ABD'li sigorta şirketi MetLife, grup yan hakları portallarını etkileyen bir güvenlik olayını ABD Menkul Kıymetler ve Borsa Komisyonuna bildirdi; bazı sistemler bir günden kısa süre çevrim dışı kaldı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "MetLife"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdli-sigorta-sirketi-metlife-veri-ihlali-yasadigini-duyurdu/4160422"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
-  },
-  {
-   "id": "oracle24shell-oracle-veritabani-kritik-acik",
-   "baslik": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "Oracle Database'in XML DB bileşeninde 2002'den bu yana bulunan ve oturum açmadan komut çalıştırmaya imkân veren kritik açık, aralık güncellemesiyle kapatıldı; henüz istismar edildiği bilinmiyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Oracle",
-    "Oracle24Shell",
-    "CVE-2026-127507"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
-  },
-  {
-   "id": "hack-the-box-github-saldiri-araclari-yarisi-yz",
-   "baslik": "Half of GitHub's popular new hacking tools are built to use or break AI",
-   "link": "https://helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-15",
-   "ozet": "Hack The Box raporuna göre GitHub'da 2026'da yayımlanan yeni saldırı amaçlı güvenlik projelerinin yarısı yapay zekâyı kullanıyor ya da hedef alıyor; tedarik zinciri saldırıları en çok incelenen teknik oldu.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Hack The Box",
-    "GitHub"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report"
-    }
-   ],
-   "bulundu": "2026-12-16T08:07:00Z"
   }
  ]
 }
