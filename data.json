@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-23T10:22:00Z",
-  "sonDurum": "23 arama, 4 yeni, 5 birleştirildi"
+  "sonTarama": "2026-12-23T12:20:00Z",
+  "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-23T10:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı yollarla satışına ve dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken İstanbul'da yurt dışı merkezli bir yazılım üzerinden kamuya açık reklam ekranlarının ele geçirilmesi, turizm ve tekstil sektörlerindeki veri ihlalleri ve kamu ile savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet sürekliliği riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar, bulut hizmeti sağlayıcıları, iş ortakları ve bizzat güvenlik ürünlerindeki açıklar üzerinden aynı anda çok sayıda kurumu etkileyebilmekte; tedarikçi kaynaklı büyük ölçekli veri ihlalleri bu eğilimi doğrulamaktadır. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara ve dışarıdan yönetilen sistemlere tanınan erişim yetkilerinin gözden geçirilmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-23T12:18:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken kamuya açık reklam ekranlarının ele geçirilmesi, turizm sektöründeki veri ihlalleri ve kamu ile savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar; bulut hizmeti sağlayıcıları, iş ortakları ve yazılım geliştirme altyapıları üzerinden aynı anda çok sayıda kurumu etkileyebilmekte, daha önce ele geçirilmiş ancak tamamen iptal edilmemiş erişim bilgileri saldırganlara yeniden giriş imkânı sağlamaktadır. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi, ele geçirilmiş olabilecek parola ve erişim anahtarlarının yenilenmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
   "one": [
    "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
    "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
@@ -15,6 +15,56 @@
   ]
  },
  "haberler": [
+  {
+   "id": "scylladb-silinmis-jenkins-kimlik-bilgileriyle-yeniden-erisim",
+   "baslik": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "ScyllaDB'ye yönelik ihlalde saldırganın, şirketin Jenkins sunucusundan daha önce sildiği çalınmış kimlik bilgilerini kullanarak sistemlere yeniden eriştiği bildirildi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ScyllaDB",
+    "Jenkins"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    }
+   ],
+   "bulundu": "2026-12-23T12:16:00Z"
+  },
+  {
+   "id": "aa-2026-yz-ile-hizlanan-siber-saldirilar-degerlendirmesi",
+   "baslik": "Yapay zekayla hız kazanan siber saldırılar 2026'da eğitimden istihbarata birçok alanı hedef aldı",
+   "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi/4168176",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "Anadolu Ajansı'nın yıl sonu değerlendirmesine göre yapay zekâ ile hız kazanan siber saldırılar, 2026 yılında eğitimden istihbarata kadar pek çok alanı hedef aldı.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anadolu Ajansı"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi/4168176"
+    }
+   ],
+   "bulundu": "2026-12-23T12:16:00Z"
+  },
   {
    "id": "dicker-data-microsoft-bulut-is-ortagi-ihlali",
    "baslik": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -1580,7 +1630,7 @@
    "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
    "kaynak": "Security Affairs",
    "tarih": "2026-12-21",
-   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kitleri, Lavazza ile en az 10 şirketin sitelerine yerleştirilerek eski iOS sürümlü cihazlarda kripto para çalmak ve sosyal medya hesaplarını ele geçirmek için kullanıldı.",
+   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kitleri, Lavazza ile çok sayıda şirket ve haber sitesine yerleştirilerek eski iOS sürümlü cihazlardan parola, mesaj ve kripto cüzdan verisi çalmak için kullanıldı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -1610,6 +1660,10 @@
     {
      "ad": "VirusTotal Blog",
      "link": "https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
     }
    ],
    "bulundu": "2026-12-21T10:16:00Z"
@@ -4396,75 +4450,6 @@
     }
    ],
    "bulundu": "2026-12-17T08:06:30Z"
-  },
-  {
-   "id": "abd-adalet-bakanligi-acil-iletisim-sistemi-nemesiis-ihlali",
-   "baslik": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-16",
-   "ozet": "ABD Adalet Bakanlığı, kullanımdan kaldırılmakta olan acil iletişim sistemine NemesIIS açığı üzerinden siber saldırı düzenlendiğini doğruladı; kolluk personeline ait verilerin çalınmış olabileceği bildirildi.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ABD Adalet Bakanlığı",
-    "NemesIIS",
-    "ARTEX",
-    "Gambit Security"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "almanya-keenadu-android-arka-kapi-uyari",
-   "baslik": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "Almanya'daki yetkililer, Keenadu arka kapısı bulaşmış Android cihazlara zararlı yazılımın kendi altyapısını kullanarak güvenlik uyarısı gönderdi ve kullanıcıları önlem almaya çağırdı.",
-   "onem": 2,
-   "tur": "operasyon",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Keenadu",
-    "Android"
-   ],
-   "ulkeler": [
-    "DE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
   }
  ]
 }
