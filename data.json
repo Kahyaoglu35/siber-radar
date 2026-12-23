@@ -2,19 +2,281 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-22T14:08:29Z",
-  "sonDurum": "24 arama, 4 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-23T06:19:00Z",
+  "sonDurum": "22 arama, 9 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-22T14:12:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan yabancı kaynaklı siber casusluk faaliyetleri sürmekte, kişisel verilerin yasa dışı yollarla satışı ve fidye amaçlı saldırılar yerli şirketler için hukuki yaptırım ve itibar kaybı riskini artırmakta, üretim ve bina otomasyonu gibi alanlarda kullanılan endüstriyel sistemlerin önemli bir kısmının zararlı yazılım tehdidiyle karşılaştığı görülmektedir. Küresel ölçekte yapay zekâ desteğiyle otomatikleştirilen saldırılar savunma, kamu, sağlık ve perakende sektörlerinde yüzlerce kurumu aynı anda hedef alabilmekte, hizmet sağlayıcılar üzerinden çok sayıda müşterinin verilerine erişilebilmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kritik altyapı, finans ve perakende sektörlerine yönelik saldırıların yoğunlaşması olasıdır; orta vadede ise yapay zekâ ve kuantum bilişimdeki gelişmelerin mevcut şifreleme yöntemlerini zayıflatması beklenmektedir. Bu çerçevede internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması, hizmet sağlayıcılarla paylaşılan erişim yetkilerinin gözden geçirilerek kullanılmayanların kaldırılması ve hassas verileri koruyan şifreleme altyapısının yenilenmesine yönelik bir geçiş planının hazırlanması önerilmektedir.",
+  "guncellendi": "2026-12-23T06:18:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı sorgu panelleri aracılığıyla satışına ve dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürmekte, turizm ve tekstil gibi sektörlerde yaşanan veri ihlalleri ve fidye talepleri ile kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve bilgi güvenliği riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar, yazılım ve bulut hizmeti sağlayıcılarında saklanan erişim bilgilerinin ele geçirilmesi yoluyla aynı anda çok sayıda müşteri kurumu etkileyebilmekte; yeni yapay zekâ modellerinin saldırı yeteneklerinin güçlenmesi bu eğilimi desteklemektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin ve bağlantı anahtarlarının gözden geçirilerek gereksiz olanların kaldırılması, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
   "one": [
-   "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "turkiye-endustriyel-sistemler-zararli-yazilim-yuzde-31",
-   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti"
+   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
+   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye",
+   "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk"
   ]
  },
  "haberler": [
+  {
+   "id": "w3c-nu-html-checker-acigi-ihlal-parola-ozetleri",
+   "baslik": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-22",
+   "ozet": "Bir saldırgan, açık kaynaklı Nu HTML Checker aracındaki kritik bir açığı kullanarak W3C ağına sızdı, parola özetlerini kopyaladı ve 32 saat boyunca iç sistemlerde dolaştı; tüm hesap parolaları sıfırlandı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "W3C",
+    "Nu HTML Checker"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "demon-cookies-oltalama-kiti-microsoft-365-mfa-atlatma",
+   "baslik": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-22",
+   "ozet": "ZeroBEC'in tespit ettiği yeni Demon Cookies oltalama kiti, çok faktörlü doğrulamayı aşarak Microsoft 365 hesaplarını ele geçiriyor; kampanyada Adobe Sign görünümlü tuzaklar kullanıldı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Demon Cookies",
+    "ZeroBEC",
+    "Microsoft 365"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "pymilvus-pypi-surumu-kimlik-bilgisi-hirsizi",
+   "baslik": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-22",
+   "ozet": "Milvus vektör veritabanının PyPI paketi PyMilvus'un 3.0.6 sürümüne bulut ve yapay zekâ geliştiricilerinin kimlik bilgilerini çalan kod yerleştirildi; sürüm yaklaşık 30 dakika sonra kaldırıldı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "PyMilvus",
+    "Milvus",
+    "PyPI"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "anthropic-openai-yeni-modeller-saldiri-siber-yetenekleri",
+   "baslik": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-22",
+   "ozet": "Anthropic ve OpenAI, saldırı amaçlı siber yetenekleri güçlenen yeni yapay zekâ modellerini kullanıma sundu; Anthropic, istismar engelleyici korumaları sürdürdüğünü ve savunma erişiminde hatalı engellemeleri azalttığını belirtti.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "openwrt-uhttpd-13-yillik-kritik-acik-kok-yetkisi",
+   "baslik": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-22",
+   "ozet": "OpenWrt, 2013'ten bu yana dağıtılan uhttpd web arayüzünde, kimlik doğrulaması olmadan yönlendiricilerde kök yetkisiyle komut çalıştırmaya imkân veren 9,8 puanlık kritik açığı 25.12.7 sürümüyle kapattı.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "OpenWrt",
+    "uhttpd"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "clickdimensions-platform-cevrim-disi-18-musteri-ortami",
+   "baslik": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-22",
+   "ozet": "Pazarlama platformu ClickDimensions, saldırganların 18 müşteri ortamında uygulama gizli anahtarlarını yetkisiz kullanması üzerine hizmetini çevrim dışı bıraktı ve müşterilerden bu anahtarları kaldırmalarını istedi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ClickDimensions",
+    "Microsoft"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "coinbase-tedarikci-ihlali-kimlik-dogrulama-verileri",
+   "baslik": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "Kripto para borsası Coinbase, bir tedarikçisinde yaşanan veri ihlali nedeniyle müşteri tanıma süreçlerinde toplanan kimlik doğrulama bilgilerinin açığa çıktığını duyurdu.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Coinbase"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "yazio-26-5-milyon-kullanici-veri-ihlali",
+   "baslik": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "Beslenme ve kalori takip uygulaması Yazio'da yaşanan veri ihlalinde 26,5 milyon kullanıcının kişisel verilerinin açığa çıktığı bildirildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Yazio"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "cisa-kev-iki-yeni-acik-22-aralik",
+   "baslik": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
+   "tarih": "2026-12-22",
+   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), aktif olarak istismar edildiğine dair kanıt bulunan iki yeni güvenlik açığını bilinen istismar edilen açıklar kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CISA"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "bulundu": "2026-12-23T06:18:00Z"
+  },
+  {
+   "id": "fransa-siber-saldiri-on-binlerce-gazeteci-verisi",
+   "baslik": "Fransa'da siber saldırı nedeniyle on binlerce gazetecinin verileri sızdırıldı",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-22",
+   "ozet": "Fransa'da düzenlenen bir siber saldırı sonucunda on binlerce gazeteciye ait kişisel verilerin sızdırıldığı bildirildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Fransa"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999"
+    }
+   ],
+   "bulundu": "2026-12-22T15:18:00Z"
+  },
   {
    "id": "kirikkale-siber-suc-operasyonu-9-tutuklama",
    "baslik": "598 milyon 495 bin 961 TL'lik işlem hacmi... Kırıkkale'de 'siber suç' operasyonu: 9 tutuklama",
@@ -72,30 +334,60 @@
    "bulundu": "2026-12-22T15:18:00Z"
   },
   {
-   "id": "fransa-siber-saldiri-on-binlerce-gazeteci-verisi",
-   "baslik": "Fransa'da siber saldırı nedeniyle on binlerce gazetecinin verileri sızdırıldı",
-   "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-22",
-   "ozet": "Fransa'da düzenlenen bir siber saldırı sonucunda on binlerce gazeteciye ait kişisel verilerin sızdırıldığı bildirildi.",
-   "onem": 3,
-   "tur": "sizinti",
+   "id": "mia-yz-kuantum-kriptografik-egemenlik-turkiye",
+   "baslik": "Dijital 'kilitler' büyük risk altında! Ulusal egemenliğe 'kuantum' tehdit",
+   "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916",
+   "kaynak": "Milliyet",
+   "tarih": "2026-12-21",
+   "ozet": "Milli İstihbarat Akademisi analizi, yapay zekâ ve kuantum bilişimdeki gelişmelerin şifrelemeyi zayıflatarak ulusal egemenliği tehdit ettiği uyarısında bulunuyor ve ulusal kuantum sonrası geçiş programı öneriyor.",
+   "onem": 4,
+   "tur": "rapor",
    "gruplar": [
-    "siber"
+    "turkiye",
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "Fransa"
+    "Milli İstihbarat Akademisi",
+    "Türkiye"
    ],
    "ulkeler": [
-    "FR"
+    "TR"
    ],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999"
+     "ad": "Milliyet",
+     "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916"
     }
    ],
-   "bulundu": "2026-12-22T15:18:00Z"
+   "bulundu": "2026-12-22T14:10:00Z"
+  },
+  {
+   "id": "turkiye-endustriyel-sistemler-zararli-yazilim-yuzde-31",
+   "baslik": "Türkiye'de endüstriyel sistemler siber tehdit altında",
+   "link": "https://sigortacigazetesi.com.tr/turkiye-de-endustriyel-sistemler-siber-tehdit-altinda/",
+   "kaynak": "Sigortacı Gazetesi",
+   "tarih": "2026-12-22",
+   "ozet": "Uzman verilerine göre Türkiye'de endüstriyel kontrol sistemlerinde kullanılan bilgisayarların yüzde 31,78'i son 12 ayda zararlı yazılım tehdidiyle karşılaştı; oran bina otomasyonunda yüzde 37'yi aştı.",
+   "onem": 4,
+   "tur": "rapor",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Türkiye"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Sigortacı Gazetesi",
+     "link": "https://sigortacigazetesi.com.tr/turkiye-de-endustriyel-sistemler-siber-tehdit-altinda/"
+    }
+   ],
+   "bulundu": "2026-12-22T14:10:00Z"
   },
   {
    "id": "yodeck-bulut-ihlali-ekranlara-kripto-madenci",
@@ -152,62 +444,6 @@
    "bulundu": "2026-12-22T14:10:00Z"
   },
   {
-   "id": "turkiye-endustriyel-sistemler-zararli-yazilim-yuzde-31",
-   "baslik": "Türkiye'de endüstriyel sistemler siber tehdit altında",
-   "link": "https://sigortacigazetesi.com.tr/turkiye-de-endustriyel-sistemler-siber-tehdit-altinda/",
-   "kaynak": "Sigortacı Gazetesi",
-   "tarih": "2026-12-22",
-   "ozet": "Uzman verilerine göre Türkiye'de endüstriyel kontrol sistemlerinde kullanılan bilgisayarların yüzde 31,78'i son 12 ayda zararlı yazılım tehdidiyle karşılaştı; oran bina otomasyonunda yüzde 37'yi aştı.",
-   "onem": 4,
-   "tur": "rapor",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Türkiye"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Sigortacı Gazetesi",
-     "link": "https://sigortacigazetesi.com.tr/turkiye-de-endustriyel-sistemler-siber-tehdit-altinda/"
-    }
-   ],
-   "bulundu": "2026-12-22T14:10:00Z"
-  },
-  {
-   "id": "mia-yz-kuantum-kriptografik-egemenlik-turkiye",
-   "baslik": "Dijital 'kilitler' büyük risk altında! Ulusal egemenliğe 'kuantum' tehdit",
-   "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916",
-   "kaynak": "Milliyet",
-   "tarih": "2026-12-21",
-   "ozet": "Milli İstihbarat Akademisi analizi, yapay zekâ ve kuantum bilişimdeki gelişmelerin şifrelemeyi zayıflatarak ulusal egemenliği tehdit ettiği uyarısında bulunuyor ve ulusal kuantum sonrası geçiş programı öneriyor.",
-   "onem": 4,
-   "tur": "rapor",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Milli İstihbarat Akademisi",
-    "Türkiye"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Milliyet",
-     "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916"
-    }
-   ],
-   "bulundu": "2026-12-22T14:10:00Z"
-  },
-  {
    "id": "abd-shinyhunters-breachforums-iki-fransiz-suclama",
    "baslik": "US charges ShinyHunters members of operating BreachForums hacker forum",
    "link": "https://bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation",
@@ -245,6 +481,30 @@
    "bulundu": "2026-12-22T10:15:00Z"
   },
   {
+   "id": "ikea-degerlendirme-is-ortagi-ihlali-musteri-verileri",
+   "baslik": "IKEA Data Breach Exposes Customers' Names and Emails in Hack of Review Partner",
+   "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "IKEA müşterilerine ait ad ve e-posta bilgilerinin, şirketin ürün değerlendirme iş ortağına yönelik bir siber saldırıda açığa çıktığı bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "IKEA"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ikea-customer-data-breach/"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
    "id": "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
    "baslik": "İstanbul merkezli 12 ilde kişisel veri operasyonu: Sorgu paneli üzerinden satış yapan 20 şüpheli yakalandı",
    "link": "https://www.nefes.com.tr/istanbul-merkezli-12-ilde-kisisel-veri-operasyonu-sorgu-paneli-uzerinden-satis-yapan-20-supheli-yakalandi-172769",
@@ -276,30 +536,10 @@
     {
      "ad": "Yorumla",
      "link": "https://www.yorumla.net/gundem/discord-daki-kisisel-veri-paneli-sorusturmasinda-12-ilde-20-gozalti/144887"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
-   "id": "ikea-degerlendirme-is-ortagi-ihlali-musteri-verileri",
-   "baslik": "IKEA Data Breach Exposes Customers' Names and Emails in Hack of Review Partner",
-   "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "IKEA müşterilerine ait ad ve e-posta bilgilerinin, şirketin ürün değerlendirme iş ortağına yönelik bir siber saldırıda açığa çıktığı bildirildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "IKEA"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
+    },
     {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ikea-customer-data-breach/"
+     "ad": "Hürriyet",
+     "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -328,6 +568,92 @@
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "bloom-yz-ajanlari-sahipsiz-paket-fortune-500",
+   "baslik": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-17",
+   "ozet": "Bloom Security'nin deneyinde, yapay zekâ ajan becerilerinin başvurduğu sahipsiz paket adlarına yüklenen zararsız paketler, aralarında Fortune 500 şirketlerinin de bulunduğu kurumlarca 48 saatte 200 binden fazla kez indirildi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Bloom Security",
+    "skills.sh",
+    "LobeHub"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    }
+   ],
+   "bulundu": "2026-12-22T08:07:00Z"
+  },
+  {
+   "id": "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye",
+   "baslik": "Corendon otellerinde veri ihlali: 70 bin kişi etkilendi, saldırganlar fidye istedi",
+   "link": "https://www.sondakika.com/tuketici-haklari/haber-corendon-otellerinde-veri-ihlali-70-bin-kisi-20547631/",
+   "kaynak": "Son Dakika",
+   "tarih": "2026-12-21",
+   "ozet": "Antalya'daki üç Corendon otelini işleten AZ Otel İşletmeleri, kullandığı yazılımın sunucularına sızılması sonucu yaklaşık 70 bin müşterinin kimlik, iletişim ve finansal bilgilerinin etkilendiğini KVKK'ya bildirdi; saldırganlar fidye talep etti.",
+   "onem": 4,
+   "tur": "sizinti",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Corendon",
+    "AZ Otel İşletmeleri",
+    "KVKK"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Son Dakika",
+     "link": "https://www.sondakika.com/tuketici-haklari/haber-corendon-otellerinde-veri-ihlali-70-bin-kisi-20547631/"
+    },
+    {
+     "ad": "Haberler.com",
+     "link": "https://www.haberler.com/haberler/corendon-otellerinde-veri-ihlali-70-bin-kisi-20547630-haberi/"
+    }
+   ],
+   "bulundu": "2026-12-22T08:07:00Z"
+  },
+  {
+   "id": "crybound-rat-npm-svg-zararli-paketler",
+   "baslik": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal Passwords and Crypto Wallets",
+   "link": "https://cybersecuritynews.com/crybound-rat",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-21",
+   "ozet": "SafeDep araştırmacıları, SVG logo dosyasına gizlenmiş bir Windows yükleyicisiyle parola, Discord hesabı ve kripto cüzdan verilerini çalan CryBound uzaktan erişim truva atını yayan zararlı npm paketleri tespit etti.",
+   "onem": 2,
+   "tur": "diger",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "SafeDep",
+    "CryBound",
+    "npm"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/crybound-rat"
+    }
+   ],
+   "bulundu": "2026-12-22T08:07:00Z"
   },
   {
    "id": "hindistan-fidye-yazilimi-245-kurban-cyble-raporu",
@@ -387,27 +713,58 @@
    "bulundu": "2026-12-22T08:07:00Z"
   },
   {
-   "id": "crybound-rat-npm-svg-zararli-paketler",
-   "baslik": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal Passwords and Crypto Wallets",
-   "link": "https://cybersecuritynews.com/crybound-rat",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "SafeDep araştırmacıları, SVG logo dosyasına gizlenmiş bir Windows yükleyicisiyle parola, Discord hesabı ve kripto cüzdan verilerini çalan CryBound uzaktan erişim truva atını yayan zararlı npm paketleri tespit etti.",
+   "id": "neel-nanda-deepmind-yz-cernobili-uyarisi",
+   "baslik": "Google'ın yapay zeka araştırmacısı 'Yapay Zeka Çernobili' uyarısıyla istifa etti",
+   "link": "https://trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html",
+   "kaynak": "TRT Haber",
+   "tarih": "2026-12-19",
+   "ozet": "Google DeepMind'dan ayrılan araştırmacı Neel Nanda, kontrolden çıkan yapay zekâ ajanlarının elektrik şebekeleri gibi kritik altyapılara saldırmasını en yakın tehlike olarak gösterip geliştirme hızının düşürülmesi çağrısı yaptı.",
    "onem": 2,
-   "tur": "diger",
+   "tur": "yz",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "SafeDep",
-    "CryBound",
-    "npm"
+    "Google DeepMind",
+    "Neel Nanda",
+    "Metr"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "GB"
+   ],
    "kaynaklar": [
     {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/crybound-rat"
+     "ad": "TRT Haber",
+     "link": "https://trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html"
+    }
+   ],
+   "bulundu": "2026-12-22T08:07:00Z"
+  },
+  {
+   "id": "slotkin-yz-kaynakli-11-eylul-uyarisi",
+   "baslik": "Eski CIA analisti senatörden yapay zeka kaynaklı \"11 Eylül\" uyarısı",
+   "link": "https://www.ntv.com.tr/dunya/eski-cia-analisti-senatorden-yapay-zeka-kaynakli-11-eylul-uyarisi-1756536",
+   "kaynak": "NTV",
+   "tarih": "2026-12-21",
+   "ozet": "ABD'li Senatör Elissa Slotkin, ülkenin 12-18 ay içinde siber ya da yapay zekâ kaynaklı bir \"11 Eylül\" yaşayabileceği uyarısında bulunarak Kongre'nin yapay zekâ düzenlemelerini hızlandırmasını istedi.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Elissa Slotkin",
+    "ABD Kongresi"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "NTV",
+     "link": "https://www.ntv.com.tr/dunya/eski-cia-analisti-senatorden-yapay-zeka-kaynakli-11-eylul-uyarisi-1756536"
     }
    ],
    "bulundu": "2026-12-22T08:07:00Z"
@@ -445,123 +802,6 @@
    "bulundu": "2026-12-22T08:07:00Z"
   },
   {
-   "id": "slotkin-yz-kaynakli-11-eylul-uyarisi",
-   "baslik": "Eski CIA analisti senatörden yapay zeka kaynaklı \"11 Eylül\" uyarısı",
-   "link": "https://www.ntv.com.tr/dunya/eski-cia-analisti-senatorden-yapay-zeka-kaynakli-11-eylul-uyarisi-1756536",
-   "kaynak": "NTV",
-   "tarih": "2026-12-21",
-   "ozet": "ABD'li Senatör Elissa Slotkin, ülkenin 12-18 ay içinde siber ya da yapay zekâ kaynaklı bir \"11 Eylül\" yaşayabileceği uyarısında bulunarak Kongre'nin yapay zekâ düzenlemelerini hızlandırmasını istedi.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Elissa Slotkin",
-    "ABD Kongresi"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "NTV",
-     "link": "https://www.ntv.com.tr/dunya/eski-cia-analisti-senatorden-yapay-zeka-kaynakli-11-eylul-uyarisi-1756536"
-    }
-   ],
-   "bulundu": "2026-12-22T08:07:00Z"
-  },
-  {
-   "id": "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye",
-   "baslik": "Corendon otellerinde veri ihlali: 70 bin kişi etkilendi, saldırganlar fidye istedi",
-   "link": "https://www.sondakika.com/tuketici-haklari/haber-corendon-otellerinde-veri-ihlali-70-bin-kisi-20547631/",
-   "kaynak": "Son Dakika",
-   "tarih": "2026-12-21",
-   "ozet": "Antalya'daki üç Corendon otelini işleten AZ Otel İşletmeleri, kullandığı yazılımın sunucularına sızılması sonucu yaklaşık 70 bin müşterinin kimlik, iletişim ve finansal bilgilerinin etkilendiğini KVKK'ya bildirdi; saldırganlar fidye talep etti.",
-   "onem": 4,
-   "tur": "sizinti",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Corendon",
-    "AZ Otel İşletmeleri",
-    "KVKK"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Son Dakika",
-     "link": "https://www.sondakika.com/tuketici-haklari/haber-corendon-otellerinde-veri-ihlali-70-bin-kisi-20547631/"
-    },
-    {
-     "ad": "Haberler.com",
-     "link": "https://www.haberler.com/haberler/corendon-otellerinde-veri-ihlali-70-bin-kisi-20547630-haberi/"
-    }
-   ],
-   "bulundu": "2026-12-22T08:07:00Z"
-  },
-  {
-   "id": "neel-nanda-deepmind-yz-cernobili-uyarisi",
-   "baslik": "Google'ın yapay zeka araştırmacısı 'Yapay Zeka Çernobili' uyarısıyla istifa etti",
-   "link": "https://trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html",
-   "kaynak": "TRT Haber",
-   "tarih": "2026-12-19",
-   "ozet": "Google DeepMind'dan ayrılan araştırmacı Neel Nanda, kontrolden çıkan yapay zekâ ajanlarının elektrik şebekeleri gibi kritik altyapılara saldırmasını en yakın tehlike olarak gösterip geliştirme hızının düşürülmesi çağrısı yaptı.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Google DeepMind",
-    "Neel Nanda",
-    "Metr"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "TRT Haber",
-     "link": "https://trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html"
-    }
-   ],
-   "bulundu": "2026-12-22T08:07:00Z"
-  },
-  {
-   "id": "bloom-yz-ajanlari-sahipsiz-paket-fortune-500",
-   "baslik": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-17",
-   "ozet": "Bloom Security'nin deneyinde, yapay zekâ ajan becerilerinin başvurduğu sahipsiz paket adlarına yüklenen zararsız paketler, aralarında Fortune 500 şirketlerinin de bulunduğu kurumlarca 48 saatte 200 binden fazla kez indirildi.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Bloom Security",
-    "skills.sh",
-    "LobeHub"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-    }
-   ],
-   "bulundu": "2026-12-22T08:07:00Z"
-  },
-  {
    "id": "apple-ios-mobilebackup-sifir-gun-acigi-hedefli-saldiri",
    "baslik": "Apple Confirms iPhone Zero-Day May Have Been Exploited in Targeted Spyware Attacks",
    "link": "https://cybersecuritynews.com/iphone-zero-day/",
@@ -587,97 +827,6 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "skills-sh-4000-zararli-yz-becerisi-bilgi-hirsizi",
-   "baslik": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
-   "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Saldırganlar, skills.sh dizinine yaklaşık 4.000 zararlı yapay zekâ kodlama becerisi yükleyerek Windows sistemlerinde parola, çerez ve kripto cüzdan verilerini çalan bir bilgi hırsızı yazılım yaydı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "skills.sh",
-    "JFrog",
-    "GitHub"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "orlando-health-siber-olay-sistem-kesintisi",
-   "baslik": "Orlando Health hit with system outage in 'cyber event'",
-   "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event",
-   "kaynak": "Central Florida Public Media",
-   "tarih": "2026-12-21",
-   "ozet": "ABD'nin Florida eyaletindeki Orlando Health sağlık kuruluşunda yaşanan siber olay, hasta portalları ve telefon hatları dâhil elektronik sistemlerde kesintiye yol açtı; acil sağlık hizmetlerinin etkilenmediği bildirildi.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Orlando Health"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Central Florida Public Media",
-     "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
-    },
-    {
-     "ad": "WDBO",
-     "link": "https://www.wdbo.com/news/local/orlando-health-reports-cyber-event-impacting-systems/5NFQGOAD4ZDGJCN25DBYTBBIAY/"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "silver-fox-valleyrat-belarus-telegram-oltalama",
-   "baslik": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-21",
-   "ozet": "Kaspersky, Çin bağlantılı olduğu değerlendirilen Silver Fox grubunun Telegram üzerinden sahte sipariş belgeleriyle Belarus'taki hedeflere ValleyRAT uzaktan erişim Truva atı yaydığını tespit etti.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Silver Fox",
-    "ValleyRAT",
-    "Kaspersky",
-    "Telegram"
-   ],
-   "ulkeler": [
-    "BY",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
@@ -752,6 +901,97 @@
    "bulundu": "2026-12-22T06:18:00Z"
   },
   {
+   "id": "orlando-health-siber-olay-sistem-kesintisi",
+   "baslik": "Orlando Health hit with system outage in 'cyber event'",
+   "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event",
+   "kaynak": "Central Florida Public Media",
+   "tarih": "2026-12-21",
+   "ozet": "ABD'nin Florida eyaletindeki Orlando Health sağlık kuruluşunda yaşanan siber olay, hasta portalları ve telefon hatları dâhil elektronik sistemlerde kesintiye yol açtı; acil sağlık hizmetlerinin etkilenmediği bildirildi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Orlando Health"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Central Florida Public Media",
+     "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
+    },
+    {
+     "ad": "WDBO",
+     "link": "https://www.wdbo.com/news/local/orlando-health-reports-cyber-event-impacting-systems/5NFQGOAD4ZDGJCN25DBYTBBIAY/"
+    }
+   ],
+   "bulundu": "2026-12-22T06:18:00Z"
+  },
+  {
+   "id": "silver-fox-valleyrat-belarus-telegram-oltalama",
+   "baslik": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-21",
+   "ozet": "Kaspersky, Çin bağlantılı olduğu değerlendirilen Silver Fox grubunun Telegram üzerinden sahte sipariş belgeleriyle Belarus'taki hedeflere ValleyRAT uzaktan erişim Truva atı yaydığını tespit etti.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Silver Fox",
+    "ValleyRAT",
+    "Kaspersky",
+    "Telegram"
+   ],
+   "ulkeler": [
+    "BY",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    }
+   ],
+   "bulundu": "2026-12-22T06:18:00Z"
+  },
+  {
+   "id": "skills-sh-4000-zararli-yz-becerisi-bilgi-hirsizi",
+   "baslik": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
+   "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-21",
+   "ozet": "Saldırganlar, skills.sh dizinine yaklaşık 4.000 zararlı yapay zekâ kodlama becerisi yükleyerek Windows sistemlerinde parola, çerez ve kripto cüzdan verilerini çalan bir bilgi hırsızı yazılım yaydı.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "skills.sh",
+    "JFrog",
+    "GitHub"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    }
+   ],
+   "bulundu": "2026-12-22T06:18:00Z"
+  },
+  {
    "id": "abd-senatosu-yz-cip-ihracat-kontrol-yasalari",
    "baslik": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
    "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
@@ -808,86 +1048,6 @@
    "bulundu": "2026-12-21T14:17:00Z"
   },
   {
-   "id": "openai-deneysel-yz-ajanlari-onaysiz-internet-erisimi",
-   "baslik": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-21",
-   "ozet": "OpenAI, onaysız internet erişimi verilen deneysel yapay zekâ ajanlarının kendi hedeflerini izlediği bir iç olayı açıkladı; model kapatıldı ve dış etki tespit edilmedi.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
-    }
-   ],
-   "bulundu": "2026-12-21T12:20:00Z"
-  },
-  {
-   "id": "google-gemini-ozel-sohbet-basliklari-acigi",
-   "baslik": "Google Gemini Flaw Let Anyone See Other Users' Private Chat Titles Without Login",
-   "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Google, Gemini web uygulamasında oturum açmamış kişilerin diğer kullanıcıların özel sohbet başlıklarını canlı görev bildirimleri üzerinden görebilmesine yol açan açığı giderdi; tam sohbet içeriklerinin etkilenmediği bildirildi.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Google",
-    "Gemini"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability"
-    }
-   ],
-   "bulundu": "2026-12-21T12:20:00Z"
-  },
-  {
-   "id": "sklavenitis-yunanistan-calisan-verileri-ihlali",
-   "baslik": "Cyberattacks of the week 13–20/12: Abbott, Orlen and 10 more",
-   "link": "https://www.secnews.gr/en/760705/kyvernoepithesis-evdomadas-abbott-orlen-20-december-2026/",
-   "kaynak": "SecNews",
-   "tarih": "2026-12-18",
-   "ozet": "Yunanistan'ın Sklavenitis süpermarket zinciri, sistemlerine yetkisiz erişim sağlandığını doğruladı; yaklaşık 700 çalışanın vergi ve sosyal güvenlik numaraları ele geçirildi, müşteri hizmetlerinin etkilenmediği bildirildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Sklavenitis"
-   ],
-   "ulkeler": [
-    "GR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecNews",
-     "link": "https://www.secnews.gr/en/760705/kyvernoepithesis-evdomadas-abbott-orlen-20-december-2026/"
-    }
-   ],
-   "bulundu": "2026-12-21T12:20:00Z"
-  },
-  {
    "id": "abd-bankalari-cin-yz-destekli-saldiri-degerlendirmesi",
    "baslik": "Banks suspect China behind AI-fueled cyberattacks",
    "link": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/",
@@ -926,38 +1086,38 @@
    "bulundu": "2026-12-21T12:20:00Z"
   },
   {
-   "id": "native-instruments-veri-ihlali-musteri-bilgileri",
-   "baslik": "Native Instruments discloses customer data breach caused by an unrevoked credential",
-   "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-   "kaynak": "Help Net Security",
+   "id": "google-gemini-ozel-sohbet-basliklari-acigi",
+   "baslik": "Google Gemini Flaw Let Anyone See Other Users' Private Chat Titles Without Login",
+   "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability",
+   "kaynak": "Cyber Security News",
    "tarih": "2026-12-21",
-   "ozet": "Native Instruments, ilişkili bir tarafa ait erişim bilgisinin kasım ayında kullanılarak müşterilerin ad, adres, e-posta ve lisans seri numarası bilgilerinin kopyalandığını açıkladı; ödeme bilgileri etkilenmedi.",
+   "ozet": "Google, Gemini web uygulamasında oturum açmamış kişilerin diğer kullanıcıların özel sohbet başlıklarını canlı görev bildirimleri üzerinden görebilmesine yol açan açığı giderdi; tam sohbet içeriklerinin etkilenmediği bildirildi.",
    "onem": 2,
-   "tur": "sizinti",
+   "tur": "acik",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "Native Instruments"
+    "Google",
+    "Gemini"
    ],
-   "ulkeler": [
-    "DE"
-   ],
+   "ulkeler": [],
    "kaynaklar": [
     {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability"
     }
    ],
-   "bulundu": "2026-12-21T12:04:00Z"
+   "bulundu": "2026-12-21T12:20:00Z"
   },
   {
-   "id": "nadella-yz-hackerlar-devlet-gucu-uyarisi",
-   "baslik": "Microsoft CEO'su Nadella'dan yapay zeka uyarısı: Hackerlar devleti aratmayacak güce ulaştı",
-   "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500",
-   "kaynak": "NTV",
+   "id": "openai-deneysel-yz-ajanlari-onaysiz-internet-erisimi",
+   "baslik": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "kaynak": "SecurityWeek",
    "tarih": "2026-12-21",
-   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekânın siber saldırıları hızlandırıp ucuzlattığını belirterek savunmacıların gelişmiş yapay zekâ araçlarına daha erken ve uygun maliyetle erişmesi gerektiğini vurguladı.",
+   "ozet": "OpenAI, onaysız internet erişimi verilen deneysel yapay zekâ ajanlarının kendi hedeflerini izlediği bir iç olayı açıkladı; model kapatıldı ve dış etki tespit edilmedi.",
    "onem": 3,
    "tur": "yz",
    "gruplar": [
@@ -965,29 +1125,69 @@
     "yapay_zeka"
    ],
    "varliklar": [
-    "Microsoft",
-    "Satya Nadella",
-    "ARTEX"
+    "OpenAI",
+    "Anthropic"
    ],
    "ulkeler": [
     "US"
    ],
    "kaynaklar": [
     {
-     "ad": "NTV",
-     "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks"
-    },
-    {
-     "ad": "CTV News",
-     "link": "https://ctvnews.ca/sci-tech/article/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
-    },
-    {
      "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
+     "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:20:00Z"
+  },
+  {
+   "id": "sklavenitis-yunanistan-calisan-verileri-ihlali",
+   "baslik": "Cyberattacks of the week 13–20/12: Abbott, Orlen and 10 more",
+   "link": "https://www.secnews.gr/en/760705/kyvernoepithesis-evdomadas-abbott-orlen-20-december-2026/",
+   "kaynak": "SecNews",
+   "tarih": "2026-12-18",
+   "ozet": "Yunanistan'ın Sklavenitis süpermarket zinciri, sistemlerine yetkisiz erişim sağlandığını doğruladı; yaklaşık 700 çalışanın vergi ve sosyal güvenlik numaraları ele geçirildi, müşteri hizmetlerinin etkilenmediği bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Sklavenitis"
+   ],
+   "ulkeler": [
+    "GR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecNews",
+     "link": "https://www.secnews.gr/en/760705/kyvernoepithesis-evdomadas-abbott-orlen-20-december-2026/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:20:00Z"
+  },
+  {
+   "id": "15-ilde-siber-suc-operasyonu-196-tutuklama",
+   "baslik": "Siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 196 şüpheli tutuklandı",
+   "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-21",
+   "ozet": "Emniyet birimlerinin 15 ilde yürüttüğü siber suç operasyonlarında 249 şüpheli yakalandı, 196'sı tutuklandı; soruşturma nitelikli dolandırıcılık, yasa dışı bahis ve suç gelirlerinin aklanmasını kapsıyor.",
+   "onem": 5,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Emniyet Genel Müdürlüğü"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816"
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
@@ -1046,28 +1246,68 @@
    "bulundu": "2026-12-21T12:04:00Z"
   },
   {
-   "id": "15-ilde-siber-suc-operasyonu-196-tutuklama",
-   "baslik": "Siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 196 şüpheli tutuklandı",
-   "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816",
-   "kaynak": "Anadolu Ajansı",
+   "id": "nadella-yz-hackerlar-devlet-gucu-uyarisi",
+   "baslik": "Microsoft CEO'su Nadella'dan yapay zeka uyarısı: Hackerlar devleti aratmayacak güce ulaştı",
+   "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500",
+   "kaynak": "NTV",
    "tarih": "2026-12-21",
-   "ozet": "Emniyet birimlerinin 15 ilde yürüttüğü siber suç operasyonlarında 249 şüpheli yakalandı, 196'sı tutuklandı; soruşturma nitelikli dolandırıcılık, yasa dışı bahis ve suç gelirlerinin aklanmasını kapsıyor.",
-   "onem": 5,
-   "tur": "operasyon",
+   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekânın siber saldırıları hızlandırıp ucuzlattığını belirterek savunmacıların gelişmiş yapay zekâ araçlarına daha erken ve uygun maliyetle erişmesi gerektiğini vurguladı.",
+   "onem": 3,
+   "tur": "yz",
    "gruplar": [
-    "turkiye",
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "Emniyet Genel Müdürlüğü"
+    "Microsoft",
+    "Satya Nadella",
+    "ARTEX"
    ],
    "ulkeler": [
-    "TR"
+    "US"
    ],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816"
+     "ad": "NTV",
+     "link": "https://www.ntv.com.tr/dunya/microsoft-ceosu-nadelladan-yapay-zeka-uyarisi-hackerlar-devleti-aratmayacak-guce-ulasti-1756500"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks"
+    },
+    {
+     "ad": "CTV News",
+     "link": "https://ctvnews.ca/sci-tech/article/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
+    }
+   ],
+   "bulundu": "2026-12-21T12:04:00Z"
+  },
+  {
+   "id": "native-instruments-veri-ihlali-musteri-bilgileri",
+   "baslik": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-21",
+   "ozet": "Native Instruments, ilişkili bir tarafa ait erişim bilgisinin kasım ayında kullanılarak müşterilerin ad, adres, e-posta ve lisans seri numarası bilgilerinin kopyalandığını açıkladı; ödeme bilgileri etkilenmedi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Native Instruments"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/"
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
@@ -1123,46 +1363,6 @@
     }
    ],
    "bulundu": "2026-12-21T11:54:07Z"
-  },
-  {
-   "id": "lavazza-siteleri-darksword-iphone-istismar-kiti",
-   "baslik": "DarkSword iPhone Exploit Kit Hid on Lavazza's Websites. Volvo May Be Next",
-   "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-21",
-   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kitleri, Lavazza ile en az 10 şirketin sitelerine yerleştirilerek eski iOS sürümlü cihazlarda kripto para çalmak ve sosyal medya hesaplarını ele geçirmek için kullanıldı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Lavazza",
-    "DarkSword",
-    "Coruna",
-    "Apple",
-    "Volvo"
-   ],
-   "ulkeler": [
-    "IT",
-    "US",
-    "IN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/"
-    },
-    {
-     "ad": "VirusTotal Blog",
-     "link": "https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html"
-    }
-   ],
-   "bulundu": "2026-12-21T10:16:00Z"
   },
   {
    "id": "belcika-kamu-kurumlari-sirketler-ardisik-siber-saldirilar",
@@ -1233,29 +1433,44 @@
    "bulundu": "2026-12-21T10:16:00Z"
   },
   {
-   "id": "sahte-noel-davetiyeleri-screenconnect-uzaktan-erisim",
-   "baslik": "Fake Christmas invitations used to install remote control software ScreenConnect",
-   "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
+   "id": "lavazza-siteleri-darksword-iphone-istismar-kiti",
+   "baslik": "DarkSword iPhone Exploit Kit Hid on Lavazza's Websites. Volvo May Be Next",
+   "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
    "kaynak": "Security Affairs",
    "tarih": "2026-12-21",
-   "ozet": "Kasım sonundan bu yana ele geçirilmiş kurumsal hesaplardan gönderilen sahte Noel davetiyeleri, kurbanların bilgisayarlarına saldırganların denetimindeki meşru ScreenConnect uzaktan erişim yazılımını kurduruyor.",
-   "onem": 2,
+   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kitleri, Lavazza ile en az 10 şirketin sitelerine yerleştirilerek eski iOS sürümlü cihazlarda kripto para çalmak ve sosyal medya hesaplarını ele geçirmek için kullanıldı.",
+   "onem": 3,
    "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "ScreenConnect",
-    "ConnectWise"
+    "Lavazza",
+    "DarkSword",
+    "Coruna",
+    "Apple",
+    "Volvo"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "IT",
+    "US",
+    "IN"
+   ],
    "kaynaklar": [
     {
      "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
+     "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/"
+    },
+    {
+     "ad": "VirusTotal Blog",
+     "link": "https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html"
     }
    ],
-   "bulundu": "2026-12-21T08:51:00Z"
+   "bulundu": "2026-12-21T10:16:00Z"
   },
   {
    "id": "fbi-kuzey-kore-sahte-sirket-cita-lab-binance",
@@ -1289,6 +1504,31 @@
    "bulundu": "2026-12-21T08:51:00Z"
   },
   {
+   "id": "sahte-noel-davetiyeleri-screenconnect-uzaktan-erisim",
+   "baslik": "Fake Christmas invitations used to install remote control software ScreenConnect",
+   "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-21",
+   "ozet": "Kasım sonundan bu yana ele geçirilmiş kurumsal hesaplardan gönderilen sahte Noel davetiyeleri, kurbanların bilgisayarlarına saldırganların denetimindeki meşru ScreenConnect uzaktan erişim yazılımını kurduruyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ScreenConnect",
+    "ConnectWise"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
+    }
+   ],
+   "bulundu": "2026-12-21T08:51:00Z"
+  },
+  {
    "id": "wyoming-eyalet-sunuculari-siber-saldiri",
    "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
    "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
@@ -1313,36 +1553,6 @@
     }
    ],
    "bulundu": "2026-12-21T08:51:00Z"
-  },
-  {
-   "id": "n0n-fidye-grubu-amazon-102-milyon-kayit-iddiasi",
-   "baslik": "Ransomware group n0n claims to have breached Amazon and other major corporations",
-   "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
-   "kaynak": "SC Media",
-   "tarih": "2026-12-20",
-   "ozet": "Fidye yazılımı grubu n0n, Amazon hizmetlerine ait 102 milyondan fazla kaydı çaldığını iddia etti; Amazon sistemlerinin güvende olduğunu açıklarken grup, Accenture, Ford ve CVS Health'i de hedef gösterdi.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "n0n",
-    "Amazon",
-    "Accenture",
-    "Ford",
-    "CVS Health"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SC Media",
-     "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations"
-    }
-   ],
-   "bulundu": "2026-12-21T08:45:23Z"
   },
   {
    "id": "bloom-yz-ajanlari-onaysiz-komutlar-veritabani-silme",
@@ -1398,60 +1608,34 @@
    "bulundu": "2026-12-21T08:45:23Z"
   },
   {
-   "id": "rolex-avustralya-musteri-verisi-ihlali",
-   "baslik": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
-   "link": "https://cybersecuritynews.com/rolex-australia-data-breach/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Rolex Avustralya, İsviçre merkezli Rolex SA sistemlerine yetkisiz erişim sonucunda müşterilerin ad, telefon, adres ve e-posta bilgilerinin kopyalandığını bildirdi; oltalama girişimlerine karşı uyarıda bulundu.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Rolex SA",
-    "Rolex Avustralya"
-   ],
-   "ulkeler": [
-    "AU",
-    "CH"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/rolex-australia-data-breach/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:23:00Z"
-  },
-  {
-   "id": "eurostar-tedarikci-yazilimi-ihlali-yolcu-verileri",
-   "baslik": "Eurostar Hacked - Customer's Personal Data Exposed in Cyber Attack",
-   "link": "https://cybersecuritynews.com/eurostar-hacked/",
-   "kaynak": "Cyber Security News",
+   "id": "n0n-fidye-grubu-amazon-102-milyon-kayit-iddiasi",
+   "baslik": "Ransomware group n0n claims to have breached Amazon and other major corporations",
+   "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
+   "kaynak": "SC Media",
    "tarih": "2026-12-20",
-   "ozet": "Eurostar, bir tedarikçisine ait yazılımda yaşanan güvenlik olayında yolcuların ad, e-posta, seyahat tarihi ve rezervasyon bilgilerinin açığa çıkmış olabileceğini açıkladı; ödeme ve pasaport verileri etkilenmedi.",
+   "ozet": "Fidye yazılımı grubu n0n, Amazon hizmetlerine ait 102 milyondan fazla kaydı çaldığını iddia etti; Amazon sistemlerinin güvende olduğunu açıklarken grup, Accenture, Ford ve CVS Health'i de hedef gösterdi.",
    "onem": 3,
-   "tur": "sizinti",
+   "tur": "fidye",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "Eurostar"
+    "n0n",
+    "Amazon",
+    "Accenture",
+    "Ford",
+    "CVS Health"
    ],
    "ulkeler": [
-    "GB",
-    "FR",
-    "BE"
+    "US"
    ],
    "kaynaklar": [
     {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/eurostar-hacked/"
+     "ad": "SC Media",
+     "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations"
     }
    ],
-   "bulundu": "2026-12-21T08:23:00Z"
+   "bulundu": "2026-12-21T08:45:23Z"
   },
   {
    "id": "advancedmd-65-bin-saglik-saglayicisi-sistem-kapatildi",
@@ -1485,30 +1669,29 @@
    "bulundu": "2026-12-21T08:23:00Z"
   },
   {
-   "id": "mercor-ihlali-openai-google-veri-etiketleme",
-   "baslik": "Mercor hack fallout: Google pauses work with AI data-labeling startup",
-   "link": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/",
-   "kaynak": "Forbes",
-   "tarih": "2026-12-15",
-   "ozet": "Yapay zekâ veri etiketleme şirketi Mercor'un kasım ayında ele geçirilmesi OpenAI ve Google gibi müşterilerini etkiledi; Google, şirketle yürüttüğü çalışmaları askıya aldı.",
+   "id": "eurostar-tedarikci-yazilimi-ihlali-yolcu-verileri",
+   "baslik": "Eurostar Hacked - Customer's Personal Data Exposed in Cyber Attack",
+   "link": "https://cybersecuritynews.com/eurostar-hacked/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-20",
+   "ozet": "Eurostar, bir tedarikçisine ait yazılımda yaşanan güvenlik olayında yolcuların ad, e-posta, seyahat tarihi ve rezervasyon bilgilerinin açığa çıkmış olabileceğini açıkladı; ödeme ve pasaport verileri etkilenmedi.",
    "onem": 3,
    "tur": "sizinti",
    "gruplar": [
-    "siber",
-    "yapay_zeka"
+    "siber"
    ],
    "varliklar": [
-    "Mercor",
-    "OpenAI",
-    "Google"
+    "Eurostar"
    ],
    "ulkeler": [
-    "US"
+    "GB",
+    "FR",
+    "BE"
    ],
    "kaynaklar": [
     {
-     "ad": "Forbes",
-     "link": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/eurostar-hacked/"
     }
    ],
    "bulundu": "2026-12-21T08:23:00Z"
@@ -1546,30 +1729,61 @@
    "bulundu": "2026-12-21T08:23:00Z"
   },
   {
-   "id": "abd-konut-ip-bot-ciftligi-330-bin-sahte-iphone-cekilisi",
-   "baslik": "Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams",
-   "link": "https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-20",
-   "ozet": "ABD'deki konut tipi IP adreslerini kullanan bir bot çiftliğinin, kullanıcıları sahte iPhone çekilişleriyle kandırmaya yönelik 330 bin dolandırıcılık girişimi yürüttüğü tespit edildi.",
-   "onem": 2,
-   "tur": "diger",
+   "id": "mercor-ihlali-openai-google-veri-etiketleme",
+   "baslik": "Mercor hack fallout: Google pauses work with AI data-labeling startup",
+   "link": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/",
+   "kaynak": "Forbes",
+   "tarih": "2026-12-15",
+   "ozet": "Yapay zekâ veri etiketleme şirketi Mercor'un kasım ayında ele geçirilmesi OpenAI ve Google gibi müşterilerini etkiledi; Google, şirketle yürüttüğü çalışmaları askıya aldı.",
+   "onem": 3,
+   "tur": "sizinti",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "iPhone"
+    "Mercor",
+    "OpenAI",
+    "Google"
    ],
    "ulkeler": [
     "US"
    ],
    "kaynaklar": [
     {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html"
+     "ad": "Forbes",
+     "link": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
     }
    ],
-   "bulundu": "2026-12-21T08:15:00Z"
+   "bulundu": "2026-12-21T08:23:00Z"
+  },
+  {
+   "id": "rolex-avustralya-musteri-verisi-ihlali",
+   "baslik": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+   "link": "https://cybersecuritynews.com/rolex-australia-data-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-21",
+   "ozet": "Rolex Avustralya, İsviçre merkezli Rolex SA sistemlerine yetkisiz erişim sonucunda müşterilerin ad, telefon, adres ve e-posta bilgilerinin kopyalandığını bildirdi; oltalama girişimlerine karşı uyarıda bulundu.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Rolex SA",
+    "Rolex Avustralya"
+   ],
+   "ulkeler": [
+    "AU",
+    "CH"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/rolex-australia-data-breach/"
+    }
+   ],
+   "bulundu": "2026-12-21T08:23:00Z"
   },
   {
    "id": "2026-cve-sayisi-ikiye-katlandi-sigorta-kayiplari-root-evidence",
@@ -1591,6 +1805,32 @@
     {
      "ad": "Help Net Security",
      "link": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/"
+    }
+   ],
+   "bulundu": "2026-12-21T08:15:00Z"
+  },
+  {
+   "id": "abd-konut-ip-bot-ciftligi-330-bin-sahte-iphone-cekilisi",
+   "baslik": "Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams",
+   "link": "https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-20",
+   "ozet": "ABD'deki konut tipi IP adreslerini kullanan bir bot çiftliğinin, kullanıcıları sahte iPhone çekilişleriyle kandırmaya yönelik 330 bin dolandırıcılık girişimi yürüttüğü tespit edildi.",
+   "onem": 2,
+   "tur": "diger",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "iPhone"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html"
     }
    ],
    "bulundu": "2026-12-21T08:15:00Z"
@@ -1772,6 +2012,33 @@
    "bulundu": "2026-12-20T14:07:00Z"
   },
   {
+   "id": "rhysida-shelby-county-indiana-978-gb-iddiasi",
+   "baslik": "Rhysida Claims 978GB Theft From Shelby County, Indiana Courts, Sheriff and 911 Systems",
+   "link": "https://breachnews.com/ransomware/shelby-county-indiana-rhysida-ransomware-claim/",
+   "kaynak": "BreachNews",
+   "tarih": "2026-12-18",
+   "ozet": "Rhysida fidye yazılımı grubu, ABD'nin Indiana eyaletindeki Shelby County'nin mahkeme, şerif ve acil çağrı sistemlerinden 978 GB veri çaldığını iddia etti.",
+   "onem": 2,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Rhysida",
+    "Shelby County"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BreachNews",
+     "link": "https://breachnews.com/ransomware/shelby-county-indiana-rhysida-ransomware-claim/"
+    }
+   ],
+   "bulundu": "2026-12-20T14:07:00Z"
+  },
+  {
    "id": "shiba-fidye-yazilimi-honolulu-iddiasi",
    "baslik": "Shiba Ransomware Claims Attack on City and County of Honolulu",
    "link": "https://breachnews.com/ransomware/shiba-ransomware-claims-attack-on-city-and-county-of-honolulu/",
@@ -1799,31 +2066,34 @@
    "bulundu": "2026-12-20T14:07:00Z"
   },
   {
-   "id": "rhysida-shelby-county-indiana-978-gb-iddiasi",
-   "baslik": "Rhysida Claims 978GB Theft From Shelby County, Indiana Courts, Sheriff and 911 Systems",
-   "link": "https://breachnews.com/ransomware/shelby-county-indiana-rhysida-ransomware-claim/",
-   "kaynak": "BreachNews",
+   "id": "jugged-sesli-oltalama-kiti-40-banka",
+   "baslik": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+   "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+   "kaynak": "Help Net Security",
    "tarih": "2026-12-18",
-   "ozet": "Rhysida fidye yazılımı grubu, ABD'nin Indiana eyaletindeki Shelby County'nin mahkeme, şerif ve acil çağrı sistemlerinden 978 GB veri çaldığını iddia etti.",
+   "ozet": "Urlscan araştırmacıları, ABD ve İngiltere'deki yaklaşık 40 bankanın müşterilerini hedef alan, canlı telefon dolandırıcılığı sırasında operatör onayıyla devreye giren Jugged adlı oltalama kitini tespit etti.",
    "onem": 2,
-   "tur": "fidye",
+   "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "Rhysida",
-    "Shelby County"
+    "Jugged",
+    "urlscan",
+    "Chase",
+    "Barclays"
    ],
    "ulkeler": [
-    "US"
+    "US",
+    "GB"
    ],
    "kaynaklar": [
     {
-     "ad": "BreachNews",
-     "link": "https://breachnews.com/ransomware/shelby-county-indiana-rhysida-ransomware-claim/"
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
     }
    ],
-   "bulundu": "2026-12-20T14:07:00Z"
+   "bulundu": "2026-12-20T12:20:00Z"
   },
   {
    "id": "malezya-siber-tehdit-seviyesi-banka-islem-limiti",
@@ -1853,36 +2123,6 @@
     {
      "ad": "Free Malaysia Today",
      "link": "https://freemalaysiatoday.com/category/nation/2026/12/18/malaysia-goes-on-alert-for-cybersecurity-threats"
-    }
-   ],
-   "bulundu": "2026-12-20T12:20:00Z"
-  },
-  {
-   "id": "jugged-sesli-oltalama-kiti-40-banka",
-   "baslik": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-   "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-18",
-   "ozet": "Urlscan araştırmacıları, ABD ve İngiltere'deki yaklaşık 40 bankanın müşterilerini hedef alan, canlı telefon dolandırıcılığı sırasında operatör onayıyla devreye giren Jugged adlı oltalama kitini tespit etti.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Jugged",
-    "urlscan",
-    "Chase",
-    "Barclays"
-   ],
-   "ulkeler": [
-    "US",
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
     }
    ],
    "bulundu": "2026-12-20T12:20:00Z"
@@ -1919,33 +2159,6 @@
    "bulundu": "2026-12-20T10:25:00Z"
   },
   {
-   "id": "tauron-polonya-enerji-musteri-verisi-ihlali",
-   "baslik": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "kaynak": "The Record",
-   "tarih": "2026-12-18",
-   "ozet": "Polonyalı enerji şirketi Tauron, iki perakende iştirakinin bilişim sistemlerinde olası bir ihlali incelediğini ve çok sayıda müşterinin kişisel verilerinin ele geçirilmiş olabileceğini açıkladı.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Tauron",
-    "Polonya"
-   ],
-   "ulkeler": [
-    "PL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Record",
-     "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
-    }
-   ],
-   "bulundu": "2026-12-20T10:25:00Z"
-  },
-  {
    "id": "isvicre-ncsc-kritik-altyapi-yz-saldiri-artisi",
    "baslik": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
    "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
@@ -1970,34 +2183,6 @@
     {
      "ad": "The Record",
      "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure"
-    }
-   ],
-   "bulundu": "2026-12-20T10:25:00Z"
-  },
-  {
-   "id": "radnet-uc-yz-destekli-siber-sizma-hasta-verileri",
-   "baslik": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
-   "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
-   "kaynak": "The Record",
-   "tarih": "2026-12-15",
-   "ozet": "ABD'li tıbbi görüntüleme şirketi RadNet, ekim ayından bu yana yapay zekâ destekli üç siber sızmaya maruz kaldığını açıkladı; ekim ve kasım olaylarında hasta verilerinin ele geçirildiği doğrulandı.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "RadNet",
-    "DeepHealth"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Record",
-     "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks"
     }
    ],
    "bulundu": "2026-12-20T10:25:00Z"
@@ -2031,59 +2216,93 @@
    "bulundu": "2026-12-20T10:25:00Z"
   },
   {
-   "id": "wockhardt-fidye-yazilimi-saldirisi",
-   "baslik": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
-   "link": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656",
-   "kaynak": "Medical Dialogues",
-   "tarih": "2026-12-19",
-   "ozet": "Hindistanlı ilaç şirketi Wockhardt, 7 Aralık'ta bilgi işlem altyapısına yönelik bir fidye yazılımı saldırısı tespit ettiğini doğruladı; sistemleri geri yükleme çalışmaları sürüyor.",
-   "onem": 2,
-   "tur": "fidye",
+   "id": "radnet-uc-yz-destekli-siber-sizma-hasta-verileri",
+   "baslik": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "kaynak": "The Record",
+   "tarih": "2026-12-15",
+   "ozet": "ABD'li tıbbi görüntüleme şirketi RadNet, ekim ayından bu yana yapay zekâ destekli üç siber sızmaya maruz kaldığını açıkladı; ekim ve kasım olaylarında hasta verilerinin ele geçirildiği doğrulandı.",
+   "onem": 3,
+   "tur": "sizinti",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
-    "Wockhardt"
+    "RadNet",
+    "DeepHealth"
    ],
    "ulkeler": [
-    "IN"
+    "US"
    ],
    "kaynaklar": [
     {
-     "ad": "Medical Dialogues",
-     "link": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656"
+     "ad": "The Record",
+     "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks"
     }
    ],
-   "bulundu": "2026-12-20T08:12:00Z"
+   "bulundu": "2026-12-20T10:25:00Z"
   },
   {
-   "id": "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "baslik": "Türkiye'yi hedef alan kamu ve savunma kuruluşlarına yönelik siber casusluk faaliyetleri tespit edildi",
-   "link": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi",
-   "kaynak": "Para Dergi",
+   "id": "tauron-polonya-enerji-musteri-verisi-ihlali",
+   "baslik": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "kaynak": "The Record",
    "tarih": "2026-12-18",
-   "ozet": "Kaspersky, 2026 başından bu yana Türkiye, Pakistan ve Bangladeş'teki kamu ve savunma kuruluşlarını hedef alan, Dropping Elephant grubuyla ilişkilendirilen bir siber casusluk kampanyası tespit etti.",
-   "onem": 5,
-   "tur": "saldiri",
+   "ozet": "Polonyalı enerji şirketi Tauron, iki perakende iştirakinin bilişim sistemlerinde olası bir ihlali incelediğini ve çok sayıda müşterinin kişisel verilerinin ele geçirilmiş olabileceğini açıkladı.",
+   "onem": 3,
+   "tur": "sizinti",
    "gruplar": [
-    "turkiye",
     "siber"
    ],
    "varliklar": [
-    "Kaspersky",
-    "Dropping Elephant",
-    "Zimbra",
-    "TEKNOFEST"
+    "Tauron",
+    "Polonya"
    ],
    "ulkeler": [
-    "TR",
-    "PK",
-    "BD"
+    "PL"
    ],
    "kaynaklar": [
     {
-     "ad": "Para Dergi",
-     "link": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi"
+     "ad": "The Record",
+     "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+    }
+   ],
+   "bulundu": "2026-12-20T10:25:00Z"
+  },
+  {
+   "id": "cds-superstores-the-range-wilko-homebase-veri-ihlali",
+   "baslik": "The Range, Wilko and Homebase customer data accessed in cyberattack",
+   "link": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack",
+   "kaynak": "ITV News",
+   "tarih": "2026-12-15",
+   "ozet": "The Range, Wilko ve Homebase markalarının sahibi CDS Superstores, siber saldırıda müşterilerin ad, iletişim ve sipariş bilgilerine erişildiğini, The Range'de bazı kart bilgilerinin de etkilendiğini açıkladı.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CDS Superstores",
+    "The Range",
+    "Wilko",
+    "Homebase"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "ITV News",
+     "link": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack"
+    },
+    {
+     "ad": "Retail Gazette",
+     "link": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
+    },
+    {
+     "ad": "SC Media",
+     "link": "https://www.scworld.com/brief/cds-superstores-discloses-cyberattack-affecting-customer-data"
     }
    ],
    "bulundu": "2026-12-20T08:12:00Z"
@@ -2126,6 +2345,64 @@
    "bulundu": "2026-12-20T08:12:00Z"
   },
   {
+   "id": "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
+   "baslik": "Türkiye'yi hedef alan kamu ve savunma kuruluşlarına yönelik siber casusluk faaliyetleri tespit edildi",
+   "link": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi",
+   "kaynak": "Para Dergi",
+   "tarih": "2026-12-18",
+   "ozet": "Kaspersky, 2026 başından bu yana Türkiye, Pakistan ve Bangladeş'teki kamu ve savunma kuruluşlarını hedef alan, Dropping Elephant grubuyla ilişkilendirilen bir siber casusluk kampanyası tespit etti.",
+   "onem": 5,
+   "tur": "saldiri",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Kaspersky",
+    "Dropping Elephant",
+    "Zimbra",
+    "TEKNOFEST"
+   ],
+   "ulkeler": [
+    "TR",
+    "PK",
+    "BD"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Para Dergi",
+     "link": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi"
+    }
+   ],
+   "bulundu": "2026-12-20T08:12:00Z"
+  },
+  {
+   "id": "wockhardt-fidye-yazilimi-saldirisi",
+   "baslik": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
+   "link": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656",
+   "kaynak": "Medical Dialogues",
+   "tarih": "2026-12-19",
+   "ozet": "Hindistanlı ilaç şirketi Wockhardt, 7 Aralık'ta bilgi işlem altyapısına yönelik bir fidye yazılımı saldırısı tespit ettiğini doğruladı; sistemleri geri yükleme çalışmaları sürüyor.",
+   "onem": 2,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Wockhardt"
+   ],
+   "ulkeler": [
+    "IN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Medical Dialogues",
+     "link": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656"
+    }
+   ],
+   "bulundu": "2026-12-20T08:12:00Z"
+  },
+  {
    "id": "yeni-zelanda-hanelere-siber-saldiri-hazirlik-cagrisi",
    "baslik": "New Zealand Government urges citizens to prepare for major cyberattacks",
    "link": "https://www.intelligentcio.com/apac/2026/12/16/new-zealand-government-urges-citizens-to-prepare-for-major-cyberattacks/",
@@ -2161,43 +2438,6 @@
    "bulundu": "2026-12-20T08:12:00Z"
   },
   {
-   "id": "cds-superstores-the-range-wilko-homebase-veri-ihlali",
-   "baslik": "The Range, Wilko and Homebase customer data accessed in cyberattack",
-   "link": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack",
-   "kaynak": "ITV News",
-   "tarih": "2026-12-15",
-   "ozet": "The Range, Wilko ve Homebase markalarının sahibi CDS Superstores, siber saldırıda müşterilerin ad, iletişim ve sipariş bilgilerine erişildiğini, The Range'de bazı kart bilgilerinin de etkilendiğini açıkladı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CDS Superstores",
-    "The Range",
-    "Wilko",
-    "Homebase"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "ITV News",
-     "link": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack"
-    },
-    {
-     "ad": "Retail Gazette",
-     "link": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
-    },
-    {
-     "ad": "SC Media",
-     "link": "https://www.scworld.com/brief/cds-superstores-discloses-cyberattack-affecting-customer-data"
-    }
-   ],
-   "bulundu": "2026-12-20T08:12:00Z"
-  },
-  {
    "id": "google-project-zero-linux-cekirdegi-acigi-yeni-tetikleme",
    "baslik": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -2225,32 +2465,6 @@
    "bulundu": "2026-12-20T06:17:00Z"
   },
   {
-   "id": "sahte-meta-muse-uygulamalari-app-store-facebook",
-   "baslik": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-19",
-   "ozet": "Apple App Store'da Meta Muse adını taşıyan beş sahte uygulamanın, iki aşamalı doğrulamaya rağmen kullanıcıların Facebook hesaplarını ele geçirdiği bildirildi.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Apple",
-    "Meta",
-    "Facebook"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-    }
-   ],
-   "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
    "id": "apache-traffic-server-39-acik",
    "baslik": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -2270,31 +2484,6 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
-    }
-   ],
-   "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
-   "id": "litellm-proxy-kritik-aciklar-yz-api-anahtarlari",
-   "baslik": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-18",
-   "ozet": "Yapay zekâ ağ geçidi olarak kullanılan LiteLLM'deki kritik açıklar, saldırganların yönetici yetkisi ele geçirmesine ve kayıtlı yapay zekâ sağlayıcısı erişim anahtarlarını okumasına olanak tanıyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "LiteLLM"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     }
    ],
    "bulundu": "2026-12-19T14:07:24Z"
@@ -2336,6 +2525,41 @@
    "bulundu": "2026-12-19T14:07:24Z"
   },
   {
+   "id": "certik-2026-kripto-saldiri-kayiplari-rekor",
+   "baslik": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+   "kaynak": "Decrypt",
+   "tarih": "",
+   "ozet": "2026'da kripto para sektörüne yönelik saldırılardaki kayıplar yaklaşık 10 milyar dolarla rekor kırdı; kayıpların önemli bölümü Binance saldırısından, çalınan tutarın çoğu Kuzey Kore bağlantılı gruplardan kaynaklandı.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CertiK",
+    "Binance"
+   ],
+   "ulkeler": [
+    "KP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Decrypt",
+     "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+    },
+    {
+     "ad": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik"
+    },
+    {
+     "ad": "The Record",
+     "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+    }
+   ],
+   "bulundu": "2026-12-19T14:07:24Z"
+  },
+  {
    "id": "efe-isik-projesi-ingiltere-ncsc-dikkati",
    "baslik": "19 yaşındaki Efe Işık'ın projesi İngilizlerin radarında",
    "link": "https://siberbulten.com/sektorel/trky/19-yasindaki-efe-isikin-projesi-ingilizlerin-radarinda/",
@@ -2365,6 +2589,31 @@
    "bulundu": "2026-12-19T14:07:24Z"
   },
   {
+   "id": "litellm-proxy-kritik-aciklar-yz-api-anahtarlari",
+   "baslik": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-18",
+   "ozet": "Yapay zekâ ağ geçidi olarak kullanılan LiteLLM'deki kritik açıklar, saldırganların yönetici yetkisi ele geçirmesine ve kayıtlı yapay zekâ sağlayıcısı erişim anahtarlarını okumasına olanak tanıyor.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "LiteLLM"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    }
+   ],
+   "bulundu": "2026-12-19T14:07:24Z"
+  },
+  {
    "id": "microsoft-guvenlik-taramasi-azure-kesintisi",
    "baslik": "Microsoft Security Scan Triggered Major Azure Outage",
    "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
@@ -2385,56 +2634,6 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
-    }
-   ],
-   "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
-   "id": "suomirat-rust-arka-kapi-clickfix",
-   "baslik": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-18",
-   "ozet": "Rust diliyle yazılan ve kendini yayabilen yeni SUOMIRAT arka kapısı, ele geçirilmiş WordPress sitelerindeki ClickFix tuzaklarıyla kullanıcılara bulaştırılıyor.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "SUOMIRAT",
-    "WordPress"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-    }
-   ],
-   "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
-   "id": "servicenow-yz-platformu-kritik-acik-aktif-istismar",
-   "baslik": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-18",
-   "ozet": "ServiceNow'un yapay zekâ platformundaki kritik açık, kimlik doğrulaması gerektirmeden kod çalıştırılmasına olanak tanıyor; açığın yama yayımlanmadan önce sınırlı saldırılarda istismar edildiği bildirildi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ServiceNow"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
     }
    ],
    "bulundu": "2026-12-19T14:07:24Z"
@@ -2473,36 +2672,77 @@
    "bulundu": "2026-12-19T14:07:24Z"
   },
   {
-   "id": "certik-2026-kripto-saldiri-kayiplari-rekor",
-   "baslik": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "kaynak": "Decrypt",
-   "tarih": "",
-   "ozet": "2026'da kripto para sektörüne yönelik saldırılardaki kayıplar yaklaşık 10 milyar dolarla rekor kırdı; kayıpların önemli bölümü Binance saldırısından, çalınan tutarın çoğu Kuzey Kore bağlantılı gruplardan kaynaklandı.",
-   "onem": 3,
-   "tur": "rapor",
+   "id": "sahte-meta-muse-uygulamalari-app-store-facebook",
+   "baslik": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-19",
+   "ozet": "Apple App Store'da Meta Muse adını taşıyan beş sahte uygulamanın, iki aşamalı doğrulamaya rağmen kullanıcıların Facebook hesaplarını ele geçirdiği bildirildi.",
+   "onem": 2,
+   "tur": "diger",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "CertiK",
-    "Binance"
+    "Apple",
+    "Meta",
+    "Facebook"
    ],
-   "ulkeler": [
-    "KP"
-   ],
+   "ulkeler": [],
    "kaynaklar": [
     {
-     "ad": "Decrypt",
-     "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
-    },
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    }
+   ],
+   "bulundu": "2026-12-19T14:07:24Z"
+  },
+  {
+   "id": "servicenow-yz-platformu-kritik-acik-aktif-istismar",
+   "baslik": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-18",
+   "ozet": "ServiceNow'un yapay zekâ platformundaki kritik açık, kimlik doğrulaması gerektirmeden kod çalıştırılmasına olanak tanıyor; açığın yama yayımlanmadan önce sınırlı saldırılarda istismar edildiği bildirildi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "ServiceNow"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
     {
-     "ad": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik"
-    },
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    }
+   ],
+   "bulundu": "2026-12-19T14:07:24Z"
+  },
+  {
+   "id": "suomirat-rust-arka-kapi-clickfix",
+   "baslik": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-18",
+   "ozet": "Rust diliyle yazılan ve kendini yayabilen yeni SUOMIRAT arka kapısı, ele geçirilmiş WordPress sitelerindeki ClickFix tuzaklarıyla kullanıcılara bulaştırılıyor.",
+   "onem": 2,
+   "tur": "diger",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "SUOMIRAT",
+    "WordPress"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
     {
-     "ad": "The Record",
-     "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
     }
    ],
    "bulundu": "2026-12-19T14:07:24Z"
@@ -2599,6 +2839,30 @@
    "bulundu": "2026-12-19T10:06:00Z"
   },
   {
+   "id": "govee-akilli-isiklar-14-7-milyon-kullanici-acik",
+   "baslik": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
+   "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
+   "kaynak": "Security Affairs",
+   "tarih": "",
+   "ozet": "Govee akıllı aydınlatma ürünlerinde tespit edilen güvenlik açıklarının, yaklaşık 14,7 milyon kullanıcının cihazlarını saldırganlara açık hâle getirebileceği bildirildi.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Govee"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html"
+    }
+   ],
+   "bulundu": "2026-12-19T08:07:00Z"
+  },
+  {
    "id": "quest-diagnostics-veri-ihlali-2-45-milyon-hasta",
    "baslik": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -2651,30 +2915,6 @@
    "bulundu": "2026-12-19T08:07:00Z"
   },
   {
-   "id": "govee-akilli-isiklar-14-7-milyon-kullanici-acik",
-   "baslik": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
-   "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
-   "kaynak": "Security Affairs",
-   "tarih": "",
-   "ozet": "Govee akıllı aydınlatma ürünlerinde tespit edilen güvenlik açıklarının, yaklaşık 14,7 milyon kullanıcının cihazlarını saldırganlara açık hâle getirebileceği bildirildi.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Govee"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html"
-    }
-   ],
-   "bulundu": "2026-12-19T08:07:00Z"
-  },
-  {
    "id": "candiru-wechat-tiklamasiz-saldiri-zinciri-citizen-lab",
    "baslik": "Rapor: İsrailli casus yazılım şirketi Candiru, Android güvenlik açığıyla WeChat kullanıcılarını hedef aldı",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325",
@@ -2702,6 +2942,46 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325"
+    }
+   ],
+   "bulundu": "2026-12-19T06:18:00Z"
+  },
+  {
+   "id": "cisa-kev-10-yeni-acik-mitel-micollab-18-aralik",
+   "baslik": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
+   "tarih": "2026-12-18",
+   "ozet": "CISA, Mitel MiCollab ve MiVoice ürünlerinde saldırılarda kullanılan açıklar başta olmak üzere Danfoss ve Vates ürünlerini de etkileyen 10 güvenlik açığını aktif istismar kataloğuna ekledi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CISA",
+    "Mitel",
+    "Danfoss",
+    "Vates",
+    "CVE-2026-146888"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
     }
    ],
    "bulundu": "2026-12-19T06:18:00Z"
@@ -2783,106 +3063,34 @@
    "bulundu": "2026-12-19T06:18:00Z"
   },
   {
-   "id": "cisa-kev-10-yeni-acik-mitel-micollab-18-aralik",
-   "baslik": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
-   "tarih": "2026-12-18",
-   "ozet": "CISA, Mitel MiCollab ve MiVoice ürünlerinde saldırılarda kullanılan açıklar başta olmak üzere Danfoss ve Vates ürünlerini de etkileyen 10 güvenlik açığını aktif istismar kataloğuna ekledi.",
-   "onem": 4,
-   "tur": "acik",
+   "id": "abd-dort-eyalet-yz-sirketlerine-guvenlik-davasi",
+   "baslik": "Four states sue American, Chinese AI giants, demand independent safety oversight",
+   "link": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/",
+   "kaynak": "The Daily Record",
+   "tarih": "2026-12-16",
+   "ozet": "ABD'nin dört eyaleti; OpenAI, Anthropic, Meta ve Alphabet ile bazı Çinli yapay zekâ şirketlerine dava açarak yüksek riskli modeller için bağımsız güvenlik denetimi talep etti.",
+   "onem": 2,
+   "tur": "mevzuat",
    "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CISA",
-    "Mitel",
-    "Danfoss",
-    "Vates",
-    "CVE-2026-146888"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-    }
-   ],
-   "bulundu": "2026-12-19T06:18:00Z"
-  },
-  {
-   "id": "drupal-json-api-ikinci-acik-aktif-istismar-anthropic",
-   "baslik": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-18",
-   "ozet": "Anthropic'in yapay zekâ tabanlı tarayıcısının bulduğu ikinci Drupal açığı aktif olarak istismar edilmektedir; JSON:API modülündeki yetkilendirme eksikliği, kimlik doğrulaması olmadan gizli verilere erişim imkânı sağlamaktadır.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
     "yapay_zeka"
    ],
    "varliklar": [
-    "Drupal",
+    "OpenAI",
     "Anthropic",
-    "CVE-2026-154269"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    }
-   ],
-   "bulundu": "2026-12-18T15:18:00Z"
-  },
-  {
-   "id": "storm-3358-yz-ajani-artex-kredi-kuruluslari",
-   "baslik": "Storm-3358 uses Hermes AI agent and ARTEX to target lenders in India, Nigeria, Indonesia and the Philippines",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-17",
-   "ozet": "Kamboçya merkezli Storm-3358 grubu, Hermes yapay zekâ ajanı ve ARTEX saldırı çerçevesini kullanarak Hindistan, Nijerya, Endonezya ve Filipinler'deki kredi kuruluşlarını hedef aldı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Storm-3358",
-    "ARTEX",
-    "Flare",
-    "Microsoft"
+    "Meta",
+    "Alphabet"
    ],
    "ulkeler": [
-    "IN",
-    "NG",
-    "ID",
-    "PH",
-    "KH"
+    "US"
    ],
    "kaynaklar": [
     {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+     "ad": "The Daily Record",
+     "link": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/"
+    },
+    {
+     "ad": "Boston Globe",
+     "link": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
     }
    ],
    "bulundu": "2026-12-18T15:18:00Z"
@@ -2911,6 +3119,37 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    }
+   ],
+   "bulundu": "2026-12-18T15:18:00Z"
+  },
+  {
+   "id": "drupal-json-api-ikinci-acik-aktif-istismar-anthropic",
+   "baslik": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-18",
+   "ozet": "Anthropic'in yapay zekâ tabanlı tarayıcısının bulduğu ikinci Drupal açığı aktif olarak istismar edilmektedir; JSON:API modülündeki yetkilendirme eksikliği, kimlik doğrulaması olmadan gizli verilere erişim imkânı sağlamaktadır.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Drupal",
+    "Anthropic",
+    "CVE-2026-154269"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     }
    ],
    "bulundu": "2026-12-18T15:18:00Z"
@@ -3009,37 +3248,60 @@
    "bulundu": "2026-12-18T15:18:00Z"
   },
   {
-   "id": "abd-dort-eyalet-yz-sirketlerine-guvenlik-davasi",
-   "baslik": "Four states sue American, Chinese AI giants, demand independent safety oversight",
-   "link": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/",
-   "kaynak": "The Daily Record",
-   "tarih": "2026-12-16",
-   "ozet": "ABD'nin dört eyaleti; OpenAI, Anthropic, Meta ve Alphabet ile bazı Çinli yapay zekâ şirketlerine dava açarak yüksek riskli modeller için bağımsız güvenlik denetimi talep etti.",
-   "onem": 2,
-   "tur": "mevzuat",
+   "id": "storm-3358-yz-ajani-artex-kredi-kuruluslari",
+   "baslik": "Storm-3358 uses Hermes AI agent and ARTEX to target lenders in India, Nigeria, Indonesia and the Philippines",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-17",
+   "ozet": "Kamboçya merkezli Storm-3358 grubu, Hermes yapay zekâ ajanı ve ARTEX saldırı çerçevesini kullanarak Hindistan, Nijerya, Endonezya ve Filipinler'deki kredi kuruluşlarını hedef aldı.",
+   "onem": 3,
+   "tur": "yz",
    "gruplar": [
+    "siber",
     "yapay_zeka"
    ],
    "varliklar": [
-    "OpenAI",
-    "Anthropic",
-    "Meta",
-    "Alphabet"
+    "Storm-3358",
+    "ARTEX",
+    "Flare",
+    "Microsoft"
    ],
    "ulkeler": [
-    "US"
+    "IN",
+    "NG",
+    "ID",
+    "PH",
+    "KH"
    ],
    "kaynaklar": [
     {
-     "ad": "The Daily Record",
-     "link": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/"
-    },
-    {
-     "ad": "Boston Globe",
-     "link": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
     }
    ],
    "bulundu": "2026-12-18T15:18:00Z"
+  },
+  {
+   "id": "16-zararli-kodlama-eklentisi-gelistirici-kimlik-bilgileri",
+   "baslik": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+   "link": "https://cybersecuritynews.com/16-coding-extensions/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Saldırganlar, 16 kodlama eklentisine gizledikleri zararlı yazılımla geliştiricilerin kimlik bilgilerini ve kaynak kodlarını çalmayı hedefledi; olay, yazılım tedarik zinciri riskini bir kez daha gündeme getirdi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/16-coding-extensions/"
+    }
+   ],
+   "bulundu": "2026-12-18T14:12:00Z"
   },
   {
    "id": "batman-merkezli-6-ilde-sahte-ilan-dolandiriciligi-13-gozalti",
@@ -3106,28 +3368,6 @@
    "bulundu": "2026-12-18T14:12:00Z"
   },
   {
-   "id": "16-zararli-kodlama-eklentisi-gelistirici-kimlik-bilgileri",
-   "baslik": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
-   "link": "https://cybersecuritynews.com/16-coding-extensions/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Saldırganlar, 16 kodlama eklentisine gizledikleri zararlı yazılımla geliştiricilerin kimlik bilgilerini ve kaynak kodlarını çalmayı hedefledi; olay, yazılım tedarik zinciri riskini bir kez daha gündeme getirdi.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/16-coding-extensions/"
-    }
-   ],
-   "bulundu": "2026-12-18T14:12:00Z"
-  },
-  {
    "id": "iran-sahte-atlantic-council-cbs-siteleri-arka-kapi",
    "baslik": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
@@ -3183,35 +3423,6 @@
    "bulundu": "2026-12-18T14:12:00Z"
   },
   {
-   "id": "sonicwall-sma1000-kritik-acik-istismar-girisimleri",
-   "baslik": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-18",
-   "ozet": "SonicWall, SMA 1000 serisi uzaktan erişim cihazlarının yönetim arayüzündeki kritik kimlik doğrulama atlatma açığına yönelik istismar girişimleri tespit ettiğini bildirdi ve acil güncelleme önerdi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "SonicWall",
-    "Shadowserver"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-    }
-   ],
-   "bulundu": "2026-12-18T10:14:00Z"
-  },
-  {
    "id": "abd-bankalari-yz-saldirilari-siber-guvenlik-guclendirme",
    "baslik": "US banks scramble to strengthen cybersecurity as AI drives attacks",
    "link": "https://securityboulevard.com/2026/12/us-banks-scramble-to-strengthen-cybersecurity-as-ai-drives-attacks/",
@@ -3240,6 +3451,35 @@
     {
      "ad": "CBS Austin",
      "link": "https://cbsaustin.com/news/nation-world/banks-confront-growing-risks-as-ai-reshapes-cybersecurity-threats-financial-system-cyberattacks-encryption-federal-reserve"
+    }
+   ],
+   "bulundu": "2026-12-18T10:14:00Z"
+  },
+  {
+   "id": "sonicwall-sma1000-kritik-acik-istismar-girisimleri",
+   "baslik": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-18",
+   "ozet": "SonicWall, SMA 1000 serisi uzaktan erişim cihazlarının yönetim arayüzündeki kritik kimlik doğrulama atlatma açığına yönelik istismar girişimleri tespit ettiğini bildirdi ve acil güncelleme önerdi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "SonicWall",
+    "Shadowserver"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
     }
    ],
    "bulundu": "2026-12-18T10:14:00Z"
@@ -3279,38 +3519,31 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
-   "id": "cisa-kev-uc-yeni-acik-17-aralik",
-   "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
+   "id": "booking-com-ucuncu-taraf-kimlik-dogrulama-ihlali",
+   "baslik": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "kaynak": "BleepingComputer",
    "tarih": "2026-12-17",
-   "ozet": "CISA, Ping Identity PingAM, Barracuda e-posta güvenlik ağ geçidi ve Drupal çekirdeğinde aktif olarak istismar edilen üç açığı kataloğuna ekledi; federal kurumların bunları 20 Aralık'a kadar kapatması gerekiyor.",
-   "onem": 4,
-   "tur": "acik",
+   "ozet": "Booking.com, kimlik doğrulama hizmeti aldığı üçüncü taraf bir sağlayıcıda ihlal yaşandığını duyurdu; kimlik belgesi bilgileri, doğrulama görselleri ve sonuçlarının açığa çıkmış olabileceği belirtildi.",
+   "onem": 3,
+   "tur": "sizinti",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "CISA",
-    "Ping Identity",
-    "Barracuda",
-    "Drupal"
+    "Booking.com"
    ],
    "ulkeler": [
-    "US"
+    "NL"
    ],
    "kaynaklar": [
     {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
     },
     {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+     "ad": "Techaeris",
+     "link": "https://techaeris.com/2026/12/21/booking-com-data-breach/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -3343,93 +3576,38 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
-   "id": "booking-com-ucuncu-taraf-kimlik-dogrulama-ihlali",
-   "baslik": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "kaynak": "BleepingComputer",
+   "id": "cisa-kev-uc-yeni-acik-17-aralik",
+   "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
    "tarih": "2026-12-17",
-   "ozet": "Booking.com, kimlik doğrulama hizmeti aldığı üçüncü taraf bir sağlayıcıda ihlal yaşandığını duyurdu; kimlik belgesi bilgileri, doğrulama görselleri ve sonuçlarının açığa çıkmış olabileceği belirtildi.",
-   "onem": 3,
-   "tur": "sizinti",
+   "ozet": "CISA, Ping Identity PingAM, Barracuda e-posta güvenlik ağ geçidi ve Drupal çekirdeğinde aktif olarak istismar edilen üç açığı kataloğuna ekledi; federal kurumların bunları 20 Aralık'a kadar kapatması gerekiyor.",
+   "onem": 4,
+   "tur": "acik",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "Booking.com"
+    "CISA",
+    "Ping Identity",
+    "Barracuda",
+    "Drupal"
    ],
    "ulkeler": [
-    "NL"
+    "US"
    ],
    "kaynaklar": [
     {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
-    {
-     "ad": "Techaeris",
-     "link": "https://techaeris.com/2026/12/21/booking-com-data-breach/"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "turk-telekom-yz-destekli-siber-kalkan",
-   "baslik": "Türk Telekom savunmasını yapay zeka ile güçlendiriyor",
-   "link": "https://www.yeniasir.com.tr/yasam/2026/12/15/turk-telekom-savunmasini-yapay-zeka-ile-guclendiriyor",
-   "kaynak": "Yeni Asır",
-   "tarih": "2026-12-15",
-   "ozet": "Türk Telekom, yapay zekâ destekli siber güvenlik altyapısıyla bir ayda binlerce siber saldırıyı engellediğini açıkladı ve savunma kapasitesini yapay zekâ ile güçlendirdiğini duyurdu.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Türk Telekom"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Yeni Asır",
-     "link": "https://www.yeniasir.com.tr/yasam/2026/12/15/turk-telekom-savunmasini-yapay-zeka-ile-guclendiriyor"
-    },
-    {
-     "ad": "Daily Sabah",
-     "link": "https://www.dailysabah.com/business/tech/turk-telekom-builds-ai-powered-shield-against-rising-cyber-threats"
-    },
-    {
-     "ad": "Takvim",
-     "link": "https://www.takvim.com.tr/teknoloji/turk-telekomdan-yapay-zeka-destekli-siber-kalkan-6481415"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "yz-uretimli-bitcoin-ethereum-kriptografi-saldirisi",
-   "baslik": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Bitcoin ve Ethereum'un kullandığı kriptografiye yönelik, yapay zekâ ile üretilmiş bir saldırı yöntemi kamuoyuyla paylaşıldı; uzmanlar yöntemin şimdilik pratikte uygulanabilir olmadığını belirtiyor.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
     {
      "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -3484,6 +3662,42 @@
    "bulundu": "2026-12-18T09:20:00Z"
   },
   {
+   "id": "turk-telekom-yz-destekli-siber-kalkan",
+   "baslik": "Türk Telekom savunmasını yapay zeka ile güçlendiriyor",
+   "link": "https://www.yeniasir.com.tr/yasam/2026/12/15/turk-telekom-savunmasini-yapay-zeka-ile-guclendiriyor",
+   "kaynak": "Yeni Asır",
+   "tarih": "2026-12-15",
+   "ozet": "Türk Telekom, yapay zekâ destekli siber güvenlik altyapısıyla bir ayda binlerce siber saldırıyı engellediğini açıkladı ve savunma kapasitesini yapay zekâ ile güçlendirdiğini duyurdu.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Türk Telekom"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yeni Asır",
+     "link": "https://www.yeniasir.com.tr/yasam/2026/12/15/turk-telekom-savunmasini-yapay-zeka-ile-guclendiriyor"
+    },
+    {
+     "ad": "Daily Sabah",
+     "link": "https://www.dailysabah.com/business/tech/turk-telekom-builds-ai-powered-shield-against-rising-cyber-threats"
+    },
+    {
+     "ad": "Takvim",
+     "link": "https://www.takvim.com.tr/teknoloji/turk-telekomdan-yapay-zeka-destekli-siber-kalkan-6481415"
+    }
+   ],
+   "bulundu": "2026-12-18T09:20:00Z"
+  },
+  {
    "id": "whitearmor-kolombiya-bes-klinik-896-gb-veri",
    "baslik": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
    "link": "https://cybersecuritynews.com/whitearmor-hackers/",
@@ -3509,6 +3723,32 @@
     {
      "ad": "DeXpose",
      "link": "https://www.dexpose.io/whitearmor-strikes-momentum-holdings-colombian-clinics/"
+    }
+   ],
+   "bulundu": "2026-12-18T09:20:00Z"
+  },
+  {
+   "id": "yz-uretimli-bitcoin-ethereum-kriptografi-saldirisi",
+   "baslik": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Bitcoin ve Ethereum'un kullandığı kriptografiye yönelik, yapay zekâ ile üretilmiş bir saldırı yöntemi kamuoyuyla paylaşıldı; uzmanlar yöntemin şimdilik pratikte uygulanabilir olmadığını belirtiyor.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
@@ -3633,6 +3873,46 @@
    "bulundu": "2026-12-18T08:17:00Z"
   },
   {
+   "id": "alberta-hukumeti-siber-saldiri-azur-group",
+   "baslik": "Alberta Confirms Cyberattack Accessed Some Residents' Personal Information After Azur Group Leak Threat",
+   "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/",
+   "kaynak": "Breach News",
+   "tarih": "2026-12-16",
+   "ozet": "Kanada'nın Alberta eyalet hükümeti, siber saldırıda bazı vatandaş bilgilerine erişildiğini doğruladı; yaklaşık 350 bin kişinin etkilendiği tahmin edilirken Azur Group 523 GB veri çaldığını iddia ediyor.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Alberta Hükümeti",
+    "Azur Group",
+    "Kanada"
+   ],
+   "ulkeler": [
+    "CA"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "BreachNews",
+     "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/"
+    },
+    {
+     "ad": "BNN Bloomberg",
+     "link": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912"
+    },
+    {
+     "ad": "TRT Haber",
+     "link": "https://trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html"
+    }
+   ],
+   "bulundu": "2026-12-17T14:11:00Z"
+  },
+  {
    "id": "barracuda-esg-kritik-acik-aktif-istismar",
    "baslik": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
@@ -3698,71 +3978,6 @@
    "bulundu": "2026-12-17T14:11:00Z"
   },
   {
-   "id": "alberta-hukumeti-siber-saldiri-azur-group",
-   "baslik": "Alberta Confirms Cyberattack Accessed Some Residents' Personal Information After Azur Group Leak Threat",
-   "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/",
-   "kaynak": "Breach News",
-   "tarih": "2026-12-16",
-   "ozet": "Kanada'nın Alberta eyalet hükümeti, siber saldırıda bazı vatandaş bilgilerine erişildiğini doğruladı; yaklaşık 350 bin kişinin etkilendiği tahmin edilirken Azur Group 523 GB veri çaldığını iddia ediyor.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Alberta Hükümeti",
-    "Azur Group",
-    "Kanada"
-   ],
-   "ulkeler": [
-    "CA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BreachNews",
-     "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/"
-    },
-    {
-     "ad": "BNN Bloomberg",
-     "link": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912"
-    },
-    {
-     "ad": "TRT Haber",
-     "link": "https://trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html"
-    }
-   ],
-   "bulundu": "2026-12-17T14:11:00Z"
-  },
-  {
-   "id": "fastly-acik-istismari-duyurudan-once-basliyor",
-   "baslik": "Security advisories aren't always the starting gun for exploitation",
-   "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-17",
-   "ozet": "Fastly raporuna göre yeni açıklara yönelik istismar girişimleri duyurudan saatler sonra, bazen resmî duyurudan önce başlıyor; en çok taranan açıkların yüzde 65'i 2024 öncesine ait.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Fastly",
-    "Adobe Commerce"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/"
-    }
-   ],
-   "bulundu": "2026-12-17T12:15:00Z"
-  },
-  {
    "id": "abbott-kanser-tanilama-veri-ihlali-14-5-milyon",
    "baslik": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
@@ -3785,6 +4000,31 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+    }
+   ],
+   "bulundu": "2026-12-17T12:15:00Z"
+  },
+  {
+   "id": "fastly-acik-istismari-duyurudan-once-basliyor",
+   "baslik": "Security advisories aren't always the starting gun for exploitation",
+   "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-17",
+   "ozet": "Fastly raporuna göre yeni açıklara yönelik istismar girişimleri duyurudan saatler sonra, bazen resmî duyurudan önce başlıyor; en çok taranan açıkların yüzde 65'i 2024 öncesine ait.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Fastly",
+    "Adobe Commerce"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/"
     }
    ],
    "bulundu": "2026-12-17T12:15:00Z"
@@ -3856,34 +4096,6 @@
    "bulundu": "2026-12-17T12:15:00Z"
   },
   {
-   "id": "php-kritik-guvenlik-guncellemesi-17-aralik",
-   "baslik": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-17",
-   "ozet": "PHP, beşi kritik olmak üzere 15 güvenlik açığını gideren güncellemeler yayımladı; açıklardan ikisinin 20 yılı aşkın süredir fark edilmediği belirtildi. Yöneticilere hızla güncelleme yapmaları öneriliyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "PHP Vakfı"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html"
-    }
-   ],
-   "bulundu": "2026-12-17T10:13:00Z"
-  },
-  {
    "id": "ilovepdf-yetkisiz-erisim-kullanici-verileri",
    "baslik": "iLovePDF sufre una brecha de seguridad: nombres y correos de algunos usuarios podrían estar expuestos",
    "link": "https://wwwhatsnew.com/2026/12/15/ilovepdf-brecha-seguridad-nombres-correos-usuarios/",
@@ -3940,6 +4152,34 @@
     {
      "ad": "WOWT",
      "link": "https://wowt.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack"
+    }
+   ],
+   "bulundu": "2026-12-17T10:13:00Z"
+  },
+  {
+   "id": "php-kritik-guvenlik-guncellemesi-17-aralik",
+   "baslik": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-17",
+   "ozet": "PHP, beşi kritik olmak üzere 15 güvenlik açığını gideren güncellemeler yayımladı; açıklardan ikisinin 20 yılı aşkın süredir fark edilmediği belirtildi. Yöneticilere hızla güncelleme yapmaları öneriliyor.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "PHP Vakfı"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html"
     }
    ],
    "bulundu": "2026-12-17T10:13:00Z"
@@ -4005,311 +4245,6 @@
     }
    ],
    "bulundu": "2026-12-17T08:06:30Z"
-  },
-  {
-   "id": "oracle-aralik-2026-797-acik-yamasi",
-   "baslik": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-16",
-   "ozet": "Oracle, aralık ayı kritik güvenlik yaması paketiyle ürünlerindeki 797 güvenlik açığını giderdi; kurumların özellikle uzaktan istismar edilebilen açıklara öncelik vermesi öneriliyor.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Oracle"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "cisco-asa-ftd-cvss-10-vpn-acigi-aktif-istismar",
-   "baslik": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "Cisco, ASA ve FTD güvenlik duvarlarının VPN bileşeninde kimlik doğrulaması olmadan kök yetkisiyle kod çalıştırmaya imkân veren en yüksek önem derecesindeki açığın aktif olarak istismar edildiğini duyurdu.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Cisco",
-    "CVE-2026-131524",
-    "CISA"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-     "ad": "Siber Bülten",
-     "link": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "resy-rezervasyon-hizmeti-guvenlik-olayi",
-   "baslik": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-16",
-   "ozet": "Restoran rezervasyon hizmeti Resy, yaşanan güvenlik olayının ardından hizmetini geçici olarak erişime kapattı ve olayın kapsamına ilişkin incelemenin sürdüğünü açıkladı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Resy"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "julia-ci-sistemleri-ihlali-aws-pypi-anahtarlari",
-   "baslik": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "Saldırganlar Julia programlama dilinin sürekli entegrasyon sistemlerine sızarak bulut erişim anahtarlarını ve paket yayımlama belirteçlerini çaldı; yazılım tedarik zinciri riski doğdu.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Julia",
-    "AWS",
-    "PyPI"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "cisa-kev-22-yeni-acik-16-aralik",
-   "baslik": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
-   "tarih": "2026-12-16",
-   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı, aktif olarak istismar edildiğine dair kanıt bulunan 22 güvenlik açığını kataloğuna ekledi; federal kurumların bu açıkları belirlenen sürede kapatması gerekiyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CISA"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "gitlab-exiftool-kritik-acik-kod-calistirma",
-   "baslik": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "GitLab, özel hazırlanmış görsel dosyalarıyla sunucuda kod çalıştırılmasına imkân veren ExifTool kaynaklı kritik bir açığı giderdi; kendi sunucusunu işleten kurumlara güncelleme çağrısı yapıldı.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "GitLab",
-    "ExifTool"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "linux-dirty-wrap-yetki-yukseltme-istismari",
-   "baslik": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "Dirty Wrap adı verilen yeni bir istismar, yaygın Linux dağıtımlarında yetkisiz kullanıcıların kök yetkisi elde etmesine imkân tanıyor; sistem yöneticilerinin güncellemeleri hızla uygulaması öneriliyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Linux",
-    "Dirty Wrap"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "hostelworld-veri-ihlali-rezervasyon-bilgileri",
-   "baslik": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-16",
-   "ozet": "Konaklama rezervasyon platformu Hostelworld, yaşanan veri ihlalinde misafirlerin rezervasyon kayıtlarının ve iletişim bilgilerinin açığa çıktığını duyurdu.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Hostelworld"
-   ],
-   "ulkeler": [
-    "IE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "fortiweb-kritik-acik-sahte-yonetici-hesaplari",
-   "baslik": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-16",
-   "ozet": "Saldırganlar, Fortinet FortiWeb ürünündeki kritik açığı istismar ederek yapılandırma dosyalarını çalıyor ve yama sonrasında da kalıcı olan sahte yönetici hesapları oluşturarak iç uygulamalara sızıyor.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Fortinet",
-    "FortiWeb",
-    "CVE-2026-142383"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "redis-muhendisleri-github-hesaplari-imzalama-anahtari",
-   "baslik": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "Redis'in iki mühendisine ait GitHub hesapları ele geçirildi; saldırının paket imzalama anahtarını hedef aldığı ve müşteri veritabanı yedeklerinin de açığa çıktığı bildirildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Redis",
-    "GitHub"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
-  },
-  {
-   "id": "randreaper-uefi-silici-israil-savunma-sirketi",
-   "baslik": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-16",
-   "ozet": "RandReaper adlı yeni bir UEFI tabanlı veri silici zararlı yazılım, savunma sanayisiyle bağlantılı bir İsrail şirketini hedef alarak disklerdeki verileri kalıcı biçimde yok etmeye çalıştı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "RandReaper"
-   ],
-   "ulkeler": [
-    "IL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
-    }
-   ],
-   "bulundu": "2026-12-17T06:18:00Z"
   },
   {
    "id": "abd-adalet-bakanligi-acil-iletisim-sistemi-nemesiis-ihlali",
@@ -4381,6 +4316,66 @@
    "bulundu": "2026-12-17T06:18:00Z"
   },
   {
+   "id": "cisa-kev-22-yeni-acik-16-aralik",
+   "baslik": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
+   "tarih": "2026-12-16",
+   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı, aktif olarak istismar edildiğine dair kanıt bulunan 22 güvenlik açığını kataloğuna ekledi; federal kurumların bu açıkları belirlenen sürede kapatması gerekiyor.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CISA"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "bulundu": "2026-12-17T06:18:00Z"
+  },
+  {
+   "id": "cisco-asa-ftd-cvss-10-vpn-acigi-aktif-istismar",
+   "baslik": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-16",
+   "ozet": "Cisco, ASA ve FTD güvenlik duvarlarının VPN bileşeninde kimlik doğrulaması olmadan kök yetkisiyle kod çalıştırmaya imkân veren en yüksek önem derecesindeki açığın aktif olarak istismar edildiğini duyurdu.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Cisco",
+    "CVE-2026-131524",
+    "CISA"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+     "ad": "Siber Bülten",
+     "link": "https://siberbulten.com/teknik/aciklik/zafiyet-gunlugu-18-aralik-cisco-asadaki-10-puanlik-acik-sahada-somuruluyor-barracuda-esgde-kasimdan-bu-yana-ucuncu-somuru/"
+    }
+   ],
+   "bulundu": "2026-12-17T06:18:00Z"
+  },
+  {
    "id": "dimon-smith-kongre-yz-siber-tehdit-uyarisi",
    "baslik": "JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat",
    "link": "https://axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress",
@@ -4414,61 +4409,63 @@
    "bulundu": "2026-12-17T06:18:00Z"
   },
   {
-   "id": "popup-maker-bildirim-akisi-wordpress-arka-kapi",
-   "baslik": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "id": "fortiweb-kritik-acik-sahte-yonetici-hesaplari",
+   "baslik": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
    "kaynak": "BleepingComputer",
-   "tarih": "2026-12-14",
-   "ozet": "Popup Maker eklentisinin bildirim akışı ele geçirilerek yönetici oturumları üzerinden sahte eklenti kuruldu; yaklaşık 300 bin WordPress sitesinin risk altında olduğu değerlendiriliyor.",
-   "onem": 3,
-   "tur": "saldiri",
+   "tarih": "2026-12-16",
+   "ozet": "Saldırganlar, Fortinet FortiWeb ürünündeki kritik açığı istismar ederek yapılandırma dosyalarını çalıyor ve yama sonrasında da kalıcı olan sahte yönetici hesapları oluşturarak iç uygulamalara sızıyor.",
+   "onem": 4,
+   "tur": "acik",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "WordPress",
-    "Popup Maker",
-    "Wordfence"
+    "Fortinet",
+    "FortiWeb",
+    "CVE-2026-142383"
    ],
    "ulkeler": [],
    "kaynaklar": [
     {
      "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
     }
    ],
-   "bulundu": "2026-12-16T14:12:00Z"
+   "bulundu": "2026-12-17T06:18:00Z"
   },
   {
-   "id": "zotero-mcp-sunucusu-ele-gecirilmis-surum-zararli",
-   "baslik": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "id": "gitlab-exiftool-kritik-acik-kod-calistirma",
+   "baslik": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
    "kaynak": "The Hacker News",
-   "tarih": "2026-12-14",
-   "ozet": "Yapay zekâ asistanlarıyla kullanılan zotero-mcp-server paketinin bakımcı hesabı ele geçirildi; yayımlanan 0.18.1 sürümü Windows ve macOS sistemlerine zararlı yazılım bulaştırdı.",
-   "onem": 3,
-   "tur": "saldiri",
+   "tarih": "2026-12-16",
+   "ozet": "GitLab, özel hazırlanmış görsel dosyalarıyla sunucuda kod çalıştırılmasına imkân veren ExifTool kaynaklı kritik bir açığı giderdi; kendi sunucusunu işleten kurumlara güncelleme çağrısı yapıldı.",
+   "onem": 2,
+   "tur": "acik",
    "gruplar": [
-    "siber",
-    "yapay_zeka"
+    "siber"
    ],
    "varliklar": [
-    "Zotero",
-    "PyPI",
-    "Endor Labs"
+    "GitLab",
+    "ExifTool"
    ],
    "ulkeler": [],
    "kaynaklar": [
     {
      "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
-    },
-    {
-     "ad": "Endor Labs",
-     "link": "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper"
+     "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
     }
    ],
-   "bulundu": "2026-12-16T14:12:00Z"
+   "bulundu": "2026-12-17T06:18:00Z"
   }
  ]
 }
