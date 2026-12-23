@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-23T12:20:00Z",
-  "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-23T14:10:00Z",
+  "sonDurum": "23 arama, 2 yeni, 8 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-23T12:18:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken kamuya açık reklam ekranlarının ele geçirilmesi, turizm sektöründeki veri ihlalleri ve kamu ile savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar; bulut hizmeti sağlayıcıları, iş ortakları ve yazılım geliştirme altyapıları üzerinden aynı anda çok sayıda kurumu etkileyebilmekte, daha önce ele geçirilmiş ancak tamamen iptal edilmemiş erişim bilgileri saldırganlara yeniden giriş imkânı sağlamaktadır. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi, ele geçirilmiş olabilecek parola ve erişim anahtarlarının yenilenmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-23T14:09:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken kamuya açık reklam ekranlarının ele geçirilmesi, turizm sektöründeki veri ihlalleri, kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri ile yaygın kullanılan web yazılımlarındaki kritik açıklara ilişkin ulusal uyarılar, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar; bulut hizmeti sağlayıcıları, iş ortakları ve yazılım geliştirme altyapıları üzerinden aynı anda çok sayıda kurumu etkileyebilmekte, bazı ülkelerde kamu kurumları ve düzenleyici otoriteler çevrim içi hizmetlerini önleyici olarak askıya almak zorunda kalmaktadır. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi, ele geçirilmiş olabilecek parola ve erişim anahtarlarının yenilenmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
   "one": [
    "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
    "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
@@ -16,29 +16,59 @@
  },
  "haberler": [
   {
-   "id": "scylladb-silinmis-jenkins-kimlik-bilgileriyle-yeniden-erisim",
-   "baslik": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "ScyllaDB'ye yönelik ihlalde saldırganın, şirketin Jenkins sunucusundan daha önce sildiği çalınmış kimlik bilgilerini kullanarak sistemlere yeniden eriştiği bildirildi.",
-   "onem": 2,
+   "id": "asic-cevrim-ici-sistemler-siber-saldiri-askiya-alindi",
+   "baslik": "Avustralya Menkul Kıymetler ve Yatırım Komisyonu, siber saldırılara karşı sistemlerini askıya aldı",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-23",
+   "ozet": "Avustralya Menkul Kıymetler ve Yatırım Komisyonu, ülkede son haftalarda 60'tan fazla kuruluşu etkileyen siber saldırılar nedeniyle çevrim içi sistemlerini önleyici tedbir olarak 4 Ocak'a kadar kapattı.",
+   "onem": 3,
    "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "ScyllaDB",
-    "Jenkins"
+    "ASIC",
+    "ASD",
+    "Avustralya"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "AU"
+   ],
    "kaynaklar": [
     {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249"
     }
    ],
-   "bulundu": "2026-12-23T12:16:00Z"
+   "bulundu": "2026-12-23T14:07:00Z"
+  },
+  {
+   "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
+   "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
+   "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
+   "kaynak": "Security Affairs",
+   "tarih": "",
+   "ozet": "Almanya'da polis, yapay zekâ destekli bir karanlık ağ uyuşturucu pazarını işlettiği belirtilen bir genç hakkında soruşturma yürütüyor.",
+   "onem": 2,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Almanya"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html"
+    }
+   ],
+   "bulundu": "2026-12-23T14:07:00Z"
   },
   {
    "id": "aa-2026-yz-ile-hizlanan-siber-saldirilar-degerlendirmesi",
@@ -61,6 +91,31 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi/4168176"
+    }
+   ],
+   "bulundu": "2026-12-23T12:16:00Z"
+  },
+  {
+   "id": "scylladb-silinmis-jenkins-kimlik-bilgileriyle-yeniden-erisim",
+   "baslik": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "ScyllaDB'ye yönelik ihlalde saldırganın, şirketin Jenkins sunucusundan daha önce sildiği çalınmış kimlik bilgilerini kullanarak sistemlere yeniden eriştiği bildirildi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ScyllaDB",
+    "Jenkins"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
     }
    ],
    "bulundu": "2026-12-23T12:16:00Z"
@@ -199,6 +254,10 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/"
     }
    ],
    "bulundu": "2026-12-23T08:12:30Z"
@@ -631,6 +690,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/defense-suppliers/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
     }
    ],
    "bulundu": "2026-12-22T14:10:00Z"
@@ -668,6 +731,10 @@
     {
      "ad": "Krebs on Security",
      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    },
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -1019,6 +1086,14 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
@@ -1179,6 +1254,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
@@ -1590,6 +1669,10 @@
     {
      "ad": "Anadolu Ajansı (Signpost)",
      "link": "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291"
+    },
+    {
+     "ad": "Anadolu Ajansı (Avrupa değerlendirmesi)",
+     "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-artan-siber-saldirilar-avrupanin-guvenligini-tehdit-ediyor/4168248"
     }
    ],
    "bulundu": "2026-12-21T10:16:00Z"
@@ -4367,16 +4450,20 @@
    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-17",
-   "ozet": "PHP, beşi kritik olmak üzere 15 güvenlik açığını gideren güncellemeler yayımladı; açıklardan ikisinin 20 yılı aşkın süredir fark edilmediği belirtildi. Yöneticilere hızla güncelleme yapmaları öneriliyor.",
-   "onem": 3,
+   "ozet": "PHP, beşi kritik olmak üzere 15 güvenlik açığını gideren güncellemeler yayımladı. Siber Güvenlik Başkanlığı, kimlik doğrulamasız uzaktan kod çalıştırmaya imkân veren açıklar için ulusal tarama başlatarak kurumları acil güncellemeye çağırdı.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
+    "turkiye",
     "siber"
    ],
    "varliklar": [
-    "PHP Vakfı"
+    "PHP Vakfı",
+    "Siber Güvenlik Başkanlığı"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "TR"
+   ],
    "kaynaklar": [
     {
      "ad": "The Hacker News",
@@ -4385,71 +4472,13 @@
     {
      "ad": "Security Affairs",
      "link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html"
+    },
+    {
+     "ad": "Daily Sabah",
+     "link": "https://www.dailysabah.com/business/tech/turkiye-launches-nationwide-cyber-alert-over-critical-php-flaws"
     }
    ],
    "bulundu": "2026-12-17T10:13:00Z"
-  },
-  {
-   "id": "omega-cevrim-ici-magaza-veri-ihlali",
-   "baslik": "OMEGA says hackers accessed customer data in breach",
-   "link": "https://mezha.net/eng/news/mezha-e072eaf712125b643da2eacd_omega_says_hackers",
-   "kaynak": "Mezha",
-   "tarih": "2026-12-17",
-   "ozet": "İsviçreli saat üreticisi OMEGA, çevrim içi mağazasını ödeme sağlayıcılarına bağlayan üçüncü taraf bileşendeki açık nedeniyle 2017-2021 dönemine ait sipariş verilerine yetkisiz erişildiğini açıkladı; kart bilgileri etkilenmedi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "OMEGA",
-    "Swatch Group"
-   ],
-   "ulkeler": [
-    "CH"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Mezha",
-     "link": "https://mezha.net/eng/news/mezha-e072eaf712125b643da2eacd_omega_says_hackers"
-    }
-   ],
-   "bulundu": "2026-12-17T08:06:30Z"
-  },
-  {
-   "id": "openai-gpt-6-cyber-nginx-istismari-calisma-aninda-uyarlama",
-   "baslik": "OpenAI shows GPT-6 Cyber adapting an NGINX exploit at runtime",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "kaynak": "OpenAI",
-   "tarih": "2026-12-15",
-   "ozet": "OpenAI, GPT-6 Cyber modelinin yoğun yük altındaki test sunucusunda NGINX açığına yönelik istismarı çalışma anında uyarlayarak her denemede kod çalıştırmayı başardığını açıkladı; geleneksel istismar betiği ise başarısız oldu.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "OpenAI",
-    "GPT-6 Cyber",
-    "NGINX"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "OpenAI",
-     "link": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
-     "ad": "Unite.AI",
-     "link": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"
-    },
-    {
-     "ad": "OpenAI (X)",
-     "link": "https://x.com/OpenAI/status/2132963443158511930"
-    }
-   ],
-   "bulundu": "2026-12-17T08:06:30Z"
   }
  ]
 }
