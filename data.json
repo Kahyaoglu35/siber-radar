@@ -2,45 +2,79 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-24T10:12:00Z",
-  "sonDurum": "22 arama, 4 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-24T12:25:00Z",
+  "sonDurum": "24 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-24T10:10:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken uluslararası bir gıda şirketinin yerel iştiraklerinde yaklaşık 126 bin kişiyi etkileyen veri ihlali, turizm sektöründeki benzer olaylar ve kamu ile savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ destekli otonom saldırı araçlarının yaygınlaştığı, olay müdahale taleplerinin kısa sürede katlanarak arttığı ve saldırganların hizmet sağlayıcılar, bulut ortamları ve finans kuruluşları üzerinden büyük hacimli verilere dakikalar içinde erişebildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kimlik bilgisi ve tedarik zinciri odaklı saldırıların yoğunlaşması ve ele geçirilen verilerin fidye amacıyla yayımlanması beklenmektedir. Bu çerçevede tatil süresince kullanılmayan sistemlerin geçici olarak kapatılması, hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi, olaylara müdahale edecek bir nöbet ekibinin belirlenmesi ve yedeklerin geri yüklenebilirliğinin test edilmesi önerilmektedir.",
+  "guncellendi": "2026-12-24T12:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yerli bir kripto varlık platformunun çevrim içi cüzdanlarından yaklaşık 13,6 milyon dolarlık varlığın çekilmesi, uluslararası bir gıda şirketinin yerel iştiraklerindeki veri ihlali ve kamu ile savunma kurumlarını hedef alan siber casusluk faaliyetleri, kişisel veri satışına ve dolandırıcılığa yönelik süren kolluk operasyonlarıyla birlikte değerlendirildiğinde finans, turizm ve kamu kurumları açısından doğrudan mali kayıp, hukuki yaptırım ve itibar kaybı riskinin arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının yaygınlaştığı ve saldırganların hizmet sağlayıcılar ile bulut ortamları üzerinden finans kuruluşlarına ve kamu sistemlerine kısa sürede erişebildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kimlik bilgisi ve tedarik zinciri odaklı saldırıların yoğunlaşması ve ele geçirilen verilerin fidye amacıyla yayımlanması beklenmektedir. Bu çerçevede tatil süresince kullanılmayan sistemlerin geçici olarak kapatılması, hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi ve olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
   "one": [
+   "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
    "kvkk-nespresso-turkiye-calisan-verileri-ihlali",
-   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
-   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti"
+   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik"
   ]
  },
  "haberler": [
   {
-   "id": "microsoft-yz-ajanlari-19-milyon-finans-kaydi",
-   "baslik": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
-   "link": "https://gbhackers.com/agentic-ai-attack",
-   "kaynak": "GBHackers",
-   "tarih": "2026-12-24",
-   "ozet": "Microsoft, internete açık saldırgan sunucularında otonom yapay zekâ ajanlarının finans kuruluşlarından yaklaşık 19,25 milyon müşteri kaydını dakikalar içinde dışarı aktardığını tespit etti.",
-   "onem": 3,
-   "tur": "yz",
+   "id": "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
+   "baslik": "Paribu’ya siber saldırı: 13,6 milyon dolarlık kaybı şirket karşılayacak",
+   "link": "https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak",
+   "kaynak": "egirişim",
+   "tarih": "2026-12-23",
+   "ozet": "Türkiye merkezli kripto platformu Paribu'nun sıcak cüzdanlarından 22 Aralık gecesi yaklaşık 13,6 milyon dolarlık varlık çekildi; şirket, kaybı karşılayacağını ve kullanıcıların etkilenmeyeceğini açıkladı.",
+   "onem": 5,
+   "tur": "saldiri",
    "gruplar": [
-    "siber",
-    "yapay_zeka"
+    "turkiye",
+    "siber"
    ],
    "varliklar": [
-    "Microsoft",
-    "ARTEX",
-    "CyberStrikeAI"
+    "Paribu"
    ],
-   "ulkeler": [],
+   "ulkeler": [
+    "TR"
+   ],
    "kaynaklar": [
     {
-     "ad": "GBHackers",
-     "link": "https://gbhackers.com/agentic-ai-attack"
+     "ad": "egirişim",
+     "link": "https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak"
+    },
+    {
+     "ad": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+    },
+    {
+     "ad": "CoinStats",
+     "link": "https://coinstats.app/news/38a817d5aa2268c82e17c253ce9b82cb1b68faf581cac8bd46688e74a26f719e_Was-Paribu-Hacked-Alleged-Transfer-of-128-Million-in-115-Minutes/"
     }
    ],
-   "bulundu": "2026-12-24T10:07:00Z"
+   "bulundu": "2026-12-24T12:21:00Z"
+  },
+  {
+   "id": "avustralya-istihdam-firmasi-siber-saldiri-25-bin-kisi",
+   "baslik": "Avustralya'da istihdam hizmeti sunan firmaya yönelik siber saldırıda 25 bin kişinin verisi çalındı",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "Avustralya'da istihdam hizmeti veren bir firmaya düzenlenen siber saldırıda yaklaşık 25 bin kişinin kişisel verileri çalındı.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Avustralya"
+   ],
+   "ulkeler": [
+    "AU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815"
+    }
+   ],
+   "bulundu": "2026-12-24T12:21:00Z"
   },
   {
    "id": "cloudflare-mudahale-cagrilari-yuzde-3000-artis",
@@ -116,6 +150,33 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    }
+   ],
+   "bulundu": "2026-12-24T10:07:00Z"
+  },
+  {
+   "id": "microsoft-yz-ajanlari-19-milyon-finans-kaydi",
+   "baslik": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
+   "link": "https://gbhackers.com/agentic-ai-attack",
+   "kaynak": "GBHackers",
+   "tarih": "2026-12-24",
+   "ozet": "Microsoft, internete açık saldırgan sunucularında otonom yapay zekâ ajanlarının finans kuruluşlarından yaklaşık 19,25 milyon müşteri kaydını dakikalar içinde dışarı aktardığını tespit etti.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "ARTEX",
+    "CyberStrikeAI"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "GBHackers",
+     "link": "https://gbhackers.com/agentic-ai-attack"
     }
    ],
    "bulundu": "2026-12-24T10:07:00Z"
@@ -392,35 +453,6 @@
     }
    ],
    "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
   },
   {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
@@ -1210,6 +1242,35 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -4391,62 +4452,6 @@
     {
      "ad": "Takvim",
      "link": "https://www.takvim.com.tr/teknoloji/turk-telekomdan-yapay-zeka-destekli-siber-kalkan-6481415"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "whitearmor-kolombiya-bes-klinik-896-gb-veri",
-   "baslik": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
-   "link": "https://cybersecuritynews.com/whitearmor-hackers/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "WhiteArmor adlı saldırgan grubun Kolombiya'daki beş klinikten 896 GB veri çaldığı ve bunlardan üçünde veritabanlarını sildiği bildirildi.",
-   "onem": 2,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "WhiteArmor"
-   ],
-   "ulkeler": [
-    "CO"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/whitearmor-hackers/"
-    },
-    {
-     "ad": "DeXpose",
-     "link": "https://www.dexpose.io/whitearmor-strikes-momentum-holdings-colombian-clinics/"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "yz-uretimli-bitcoin-ethereum-kriptografi-saldirisi",
-   "baslik": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Bitcoin ve Ethereum'un kullandığı kriptografiye yönelik, yapay zekâ ile üretilmiş bir saldırı yöntemi kamuoyuyla paylaşıldı; uzmanlar yöntemin şimdilik pratikte uygulanabilir olmadığını belirtiyor.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Bitcoin",
-    "Ethereum"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
