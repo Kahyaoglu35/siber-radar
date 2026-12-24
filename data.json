@@ -2,16 +2,16 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-24T09:20:00Z",
-  "sonDurum": "23 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-24T08:10:03Z",
+  "sonDurum": "22 arama, 8 yeni, 6 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-24T09:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik geniş kapsamlı kolluk operasyonları sürmekte; kamuya açık dijital ekranların ele geçirilmesi, turizm sektörü başta olmak üzere çeşitli şirketlerdeki veri ihlalleri ile kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırıların bulut hizmetleri, dış hizmet sağlayıcılar ve ödeme sayfaları üzerinden aynı anda çok sayıda kurumu etkilediği, finans sektöründe ise yüz milyonlarca avroya ulaşabilen kayıplara yol açtığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin ve yüksek tutarlı ödeme onay süreçlerinin gözden geçirilmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-24T08:10:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken kamuya açık dijital ekranların ele geçirilmesi, turizm başta olmak üzere çeşitli sektörlerdeki şirketlerde yaşanan veri ihlalleri ile kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırıların hizmet sağlayıcılar, bulut ortamları ve yazılım indirme kanalları üzerinden çok sayıda kurumu aynı anda etkilediği, yaygın kullanılan kurumsal yazılımlarda ise henüz kalıcı çözümü bulunmayan açıkların ortaya çıktığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kimlik bilgisi ve tedarik zinciri odaklı saldırıların yoğunlaşması beklenmektedir; birçok ülkenin siber güvenlik otoriteleri de bu yönde uyarı yayımlamıştır. Bu çerçevede tatil süresince kullanılmayan sistemlerin geçici olarak kapatılması, hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi, olaylara müdahale edecek bir nöbet ekibinin belirlenmesi ve yedeklerin geri yüklenebilirliğinin test edilmesi önerilmektedir.",
   "one": [
    "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
    "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
-   "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk"
+   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
   ]
  },
  "haberler": [
@@ -21,14 +21,16 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "kaynak": "CISA",
    "tarih": "2026-12-23",
-   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), aktif olarak istismar edildiği kanıtlanan dört yeni güvenlik açığını bilinen istismar edilen açıklar kataloğuna ekledi ve kurumlara hızla yama uygulamalarını önerdi.",
+   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Quantum CatDV ve Movable Type yazılımlarındaki aktif olarak istismar edilen dört açığı kataloğuna ekleyerek kurumlara hızla yama uygulamalarını önerdi.",
    "onem": 3,
    "tur": "acik",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "CISA"
+    "CISA",
+    "Quantum CatDV",
+    "Movable Type"
    ],
    "ulkeler": [
     "US"
@@ -37,6 +39,10 @@
     {
      "ad": "CISA",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-24T09:17:00Z"
@@ -75,6 +81,208 @@
     }
    ],
    "bulundu": "2026-12-24T09:17:00Z"
+  },
+  {
+   "id": "microsoft-smb-imzalama-yamasiz-acik-windows",
+   "baslik": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-24",
+   "ozet": "Microsoft, Windows 11 ve Windows Server'daki SMB imzalama korumasını etkisiz kılan ve henüz yaması bulunmayan bir açık için uyarı yayımladı; geçici önlemler önerildi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Windows Server"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "anthropic-yz-tarayici-21337-acik-yamalandi",
+   "baslik": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "Anthropic, yapay zekâ tabanlı açık kaynak tarayıcısının Ekim 2026'dan bu yana tespit ettiği 21.337 güvenlik açığının proje geliştiricileri tarafından giderildiğini açıkladı.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "yz-sizma-testi-araci-bes-indirme-sitesi-zararli",
+   "baslik": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "Bir saldırgan, yapay zekâ destekli sızma testi aracını kullanarak beş oyun ve yazılım indirme sitesini ele geçirdi; meşru dosyaları uzaktan erişim zararlısıyla değiştirdi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "dnssec-dogrulama-acigi-bind-knot-powerdns",
+   "baslik": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "BIND, Knot Resolver ve PowerDNS Recursor'daki bir DNSSEC doğrulama hatası, var olmayan alan adları için sahte yanıtların doğrulanmış olarak işaretlenmesine yol açabiliyordu.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "BIND",
+    "Knot Resolver",
+    "PowerDNS"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "mongodb-ops-manager-kritik-acik-yonetici-parolasi",
+   "baslik": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "MongoDB Ops Manager'daki kritik bir açık, açık kayıt özelliği etkin kurulumlarda kimlik doğrulaması olmayan saldırganların yönetici parolalarını sıfırlamasına imkân tanıyordu.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "MongoDB"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "grafana-sql-ifadeleri-kritik-kod-calistirma-acigi",
+   "baslik": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "Grafana, izleyici yetkisine sahip kullanıcıların tetikleyebildiği ve kod çalıştırmaya ya da hizmet kesintisine yol açabilen kritik bir SQL ifadeleri açığını yamaladı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Grafana"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "wa-sync-zararlisi-whatsapp-web-oturum-hirsizligi",
+   "baslik": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "Asya-Pasifik'teki küçük işletmeleri sahte faturalarla hedef alan WA Sync zararlısı, WhatsApp Web oturumlarını, tarayıcı çerezlerini ve kayıtlı parolaları çalıyor.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "WA Sync",
+    "WhatsApp"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
+  },
+  {
+   "id": "linux-cekirdegi-548-cve-tek-gunde",
+   "baslik": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-23",
+   "ozet": "Linux çekirdeği projesi tek günde 548 güvenlik açığı kaydı yayımladı; bunlar arasında yerel kullanıcıların çekirdek belleğini okumasına imkân veren 14 yıllık bir açık da bulunuyor.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Linux"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    }
+   ],
+   "bulundu": "2026-12-24T08:08:01Z"
   },
   {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
@@ -533,6 +741,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
     }
    ],
    "bulundu": "2026-12-23T06:18:00Z"
@@ -869,9 +1081,9 @@
    "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
    "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
    "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi yazılımındaki sıfır gün açığını istismar ederek sistemlerde gizli yönetici hesapları oluşturduğu tespit edildi.",
-   "onem": 2,
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
    "tur": "acik",
    "gruplar": [
     "siber"
@@ -885,6 +1097,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -1520,6 +1736,14 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816"
+    },
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/yasam/icisleri-bakanligi-duyurdu-15-ilde-siber-suclara-darbe-196-tutuklama-7726447"
+    },
+    {
+     "ad": "Milliyet",
+     "link": "https://www.milliyet.com.tr/sondakika/15-ilde-siber-suc-operasyonu-bungalov-ve-arac-kiralama-ilanlariyla-tuzak-kurdular-249-7726172"
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
@@ -3460,8 +3684,8 @@
    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-17",
-   "ozet": "AB'nin siber olaylara müdahale ekibi CERT-EU, yapay zekâ destekli saldırılardaki artış nedeniyle kurumlara yıl sonu tatilinde gereksiz sistemleri kapatmalarını ve nöbetçi müdahale ekibi bulundurmalarını önerdi.",
-   "onem": 2,
+   "ozet": "CERT-EU, FBI, CISA ve İtalya Ulusal Siber Güvenlik Ajansı, yapay zekâ destekli saldırılar nedeniyle kurumlara yıl sonu tatilinde gereksiz sistemleri kapatmalarını ve yedekleri test etmelerini önerdi.",
+   "onem": 3,
    "tur": "diger",
    "gruplar": [
     "siber",
@@ -3472,12 +3696,18 @@
     "Avrupa Birliği"
    ],
    "ulkeler": [
-    "BE"
+    "BE",
+    "US",
+    "IT"
    ],
    "kaynaklar": [
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+     "ad": "Newsweek",
+     "link": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174"
     }
    ],
    "bulundu": "2026-12-18T15:18:00Z"
@@ -4230,263 +4460,6 @@
     }
    ],
    "bulundu": "2026-12-18T08:17:00Z"
-  },
-  {
-   "id": "alberta-hukumeti-siber-saldiri-azur-group",
-   "baslik": "Alberta Confirms Cyberattack Accessed Some Residents' Personal Information After Azur Group Leak Threat",
-   "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/",
-   "kaynak": "Breach News",
-   "tarih": "2026-12-16",
-   "ozet": "Kanada'nın Alberta eyalet hükümeti, siber saldırıda bazı vatandaş bilgilerine erişildiğini doğruladı; yaklaşık 350 bin kişinin etkilendiği tahmin edilirken Azur Group 523 GB veri çaldığını iddia ediyor.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Alberta Hükümeti",
-    "Azur Group",
-    "Kanada"
-   ],
-   "ulkeler": [
-    "CA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BreachNews",
-     "link": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/"
-    },
-    {
-     "ad": "BNN Bloomberg",
-     "link": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912"
-    },
-    {
-     "ad": "TRT Haber",
-     "link": "https://trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html"
-    }
-   ],
-   "bulundu": "2026-12-17T14:11:00Z"
-  },
-  {
-   "id": "barracuda-esg-kritik-acik-aktif-istismar",
-   "baslik": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-17",
-   "ozet": "Barracuda, e-posta güvenlik ağ geçidi cihazlarındaki kritik komut enjeksiyonu açığının sınırlı sayıda cihazda istismar edildiğini doğruladı; bu, kasım ayından bu yana istismar edilen üçüncü açıktır.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Barracuda",
-    "Mandiant",
-    "CVE-2026-151754"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-    }
-   ],
-   "bulundu": "2026-12-17T14:11:00Z"
-  },
-  {
-   "id": "iis2bleed-acigi-aktif-istismar-microsoft-cisa",
-   "baslik": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-17",
-   "ozet": "Microsoft, IIS sunucularında yetkisiz kişilerin bellekteki gizli anahtarları okumasına imkân veren IIS2Bleed açığının aktif olarak istismar edildiğini doğruladı; CISA, kurumlara 19 Aralık'a kadar yama süresi verdi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "CISA",
-    "IIS2Bleed",
-    "CVE-2026-145705"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    }
-   ],
-   "bulundu": "2026-12-17T14:11:00Z"
-  },
-  {
-   "id": "abbott-kanser-tanilama-veri-ihlali-14-5-milyon",
-   "baslik": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-17",
-   "ozet": "Abbott'un eski adı Exact Sciences olan kanser tanılama birimine sesli oltalamayla düzenlenen saldırıda yaklaşık 14,5 milyon kişinin kimlik, finansal ve tıbbi verilerinin etkilendiği bildirildi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Abbott",
-    "Exact Sciences"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-    }
-   ],
-   "bulundu": "2026-12-17T12:15:00Z"
-  },
-  {
-   "id": "fastly-acik-istismari-duyurudan-once-basliyor",
-   "baslik": "Security advisories aren't always the starting gun for exploitation",
-   "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-17",
-   "ozet": "Fastly raporuna göre yeni açıklara yönelik istismar girişimleri duyurudan saatler sonra, bazen resmî duyurudan önce başlıyor; en çok taranan açıkların yüzde 65'i 2024 öncesine ait.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Fastly",
-    "Adobe Commerce"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/"
-    }
-   ],
-   "bulundu": "2026-12-17T12:15:00Z"
-  },
-  {
-   "id": "kvkk-nespresso-turkiye-calisan-verileri-ihlali",
-   "baslik": "KVKK'dan Açıklama: \"Nespresso Türkiye Çalışanlarının Verileri Sızdırıldı\"",
-   "link": "https://www.webtekno.com/kvkk-nespresso-turkiye-calisanlarinin-verileri-sizdirildi-h230809.html",
-   "kaynak": "Webtekno",
-   "tarih": "2026-12-17",
-   "ozet": "KVKK, Nestlé sistemlerine yönelik siber saldırıda Nespresso Türkiye'nin yaklaşık 985 çalışanına ait kimlik, iletişim, özlük ve sağlık verilerinin ele geçirildiğini duyurdu.",
-   "onem": 4,
-   "tur": "sizinti",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "KVKK",
-    "Nespresso Türkiye",
-    "Nestlé"
-   ],
-   "ulkeler": [
-    "TR",
-    "CH"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Webtekno",
-     "link": "https://www.webtekno.com/kvkk-nespresso-turkiye-calisanlarinin-verileri-sizdirildi-h230809.html"
-    }
-   ],
-   "bulundu": "2026-12-17T12:15:00Z"
-  },
-  {
-   "id": "protopterus-casus-yazilimi-azerbaycan-siyasi-tutuklu-yakinlari",
-   "baslik": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Citizen Lab, Azerbaycan'daki siyasi tutukluların yakınlarını insani yardım teklifi görünümlü tuzaklarla hedef alan, dosya çalan ve ses kaydeden yeni Protopterus casus yazılımını ortaya çıkardı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Protopterus",
-    "Citizen Lab",
-    "Azerbaycan"
-   ],
-   "ulkeler": [
-    "AZ"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
-    },
-    {
-     "ad": "CyberScoop",
-     "link": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/"
-    },
-    {
-     "ad": "The Record",
-     "link": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities"
-    }
-   ],
-   "bulundu": "2026-12-17T12:15:00Z"
-  },
-  {
-   "id": "ilovepdf-yetkisiz-erisim-kullanici-verileri",
-   "baslik": "iLovePDF sufre una brecha de seguridad: nombres y correos de algunos usuarios podrían estar expuestos",
-   "link": "https://wwwhatsnew.com/2026/12/15/ilovepdf-brecha-seguridad-nombres-correos-usuarios/",
-   "kaynak": "WWWhat's new",
-   "tarih": "2026-12-15",
-   "ozet": "İspanya merkezli çevrim içi PDF hizmeti iLovePDF, 3 Aralık'ta sistemlerine yetkisiz erişim yaşandığını ve bazı kullanıcıların ad ve e-posta adreslerinin kopyalanmış olabileceğini açıkladı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "iLovePDF"
-   ],
-   "ulkeler": [
-    "ES"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "WWWhat's new",
-     "link": "https://wwwhatsnew.com/2026/12/15/ilovepdf-brecha-seguridad-nombres-correos-usuarios/"
-    },
-    {
-     "ad": "Le Monde Informatique",
-     "link": "https://lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion"
-    },
-    {
-     "ad": "Xataka",
-     "link": "https://xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios"
-    }
-   ],
-   "bulundu": "2026-12-17T10:13:00Z"
   }
  ]
 }
