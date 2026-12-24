@@ -2,19 +2,101 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-24T12:25:00Z",
-  "sonDurum": "24 arama, 2 yeni, 0 birleştirildi"
+  "sonTarama": "2026-12-24T14:22:00Z",
+  "sonDurum": "27 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-24T12:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yerli bir kripto varlık platformunun çevrim içi cüzdanlarından yaklaşık 13,6 milyon dolarlık varlığın çekilmesi, uluslararası bir gıda şirketinin yerel iştiraklerindeki veri ihlali ve kamu ile savunma kurumlarını hedef alan siber casusluk faaliyetleri, kişisel veri satışına ve dolandırıcılığa yönelik süren kolluk operasyonlarıyla birlikte değerlendirildiğinde finans, turizm ve kamu kurumları açısından doğrudan mali kayıp, hukuki yaptırım ve itibar kaybı riskinin arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli otomatik saldırı araçlarının yaygınlaştığı ve saldırganların hizmet sağlayıcılar ile bulut ortamları üzerinden finans kuruluşlarına ve kamu sistemlerine kısa sürede erişebildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kimlik bilgisi ve tedarik zinciri odaklı saldırıların yoğunlaşması ve ele geçirilen verilerin fidye amacıyla yayımlanması beklenmektedir. Bu çerçevede tatil süresince kullanılmayan sistemlerin geçici olarak kapatılması, hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi ve olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-24T14:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformundan önemli miktarda varlığın çekilmesi, otel ve gıda sektörlerindeki kişisel veri ihlalleri, kamu ve savunma kurumlarını hedef alan casusluk faaliyetleri ile kişisel veri satışına ve dolandırıcılığa yönelik geniş çaplı kolluk operasyonları, kurumlar açısından mali kayıp, yasal yaptırım ve itibar kaybı riskinin yükseldiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların yıl genelinde belirgin biçimde arttığı, saldırganların yaygın kullanılan iş yazılımlarındaki zafiyetleri ve hizmet sağlayıcılardan çalınan erişim bilgilerini kullanarak finans, enerji ve kamu sistemlerine kısa sürede sızabildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kimlik avı ve tedarik zinciri odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede tatil süresince kullanılmayan sistemlerin geçici olarak kapatılması, kritik yazılım güncellemelerinin gecikmeksizin uygulanması ve olaylara müdahale için bir nöbet ekibinin görevlendirilmesi önerilmektedir.",
   "one": [
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
-   "kvkk-nespresso-turkiye-calisan-verileri-ihlali",
-   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik"
+   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
+   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
   ]
  },
  "haberler": [
+  {
+   "id": "acronis-backup-cpanel-eklentisi-iki-acik-aktif-istismar",
+   "baslik": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-19",
+   "ozet": "Linux barındırma sunucularında kullanılan Acronis yedekleme eklentisindeki iki yetki yükseltme açığının saldırılarda istismar edildiği bildirildi; CISA açıkları aktif istismar kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Acronis",
+    "CISA",
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    }
+   ],
+   "bulundu": "2026-12-24T14:17:00Z"
+  },
+  {
+   "id": "lastpass-limolane-oltalama-ana-parola-mfa",
+   "baslik": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://blog.lastpass.com/posts/limolane-phishing-campaign",
+   "kaynak": "LastPass",
+   "tarih": "2026-12-18",
+   "ozet": "LastPass, sahte güvenlik bildirimleriyle kullanıcıları taklit giriş sayfasına yönlendirerek ana parolaları ve tek kullanımlık doğrulama kodlarını ele geçirmeye çalışan bir oltalama kampanyası konusunda uyardı.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "LastPass",
+    "LimoLane"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "LastPass",
+     "link": "https://blog.lastpass.com/posts/limolane-phishing-campaign"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
+    }
+   ],
+   "bulundu": "2026-12-24T14:17:00Z"
+  },
+  {
+   "id": "avustralya-istihdam-firmasi-siber-saldiri-25-bin-kisi",
+   "baslik": "Avustralya'da istihdam hizmeti sunan firmaya yönelik siber saldırıda 25 bin kişinin verisi çalındı",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "Avustralya'da istihdam hizmeti veren bir firmaya düzenlenen siber saldırıda yaklaşık 25 bin kişinin kişisel verileri çalındı.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Avustralya"
+   ],
+   "ulkeler": [
+    "AU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815"
+    }
+   ],
+   "bulundu": "2026-12-24T12:21:00Z"
+  },
   {
    "id": "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
    "baslik": "Paribu’ya siber saldırı: 13,6 milyon dolarlık kaybı şirket karşılayacak",
@@ -46,32 +128,6 @@
     {
      "ad": "CoinStats",
      "link": "https://coinstats.app/news/38a817d5aa2268c82e17c253ce9b82cb1b68faf581cac8bd46688e74a26f719e_Was-Paribu-Hacked-Alleged-Transfer-of-128-Million-in-115-Minutes/"
-    }
-   ],
-   "bulundu": "2026-12-24T12:21:00Z"
-  },
-  {
-   "id": "avustralya-istihdam-firmasi-siber-saldiri-25-bin-kisi",
-   "baslik": "Avustralya'da istihdam hizmeti sunan firmaya yönelik siber saldırıda 25 bin kişinin verisi çalındı",
-   "link": "https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "",
-   "ozet": "Avustralya'da istihdam hizmeti veren bir firmaya düzenlenen siber saldırıda yaklaşık 25 bin kişinin kişisel verileri çalındı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Avustralya"
-   ],
-   "ulkeler": [
-    "AU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815"
     }
    ],
    "bulundu": "2026-12-24T12:21:00Z"
@@ -455,6 +511,35 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -514,8 +599,8 @@
    "baslik": "Yapay zekayla hız kazanan siber saldırılar 2026'da eğitimden istihbarata birçok alanı hedef aldı",
    "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi/4168176",
    "kaynak": "Anadolu Ajansı",
-   "tarih": "",
-   "ozet": "Anadolu Ajansı'nın yıl sonu değerlendirmesine göre yapay zekâ ile hız kazanan siber saldırılar, 2026 yılında eğitimden istihbarata kadar pek çok alanı hedef aldı.",
+   "tarih": "2026-12-23",
+   "ozet": "Anadolu Ajansı'nın yıl sonu değerlendirmesine göre yapay zekâ destekli siber saldırılar 2026'da küresel çapta yüzde 56 arttı ve ortalama veri ihlali maliyeti 4,99 milyon dolarla rekor düzeye ulaştı.",
    "onem": 3,
    "tur": "rapor",
    "gruplar": [
@@ -530,6 +615,14 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi/4168176"
+    },
+    {
+     "ad": "Aydınlık",
+     "link": "https://aydinlik.com.tr/haber/2026da-siber-saldirilarin-bilancosu-agirlasti-veri-ihlali-maliyeti-rekor-kirdi-604897"
+    },
+    {
+     "ad": "SavunmaSanayiST",
+     "link": "https://ssbulten.com.tr/gundem/detay/yapay-zeka-destekli-siber-saldirilar-2026da-egitimden-sagliga-bircok-alani-hedef-aldi--33942"
     }
    ],
    "bulundu": "2026-12-23T12:16:00Z"
@@ -1242,35 +1335,6 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -4391,67 +4455,6 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "oktos-yz-arka-kapisi-60-web-sitesi",
-   "baslik": "Hackers Deploy AI-Enabled Oktos Backdoor on Over 60 Compromised Websites",
-   "link": "https://cybersecuritynews.com/ai-enabled-oktos-backdoor/",
-   "kaynak": "Cyber Security News",
-   "tarih": "",
-   "ozet": "Saldırganların, yapay zekâ özellikli Oktos adlı arka kapıyı ele geçirilmiş 60'tan fazla web sitesine yerleştirdiği bildirildi.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Oktos"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ai-enabled-oktos-backdoor/"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "turk-telekom-yz-destekli-siber-kalkan",
-   "baslik": "Türk Telekom savunmasını yapay zeka ile güçlendiriyor",
-   "link": "https://www.yeniasir.com.tr/yasam/2026/12/15/turk-telekom-savunmasini-yapay-zeka-ile-guclendiriyor",
-   "kaynak": "Yeni Asır",
-   "tarih": "2026-12-15",
-   "ozet": "Türk Telekom, yapay zekâ destekli siber güvenlik altyapısıyla bir ayda binlerce siber saldırıyı engellediğini açıkladı ve savunma kapasitesini yapay zekâ ile güçlendirdiğini duyurdu.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Türk Telekom"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Yeni Asır",
-     "link": "https://www.yeniasir.com.tr/yasam/2026/12/15/turk-telekom-savunmasini-yapay-zeka-ile-guclendiriyor"
-    },
-    {
-     "ad": "Daily Sabah",
-     "link": "https://www.dailysabah.com/business/tech/turk-telekom-builds-ai-powered-shield-against-rising-cyber-threats"
-    },
-    {
-     "ad": "Takvim",
-     "link": "https://www.takvim.com.tr/teknoloji/turk-telekomdan-yapay-zeka-destekli-siber-kalkan-6481415"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
