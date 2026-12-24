@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-23T14:10:00Z",
-  "sonDurum": "23 arama, 2 yeni, 8 birleştirildi"
+  "sonTarama": "2026-12-24T09:20:00Z",
+  "sonDurum": "23 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-23T14:09:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik kapsamlı kolluk operasyonları sürerken kamuya açık reklam ekranlarının ele geçirilmesi, turizm sektöründeki veri ihlalleri, kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri ile yaygın kullanılan web yazılımlarındaki kritik açıklara ilişkin ulusal uyarılar, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar; bulut hizmeti sağlayıcıları, iş ortakları ve yazılım geliştirme altyapıları üzerinden aynı anda çok sayıda kurumu etkileyebilmekte, bazı ülkelerde kamu kurumları ve düzenleyici otoriteler çevrim içi hizmetlerini önleyici olarak askıya almak zorunda kalmaktadır. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin gözden geçirilmesi, ele geçirilmiş olabilecek parola ve erişim anahtarlarının yenilenmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-24T09:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik geniş kapsamlı kolluk operasyonları sürmekte; kamuya açık dijital ekranların ele geçirilmesi, turizm sektörü başta olmak üzere çeşitli şirketlerdeki veri ihlalleri ile kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri, kurumlar açısından hukuki yaptırım, itibar kaybı ve hizmet kesintisi riskini artırmaktadır. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırıların bulut hizmetleri, dış hizmet sağlayıcılar ve ödeme sayfaları üzerinden aynı anda çok sayıda kurumu etkilediği, finans sektöründe ise yüz milyonlarca avroya ulaşabilen kayıplara yol açtığı görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak tedarik zinciri ve kimlik bilgisi odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede hizmet sağlayıcılara tanınan erişim yetkilerinin ve yüksek tutarlı ödeme onay süreçlerinin gözden geçirilmesi, internete açık sistemlerdeki kritik güncellemelerin tatil öncesinde tamamlanması ve tatil süresince olaylara müdahale edecek bir nöbet ekibinin belirlenmesi önerilmektedir.",
   "one": [
    "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
    "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
@@ -16,32 +16,65 @@
  },
  "haberler": [
   {
-   "id": "asic-cevrim-ici-sistemler-siber-saldiri-askiya-alindi",
-   "baslik": "Avustralya Menkul Kıymetler ve Yatırım Komisyonu, siber saldırılara karşı sistemlerini askıya aldı",
-   "link": "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249",
-   "kaynak": "Anadolu Ajansı",
+   "id": "cisa-kev-dort-yeni-acik-23-aralik",
+   "baslik": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
    "tarih": "2026-12-23",
-   "ozet": "Avustralya Menkul Kıymetler ve Yatırım Komisyonu, ülkede son haftalarda 60'tan fazla kuruluşu etkileyen siber saldırılar nedeniyle çevrim içi sistemlerini önleyici tedbir olarak 4 Ocak'a kadar kapattı.",
+   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), aktif olarak istismar edildiği kanıtlanan dört yeni güvenlik açığını bilinen istismar edilen açıklar kataloğuna ekledi ve kurumlara hızla yama uygulamalarını önerdi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CISA"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "bulundu": "2026-12-24T09:17:00Z"
+  },
+  {
+   "id": "credit-mutuel-arkea-bt-saglayicisi-220-milyon-avro-soygun",
+   "baslik": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
+   "link": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-23",
+   "ozet": "Fransız bankası Crédit Mutuel Arkéa'ya bir dış BT hizmet sağlayıcısı üzerinden düzenlenen siber saldırıda kaybın 220 milyon avroya ulaşabileceği açıklandı; dokuz kişi hakkında soruşturma başlatıldı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
     "siber"
    ],
    "varliklar": [
-    "ASIC",
-    "ASD",
-    "Avustralya"
+    "Crédit Mutuel Arkéa",
+    "Paris Savcılığı"
    ],
    "ulkeler": [
-    "AU"
+    "FR"
    ],
    "kaynaklar": [
     {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249"
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider"
+    },
+    {
+     "ad": "Cybernews",
+     "link": "https://cybernews.com/news/credit-mutuel-arkea-hack-preliminary-loss-estimate/"
     }
    ],
-   "bulundu": "2026-12-23T14:07:00Z"
+   "bulundu": "2026-12-24T09:17:00Z"
   },
   {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
@@ -66,6 +99,34 @@
     {
      "ad": "Security Affairs",
      "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html"
+    }
+   ],
+   "bulundu": "2026-12-23T14:07:00Z"
+  },
+  {
+   "id": "asic-cevrim-ici-sistemler-siber-saldiri-askiya-alindi",
+   "baslik": "Avustralya Menkul Kıymetler ve Yatırım Komisyonu, siber saldırılara karşı sistemlerini askıya aldı",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-23",
+   "ozet": "Avustralya Menkul Kıymetler ve Yatırım Komisyonu, ülkede son haftalarda 60'tan fazla kuruluşu etkileyen siber saldırılar nedeniyle çevrim içi sistemlerini önleyici tedbir olarak 4 Ocak'a kadar kapattı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ASIC",
+    "ASD",
+    "Avustralya"
+   ],
+   "ulkeler": [
+    "AU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249"
     }
    ],
    "bulundu": "2026-12-23T14:07:00Z"
@@ -1981,7 +2042,7 @@
    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
    "kaynak": "The Hacker News",
    "tarih": "",
-   "ozet": "Saldırganlar jsDelivr ve Lowe's içerik dağıtım ağlarını kötüye kullanarak ödeme sayfalarına kart kopyalama kodları yerleştirdi; Lowe's sitesinde 15 Aralık'ta dokuz saat boyunca kart verileri hedef alındı.",
+   "ozet": "Saldırganlar jsDelivr ve Lowe's içerik dağıtım ağlarını kötüye kullanarak ödeme sayfalarına kart kopyalama kodları yerleştirdi; kampanyanın DigiCert, Gap ve Barnes & Noble sitelerini de etkilediği bildirildi.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -1990,7 +2051,9 @@
    "varliklar": [
     "Lowe's",
     "jsDelivr",
-    "Magecart"
+    "Magecart",
+    "DigiCert",
+    "Barnes & Noble"
    ],
    "ulkeler": [
     "US"
@@ -2003,6 +2066,14 @@
     {
      "ad": "Report URI",
      "link": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/"
     }
    ],
    "bulundu": "2026-12-21T08:23:00Z"
@@ -4413,69 +4484,6 @@
     {
      "ad": "Xataka",
      "link": "https://xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios"
-    }
-   ],
-   "bulundu": "2026-12-17T10:13:00Z"
-  },
-  {
-   "id": "omaha-douglas-county-siber-saldiri-hizmet-kesintisi",
-   "baslik": "Officials confirm Omaha, Douglas County system outage caused by cyberattack",
-   "link": "https://wowt.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack",
-   "kaynak": "WOWT",
-   "tarih": "2026-12-15",
-   "ozet": "ABD'nin Nebraska eyaletinde Omaha şehri ve Douglas County sistemlerindeki kesintinin siber saldırıdan kaynaklandığı doğrulandı; bazı kamu hizmetleri durdu, toparlanmanın haftalar sürebileceği belirtildi.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Omaha",
-    "Douglas County"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "WOWT",
-     "link": "https://wowt.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack"
-    }
-   ],
-   "bulundu": "2026-12-17T10:13:00Z"
-  },
-  {
-   "id": "php-kritik-guvenlik-guncellemesi-17-aralik",
-   "baslik": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-17",
-   "ozet": "PHP, beşi kritik olmak üzere 15 güvenlik açığını gideren güncellemeler yayımladı. Siber Güvenlik Başkanlığı, kimlik doğrulamasız uzaktan kod çalıştırmaya imkân veren açıklar için ulusal tarama başlatarak kurumları acil güncellemeye çağırdı.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "PHP Vakfı",
-    "Siber Güvenlik Başkanlığı"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html"
-    },
-    {
-     "ad": "Daily Sabah",
-     "link": "https://www.dailysabah.com/business/tech/turkiye-launches-nationwide-cyber-alert-over-critical-php-flaws"
     }
    ],
    "bulundu": "2026-12-17T10:13:00Z"
