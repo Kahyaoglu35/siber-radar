@@ -2,19 +2,132 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-24T14:22:00Z",
-  "sonDurum": "27 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-25T06:19:00Z",
+  "sonDurum": "25 arama, 4 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-24T14:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformundan önemli miktarda varlığın çekilmesi, otel ve gıda sektörlerindeki kişisel veri ihlalleri, kamu ve savunma kurumlarını hedef alan casusluk faaliyetleri ile kişisel veri satışına ve dolandırıcılığa yönelik geniş çaplı kolluk operasyonları, kurumlar açısından mali kayıp, yasal yaptırım ve itibar kaybı riskinin yükseldiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların yıl genelinde belirgin biçimde arttığı, saldırganların yaygın kullanılan iş yazılımlarındaki zafiyetleri ve hizmet sağlayıcılardan çalınan erişim bilgilerini kullanarak finans, enerji ve kamu sistemlerine kısa sürede sızabildiği görülmektedir. Kısa vadede yıl sonu tatil döneminde azalan personel kapasitesinden yararlanılarak kimlik avı ve tedarik zinciri odaklı saldırıların yoğunlaşması olasıdır. Bu çerçevede tatil süresince kullanılmayan sistemlerin geçici olarak kapatılması, kritik yazılım güncellemelerinin gecikmeksizin uygulanması ve olaylara müdahale için bir nöbet ekibinin görevlendirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-25T06:18:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformuna yönelik saldırıda önemli bir mali kayıp yaşanmış, kişisel verilerin yasa dışı yollarla satışına ve siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar gerçekleştirilmiş, kamuya açık dijital ekranlara yetkisiz içerik yüklenmesi gibi itibar odaklı olaylar da görülmüştür; bu tablo, kurumlar açısından mali kayıp ve kişisel veri kaynaklı hukuki risklerin arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, saldırganların güvenlik güncellemelerini kısa sürede çözümleyerek yaygın kullanılan yazılımlardaki açıkları istismar ettiği ve hizmet sağlayıcılar üzerinden çok sayıda kuruma aynı anda ulaşan ihlallerin yoğunlaştığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması ve güncellemesi geciken sistemlerin öncelikli hedef hâline gelmesi beklenmektedir. Bu çerçevede kritik sistemlere ilişkin güvenlik güncellemelerinin tatil öncesinde tamamlanması, tatil süresince olaylara müdahale için nöbet düzeninin belirlenmesi ve hizmet alınan tedarikçilerin erişim yetkilerinin gözden geçirilmesi önerilmektedir.",
   "one": [
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
    "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
-   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
+   "15-ilde-siber-suc-operasyonu-196-tutuklama"
   ]
  },
  "haberler": [
+  {
+   "id": "papercut-ng-mf-sifir-gun-yz-destekli-saldirilar",
+   "baslik": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "kaynak": "BleepingComputer",
+   "tarih": "2026-12-24",
+   "ozet": "PaperCut, NG ve MF baskı yönetimi sunucularının yamasız açık zincirleriyle hedef alındığını duyurdu; saldırganların yamaları çözümlemek için yapay zekâ kullandığı, düzeltmelerin 28 Aralık'ta yayımlanacağı bildirildi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "PaperCut"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "bulundu": "2026-12-25T06:15:00Z"
+  },
+  {
+   "id": "fransa-icisleri-bakanligi-hesperis-siber-saldiri",
+   "baslik": "Fransa’da İçişleri Bakanlığının bilişim sistemi siber saldırıya uğradı",
+   "link": "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-24",
+   "ozet": "Fransa İçişleri Bakanlığının personelin mobil cihazlardan e-postaya erişmesini sağlayan Hesperis sistemi siber saldırıya uğradı; sistem önlem amacıyla geçici olarak kapatıldı, soruşturma sürüyor.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Fransa İçişleri Bakanlığı",
+    "ANSSI",
+    "Hesperis"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006"
+    }
+   ],
+   "bulundu": "2026-12-25T06:15:00Z"
+  },
+  {
+   "id": "singapur-saglik-sektoru-ihlali-1-1-milyon-kisi",
+   "baslik": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+   "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+   "kaynak": "Security Affairs",
+   "tarih": "",
+   "ozet": "Singapur'da sağlık sektöründe yaşanan veri ihlalinde saldırganların yaklaşık 1,1 milyon kişiye ait verilere eriştiği açıklandı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Singapur"
+   ],
+   "ulkeler": [
+    "SG"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people"
+    }
+   ],
+   "bulundu": "2026-12-25T06:15:00Z"
+  },
+  {
+   "id": "zscaler-yz-destekli-android-zararli-yazilim-raporu",
+   "baslik": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "kaynak": "Help Net Security",
+   "tarih": "2026-12-24",
+   "ozet": "Zscaler'ın raporuna göre siber suçlular, Android zararlı yazılımlarında yapay zekâyı yeni yöntemlerle kullanmaya başladı; bu durum mobil cihazlara yönelik riskleri artırıyor.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Zscaler",
+    "Android"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/"
+    }
+   ],
+   "bulundu": "2026-12-25T06:15:00Z"
+  },
   {
    "id": "acronis-backup-cpanel-eklentisi-iki-acik-aktif-istismar",
    "baslik": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
@@ -509,35 +622,6 @@
     }
    ],
    "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
   },
   {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
@@ -1335,6 +1419,35 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -4337,124 +4450,6 @@
     {
      "ad": "Sowetan",
      "link": "https://www.sowetan.co.za/news/world/2026-12-18-us-state-department-takes-some-systems-offline-after-potential-security-incident-memo/"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "booking-com-ucuncu-taraf-kimlik-dogrulama-ihlali",
-   "baslik": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-17",
-   "ozet": "Booking.com, kimlik doğrulama hizmeti aldığı üçüncü taraf bir sağlayıcıda ihlal yaşandığını duyurdu; kimlik belgesi bilgileri, doğrulama görselleri ve sonuçlarının açığa çıkmış olabileceği belirtildi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Booking.com"
-   ],
-   "ulkeler": [
-    "NL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-    },
-    {
-     "ad": "Techaeris",
-     "link": "https://techaeris.com/2026/12/21/booking-com-data-breach/"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "cankiri-merkezli-sahte-dava-mesaji-operasyonu-8-gozalti",
-   "baslik": "Çankırı Merkezli 7 İlde Sahte Dava Mesajı Operasyonu: 8 Gözaltı",
-   "link": "https://www.nethaber.com.tr/haber/cankiri-merkezli-7-ilde-sahte-dava-mesaji-operasyonu-8-gozalti-1071833",
-   "kaynak": "Net Haber",
-   "tarih": "2026-12-17",
-   "ozet": "Çankırı merkezli operasyonda, kendilerini hukuk bürosu olarak tanıtıp sahte icra ve dava mesajlarıyla vatandaşları dolandıran 8 şüpheli gözaltına alındı.",
-   "onem": 4,
-   "tur": "operasyon",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Çankırı Cumhuriyet Başsavcılığı"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Net Haber",
-     "link": "https://www.nethaber.com.tr/haber/cankiri-merkezli-7-ilde-sahte-dava-mesaji-operasyonu-8-gozalti-1071833"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "cisa-kev-uc-yeni-acik-17-aralik",
-   "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
-   "tarih": "2026-12-17",
-   "ozet": "CISA, Ping Identity PingAM, Barracuda e-posta güvenlik ağ geçidi ve Drupal çekirdeğinde aktif olarak istismar edilen üç açığı kataloğuna ekledi; federal kurumların bunları 20 Aralık'a kadar kapatması gerekiyor.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CISA",
-    "Ping Identity",
-    "Barracuda",
-    "Drupal"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
-    }
-   ],
-   "bulundu": "2026-12-18T09:20:00Z"
-  },
-  {
-   "id": "nodejs-26-json-parse-kritik-uzaktan-kod-calistirma",
-   "baslik": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Node.js 26 sürümündeki JSON ayrıştırma işlevinde, kimlik doğrulaması gerektirmeden uzaktan kod çalıştırılmasına olanak tanıyabilecek kritik bir güvenlik açığı bildirildi; güncellemenin hızla uygulanması önerilmektedir.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Node.js"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
     }
    ],
    "bulundu": "2026-12-18T09:20:00Z"
