@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-26T06:21:00Z",
-  "sonDurum": "21 arama, 8 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-26T08:21:00Z",
+  "sonDurum": "22 arama, 2 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-26T06:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformundan önemli miktarda varlık çekilmiş, turizm sektöründe müşteri verilerini etkileyen bir ihlal yaşanmış, kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar sürdürülmüştür; bu durum, kurumlar açısından mali kayıp, kişisel verilerin korunmasına ilişkin hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız kazandığı, yaygın kullanılan kurumsal yazılımlardaki kritik açıkların yama yayımlanmadan istismar edildiği ve ödeme sayfaları ile finans platformlarının doğrudan mali kazanç amacıyla hedef alındığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve ödeme ile müşteri verisi işleyen sistemlerde olağan dışı işlemlerin yakından izlenmesi önerilmektedir.",
+  "guncellendi": "2026-12-26T08:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformundan önemli miktarda varlık çekilmiş, turizm sektöründe müşteri verilerini etkileyen bir ihlal yaşanmış, kişisel verilerin yasa dışı satışına ve çevrim içi dolandırıcılığa yönelik geniş kapsamlı operasyonlar sürdürülmüştür; bu durum, kurumlar açısından mali kayıp, kişisel verilerin korunmasına ilişkin hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız kazandığı, yaygın kullanılan kurumsal yazılımlardaki kritik açıkların yama yayımlanmadan istismar edildiği ve büyük ölçekli veri ihlallerinin önemli bir bölümünün tedarikçi ve hizmet sağlayıcı sistemleri üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve müşteri verisine erişimi bulunan tedarikçilerin erişim yetkilerinin gözden geçirilmesi önerilmektedir.",
   "one": [
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
    "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
@@ -15,6 +15,64 @@
   ]
  },
  "haberler": [
+  {
+   "id": "istanbul-kripto-para-dolandiriciligi-300-milyon-5-gozalti",
+   "baslik": "Kripto para dolandırıcılığına yönelik operasyon: 5 gözaltı",
+   "link": "https://www.yenisafak.com/gundem/kripto-para-dolandiriciligina-yonelik-operasyon-5-gozalti-4886041",
+   "kaynak": "Yeni Şafak",
+   "tarih": "2026-12-25",
+   "ozet": "İstanbul'da yurt dışından yönetilen bir kripto para platformu üzerinden çok sayıda kişiyi dolandıran şebekeye operasyon düzenlendi; İnterpol tarafından aranan elebaşı dâhil 5 şüpheli gözaltına alındı.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "İstanbul Emniyet Müdürlüğü",
+    "İnterpol"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Yeni Şafak",
+     "link": "https://www.yenisafak.com/gundem/kripto-para-dolandiriciligina-yonelik-operasyon-5-gozalti-4886041"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "link": "https://cumhuriyet.com.tr/turkiye/kripto-para-dolandiriciligina-yonelik-operasyon-5-gozalti-2568075"
+    }
+   ],
+   "bulundu": "2026-12-26T08:18:00Z"
+  },
+  {
+   "id": "kfc-japonya-tedarikci-bulut-ihlali-17-milyon-uye",
+   "baslik": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
+   "link": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-24",
+   "ozet": "KFC Japonya, harici bir tedarikçinin bulut tabanlı veri analizi hizmetine yetkisiz erişim sağlandığını açıkladı; 17,45 milyon uygulama üyesinin kişisel verileri ile ön ödemeli kart bilgileri etkilenmiş olabilir.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "KFC Japonya"
+   ],
+   "ulkeler": [
+    "JP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
+    }
+   ],
+   "bulundu": "2026-12-26T08:18:00Z"
+  },
   {
    "id": "adminer-kritik-kimlik-dogrulamasiz-kod-calistirma-docker",
    "baslik": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -567,6 +625,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi/4170586"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     }
    ],
    "bulundu": "2026-12-25T08:15:00Z"
@@ -4328,59 +4390,6 @@
     }
    ],
    "bulundu": "2026-12-19T12:13:00Z"
-  },
-  {
-   "id": "hmrc-oracle-weblogic-ihlali-8-5-milyon-kisi",
-   "baslik": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "kaynak": "The Record",
-   "tarih": "2026-12-18",
-   "ozet": "İngiltere vergi idaresi HMRC'nin yamalanmamış Oracle WebLogic açığı nedeniyle 2023'te ihlale uğradığı, 8,5 milyon kişinin çağrı merkezi kayıtlarının çalındığı ve mağdurlara bildirim yapılmadığı ortaya çıktı; veri koruma otoritesi kurumu kınadı.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "HMRC",
-    "Oracle WebLogic",
-    "ICO",
-    "CVE-2017-10271"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Record",
-     "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
-    }
-   ],
-   "bulundu": "2026-12-19T10:06:00Z"
-  },
-  {
-   "id": "govee-akilli-isiklar-14-7-milyon-kullanici-acik",
-   "baslik": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
-   "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
-   "kaynak": "Security Affairs",
-   "tarih": "",
-   "ozet": "Govee akıllı aydınlatma ürünlerinde tespit edilen güvenlik açıklarının, yaklaşık 14,7 milyon kullanıcının cihazlarını saldırganlara açık hâle getirebileceği bildirildi.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Govee"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html"
-    }
-   ],
-   "bulundu": "2026-12-19T08:07:00Z"
   }
  ]
 }
