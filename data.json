@@ -2,19 +2,225 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-25T14:31:00Z",
-  "sonDurum": "28 arama, 4 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-26T06:21:00Z",
+  "sonDurum": "21 arama, 8 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-25T14:29:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformuna yönelik saldırıda önemli bir mali kayıp yaşanmış, kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar gerçekleştirilmiş, kamu ve savunma kuruluşlarını hedef alan siber casusluk faaliyetleri de tespit edilmiştir; bu tablo, kurumlar açısından mali kayıp, kişisel verilerden kaynaklanan hukuki sorumluluk ve itibar risklerinin arttığını göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, bankacılık, sigortacılık ve kamu hizmetlerinde müşteri verilerini barındıran sistemlerin hedef alındığı ve bazı kurumların hizmetlerini önlem amacıyla geçici olarak durdurmak zorunda kaldığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede kritik sistemlere ilişkin güvenlik güncellemelerinin tamamlanması, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve tedarikçilerle bulut hizmetlerine tanınan erişim yetkilerinin gözden geçirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-26T06:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformundan önemli miktarda varlık çekilmiş, turizm sektöründe müşteri verilerini etkileyen bir ihlal yaşanmış, kişisel verilerin yasa dışı satışına ve siber dolandırıcılığa yönelik geniş kapsamlı operasyonlar sürdürülmüştür; bu durum, kurumlar açısından mali kayıp, kişisel verilerin korunmasına ilişkin hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız kazandığı, yaygın kullanılan kurumsal yazılımlardaki kritik açıkların yama yayımlanmadan istismar edildiği ve ödeme sayfaları ile finans platformlarının doğrudan mali kazanç amacıyla hedef alındığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve ödeme ile müşteri verisi işleyen sistemlerde olağan dışı işlemlerin yakından izlenmesi önerilmektedir.",
   "one": [
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
-   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
-   "15-ilde-siber-suc-operasyonu-196-tutuklama"
+   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
+   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
   ]
  },
  "haberler": [
+  {
+   "id": "adminer-kritik-kimlik-dogrulamasiz-kod-calistirma-docker",
+   "baslik": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-25",
+   "ozet": "Veritabanı yönetim aracı Adminer, kimlik doğrulama gerektirmeden kod çalıştırmaya imkân veren kritik açığı 6.3.4 sürümüyle giderdi; ancak resmî Docker imajı bir süre güvenlik açığı bulunan sürümü dağıtmaya devam etti.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Adminer",
+    "Docker"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "adoptium-sizan-anahtar-temurin-17-indirme-baglantisi",
+   "baslik": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-25",
+   "ozet": "Herkese açık kayıtlarda sızan Adoptium imzalama anahtarlarını kullanan bir bot hesabı, Temurin 17 pazar yeri kaydını imzalayarak indirme bağlantısını kısa süreliğine harici bir sunucuya yönlendirdi.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Adoptium",
+    "Eclipse Temurin"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "coinbase-para-yatirma-acigi-85-milyon-dolar-fon",
+   "baslik": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+   "link": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-25",
+   "ozet": "Saldırganlar, Coinbase'in para yatırma işlemlerini yürüten yazılımındaki bir hatayı istismar ederek şirkete ait fonları ele geçirdi; kaybın 85 milyon dolar olduğu bildirildi ve açık kapatıldı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Coinbase"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "endonezya-universite-guvenlik-duvari-wordpress-351-bin-site",
+   "baslik": "Attacker Abuses University's Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-25",
+   "ozet": "Bir saldırgan, Endonezya'daki bir üniversitenin güvenlik duvarını altyapı olarak kullanarak 351 binden fazla WordPress sitesini taradı ve savunmasız eklentilerdeki açıkları istismar etti.",
+   "onem": 2,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "WordPress"
+   ],
+   "ulkeler": [
+    "ID"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "interpol-haechi-vii-142-milyon-dolar-5760-supheli",
+   "baslik": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-25",
+   "ozet": "INTERPOL koordinasyonunda yürütülen HAECHI-VII operasyonunda siber dolandırıcılığa karışan 5.760 şüpheli belirlendi, yaklaşık 163 bin banka hesabı bloke edildi ve 142 milyon dolarlık varlığa el konuldu.",
+   "onem": 3,
+   "tur": "operasyon",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "INTERPOL",
+    "HAECHI-VII"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "ios-airdrop-sertifika-acigi-dokunmadan-pdf",
+   "baslik": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-25",
+   "ozet": "iOS'taki bir sertifika doğrulama açığı, yakındaki saldırganların cihaz sahibini taklit ederek AirDrop üzerinden PDF dosyalarını kullanıcı etkileşimi olmadan açtırmasına imkân veriyordu; Apple açığı iOS 27.3.1 ile kapattı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Apple",
+    "CVE-2026-114015"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "nexi-veri-ihlali-odeme-karti-cvv",
+   "baslik": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+   "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+   "kaynak": "Security Affairs",
+   "tarih": "",
+   "ozet": "İtalyan ödeme hizmetleri şirketi Nexi, ödeme kartı bilgilerini ve bazı kartların güvenlik kodlarını içeren bir veri ihlali yaşandığını doğruladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Nexi"
+   ],
+   "ulkeler": [
+    "IT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
+  {
+   "id": "partyline-300-odeme-sayfasi-kart-kopyalama-vergi-portallari",
+   "baslik": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-24",
+   "ozet": "PartyLine adlı operasyonda saldırganlar, aralarında vergi ve sosyal güvenlik portallarının da bulunduğu sekiz ülkedeki 300'den fazla ödeme sayfasına kart bilgisi kopyalayan zararlı kodlar yerleştirdi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "PartyLine"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ],
+   "bulundu": "2026-12-26T06:17:30Z"
+  },
   {
    "id": "aa-2026-yz-guvenlik-riskleri-yil-degerlendirmesi",
    "baslik": "2026, yapay zekanın güvenlik risklerinin en çok tartışıldığı yıl oldu",
@@ -1004,35 +1210,6 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -1283,6 +1460,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     }
    ],
    "bulundu": "2026-12-23T08:12:30Z"
@@ -1828,6 +2009,35 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -4171,277 +4381,6 @@
     }
    ],
    "bulundu": "2026-12-19T08:07:00Z"
-  },
-  {
-   "id": "quest-diagnostics-veri-ihlali-2-45-milyon-hasta",
-   "baslik": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-18",
-   "ozet": "Quest Diagnostics, laboratuvar hizmetleri yönetim sistemine yetkisiz erişim sağlandığını açıkladı; yaklaşık 2,45 milyon kişinin kimlik, test sonucu ve sağlık sigortası bilgileri ele geçirilmiş olabilir.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quest Diagnostics"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-    }
-   ],
-   "bulundu": "2026-12-19T08:07:00Z"
-  },
-  {
-   "id": "vmware-kritik-aciklar-sanal-makine-kacisi-broadcom",
-   "baslik": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-18",
-   "ozet": "Broadcom, VMware ESX, vCenter, Workstation ve Fusion ürünlerinde sanal makineden ana sisteme kaçışa ve kod çalıştırmaya imkân veren kritik açıklar dahil 13 güvenlik açığını yamaladı; aktif istismar bildirilmedi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Broadcom",
-    "VMware",
-    "CVE-2026-149556"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-    }
-   ],
-   "bulundu": "2026-12-19T08:07:00Z"
-  },
-  {
-   "id": "candiru-wechat-tiklamasiz-saldiri-zinciri-citizen-lab",
-   "baslik": "Rapor: İsrailli casus yazılım şirketi Candiru, Android güvenlik açığıyla WeChat kullanıcılarını hedef aldı",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-19",
-   "ozet": "Citizen Lab raporuna göre İsrailli casus yazılım şirketi Candiru, altı açıktan oluşan ve tıklama gerektirmeyen bir zincirle WeChat kullanıcılarını hedef aldı; açıklar ekim ayında kapatıldı.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Candiru",
-    "Citizen Lab",
-    "WeChat",
-    "Tencent"
-   ],
-   "ulkeler": [
-    "CN",
-    "FI",
-    "YE",
-    "IL"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325"
-    }
-   ],
-   "bulundu": "2026-12-19T06:18:00Z"
-  },
-  {
-   "id": "cisa-kev-10-yeni-acik-mitel-micollab-18-aralik",
-   "baslik": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
-   "tarih": "2026-12-18",
-   "ozet": "CISA, Mitel MiCollab ve MiVoice ürünlerinde saldırılarda kullanılan açıklar başta olmak üzere Danfoss ve Vates ürünlerini de etkileyen 10 güvenlik açığını aktif istismar kataloğuna ekledi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CISA",
-    "Mitel",
-    "Danfoss",
-    "Vates",
-    "CVE-2026-146888"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-    }
-   ],
-   "bulundu": "2026-12-19T06:18:00Z"
-  },
-  {
-   "id": "dolunay-projesi-dolandirici-hesaplari-18-dakikada-bloke",
-   "baslik": "İçişleri Bakanlığı'ndan siber suçlulara \"DOLUNAY\" darbesi: Dolandırıcıların hesabı 17 dakikada bloke edilecek",
-   "link": "https://www.gzt.com/gundem/icisleri-bakani-mustafa-ciftci-ilk-kez-acikladi-dijital-dunyada-yeni-donem-basliyor-tek-tusla-saniyeler-icinde-tespit-edilecek-4240077",
-   "kaynak": "GZT",
-   "tarih": "2026-12-18",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, siber dolandırıcılığa karşı yapay zekâ destekli DOLUNAY projesini duyurdu; ihbarlar hızla değerlendirilerek dolandırıcı hesapları yaklaşık 18 dakika içinde bloke edilecek.",
-   "onem": 4,
-   "tur": "diger",
-   "gruplar": [
-    "turkiye",
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "İçişleri Bakanlığı",
-    "Mustafa Çiftçi",
-    "DOLUNAY"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "GZT",
-     "link": "https://www.gzt.com/gundem/icisleri-bakani-mustafa-ciftci-ilk-kez-acikladi-dijital-dunyada-yeni-donem-basliyor-tek-tusla-saniyeler-icinde-tespit-edilecek-4240077"
-    },
-    {
-     "ad": "Sabah",
-     "link": "https://www.sabah.com.tr/gundem/2026/12/19/dolandiricinin-hesabina-18-dakikada-kilit-vurulacak"
-    },
-    {
-     "ad": "Karar",
-     "link": "https://www.karar.com/ekonomi-haberleri/calinan-para-18-dakikada-bloke-edilecek-2072706"
-    },
-    {
-     "ad": "Bengütürk",
-     "link": "https://www.benguturk.com/gundem/bakan-ciftci-duyurdu-siber-dolandiriciliga-karsi-dolunay-geliyor-283045h"
-    }
-   ],
-   "bulundu": "2026-12-19T06:18:00Z"
-  },
-  {
-   "id": "fidye-sizinti-siteleri-tectone-global-ezgi-tekstil",
-   "baslik": "Ransomware leak sites list Turkish victims: Tectone Global (Nightspire), Ezgi Tekstil (The Gentlemen)",
-   "link": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/",
-   "kaynak": "Siber Bülten",
-   "tarih": "2026-12-18",
-   "ozet": "NightSpire grubu Tectone Global'den İK, bordro ve finans verileri çaldığını, The Gentlemen ise Bursa'daki Ezgi Tekstil'i hedef aldığını iddia etti; şirketler henüz açıklama yapmadı.",
-   "onem": 4,
-   "tur": "fidye",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Nightspire",
-    "The Gentlemen",
-    "Tectone Global",
-    "Ezgi Tekstil"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Siber Bülten",
-     "link": "https://siberbulten.com/sektorel/trky/ransomware-gruplari-turkiyeyi-hedef-almaya-devam-ediyor-iki-sirket-daha-listede/"
-    },
-    {
-     "ad": "ransomware.live",
-     "link": "https://ransomware.live/map/TR"
-    }
-   ],
-   "bulundu": "2026-12-19T06:18:00Z"
-  },
-  {
-   "id": "abd-dort-eyalet-yz-sirketlerine-guvenlik-davasi",
-   "baslik": "Four states sue American, Chinese AI giants, demand independent safety oversight",
-   "link": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/",
-   "kaynak": "The Daily Record",
-   "tarih": "2026-12-16",
-   "ozet": "ABD'nin dört eyaleti; OpenAI, Anthropic, Meta ve Alphabet ile bazı Çinli yapay zekâ şirketlerine dava açarak yüksek riskli modeller için bağımsız güvenlik denetimi talep etti.",
-   "onem": 2,
-   "tur": "mevzuat",
-   "gruplar": [
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "OpenAI",
-    "Anthropic",
-    "Meta",
-    "Alphabet"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Daily Record",
-     "link": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/"
-    },
-    {
-     "ad": "Boston Globe",
-     "link": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
-    }
-   ],
-   "bulundu": "2026-12-18T15:18:00Z"
-  },
-  {
-   "id": "cert-eu-yil-sonu-tatili-sistem-kapatma-tavsiyesi",
-   "baslik": "CERT-EU urges organizations to switch off unneeded systems over year-end break",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-17",
-   "ozet": "CERT-EU, FBI, CISA ve İtalya Ulusal Siber Güvenlik Ajansı, yapay zekâ destekli saldırılar nedeniyle kurumlara yıl sonu tatilinde gereksiz sistemleri kapatmalarını ve yedekleri test etmelerini önerdi.",
-   "onem": 3,
-   "tur": "diger",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "CERT-EU",
-    "Avrupa Birliği"
-   ],
-   "ulkeler": [
-    "BE",
-    "US",
-    "IT"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-    },
-    {
-     "ad": "Newsweek",
-     "link": "https://newsweek.com/nw-ai/cyberattack-warnings-issued-for-christmas-holidays-12854174"
-    },
-    {
-     "ad": "Ara in English",
-     "link": "https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html"
-    }
-   ],
-   "bulundu": "2026-12-18T15:18:00Z"
   }
  ]
 }
