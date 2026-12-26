@@ -2,19 +2,68 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-26T08:21:00Z",
-  "sonDurum": "22 arama, 2 yeni, 2 birleştirildi"
+  "sonTarama": "2026-12-26T10:07:25Z",
+  "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-26T08:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformundan önemli miktarda varlık çekilmiş, turizm sektöründe müşteri verilerini etkileyen bir ihlal yaşanmış, kişisel verilerin yasa dışı satışına ve çevrim içi dolandırıcılığa yönelik geniş kapsamlı operasyonlar sürdürülmüştür; bu durum, kurumlar açısından mali kayıp, kişisel verilerin korunmasına ilişkin hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız kazandığı, yaygın kullanılan kurumsal yazılımlardaki kritik açıkların yama yayımlanmadan istismar edildiği ve büyük ölçekli veri ihlallerinin önemli bir bölümünün tedarikçi ve hizmet sağlayıcı sistemleri üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve müşteri verisine erişimi bulunan tedarikçilerin erişim yetkilerinin gözden geçirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-26T10:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformuna yönelik saldırı, turizm sektöründe müşteri verilerini etkileyen bir ihlal ve kamuya açık dijital ekranlarda yetkisiz içerik yayımlanması gibi olaylar yaşanmış, kişisel verilerin yasa dışı satışına ve çevrim içi dolandırıcılığa yönelik operasyonlar sürdürülmüştür; bu tablo, kurumlar açısından mali kayıp, hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız kazandığı, yaygın kullanılan kurumsal yazılımlardaki kritik açıkların yama yayımlanmadan istismar edildiği, ödeme sistemleri ile kamu hizmetlerinin sıklıkla hedef alındığı ve büyük veri ihlallerinin önemli bir bölümünün tedarikçiler üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve müşteri verisine erişimi bulunan tedarikçilerin yetkilerinin gözden geçirilmesi önerilmektedir.",
   "one": [
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
-   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti",
-   "corendon-otelleri-veri-ihlali-70-bin-kisi-fidye"
+   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
+   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti"
   ]
  },
  "haberler": [
+  {
+   "id": "fransa-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesi",
+   "baslik": "Fransa'da trafik cezası ödeme sistemi siber saldırı şüphesiyle devre dışı bırakıldı",
+   "link": "https://aa.com.tr/tr/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-25",
+   "ozet": "Fransa'da trafik cezalarının ödendiği çevrim içi sistem, siber saldırı şüphesi üzerine geçici olarak devre dışı bırakıldı; olay, ülkede kamu hizmetlerine yönelik saldırı dizisinin son halkası oldu.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Fransa"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://aa.com.tr/tr/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808"
+    }
+   ],
+   "bulundu": "2026-12-26T10:17:00Z"
+  },
+  {
+   "id": "aa-yz-siber-kaygilar-kagit-mikrofilm-yeniden-gundemde",
+   "baslik": "Yapay zeka kaynaklı siber güvenlik kaygıları kağıt ve mikrofilmi yeniden gündeme taşıdı",
+   "link": "https://aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "Yapay zekâ destekli siber saldırılara ilişkin kaygılar, kritik kayıtların korunması için kâğıt ve mikrofilm gibi çevrim dışı arşivleme yöntemlerini yeniden gündeme getirdi.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569"
+    }
+   ],
+   "bulundu": "2026-12-26T10:17:00Z"
+  },
   {
    "id": "istanbul-kripto-para-dolandiriciligi-300-milyon-5-gozalti",
    "baslik": "Kripto para dolandırıcılığına yönelik operasyon: 5 gözaltı",
@@ -235,7 +284,7 @@
    "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
    "kaynak": "Security Affairs",
    "tarih": "",
-   "ozet": "İtalyan ödeme hizmetleri şirketi Nexi, ödeme kartı bilgilerini ve bazı kartların güvenlik kodlarını içeren bir veri ihlali yaşandığını doğruladı.",
+   "ozet": "İtalyan ödeme hizmetleri şirketi Nexi, yaklaşık 42 bin işleme ait ödeme kartı bilgilerinin ve bazı kartların güvenlik kodlarının ele geçirildiği bir veri ihlali yaşandığını doğruladı.",
    "onem": 3,
    "tur": "sizinti",
    "gruplar": [
@@ -251,6 +300,10 @@
     {
      "ad": "Security Affairs",
      "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     }
    ],
    "bulundu": "2026-12-26T06:17:30Z"
@@ -1272,6 +1325,35 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -2071,35 +2153,6 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -4328,68 +4381,6 @@
     }
    ],
    "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
-   "id": "aldi-avustralya-ic-tedarikci-sistemleri-guvenlik-olayi",
-   "baslik": "Aldi confirms a security incident hit its internal and supplier systems in Australia",
-   "link": "https://startupfortune.com/aldi-confirms-a-security-incident-hit-its-internal-and-supplier-systems-in-australia/",
-   "kaynak": "Startup Fortune",
-   "tarih": "2026-12-19",
-   "ozet": "Avustralya'da perakende zincirleri Aldi ve Kmart'ın siber güvenlik ihlallerinden etkilendiği doğrulandı. Aldi, müşteri verilerinin etkilenmediğini ve tedarik zincirinin aksamadığını açıkladı.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Aldi",
-    "Kmart",
-    "Yotpo"
-   ],
-   "ulkeler": [
-    "AU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Startup Fortune",
-     "link": "https://startupfortune.com/aldi-confirms-a-security-incident-hit-its-internal-and-supplier-systems-in-australia/"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/avustralyada-perakende-zincirleri-aldi-ve-kmart-siber-guvenlik-ihlallerinden-etkilendi/4164874"
-    },
-    {
-     "ad": "ABC News (AU)",
-     "link": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
-    }
-   ],
-   "bulundu": "2026-12-19T12:13:00Z"
-  },
-  {
-   "id": "pick-n-pay-asap-alti-gunluk-siber-saldiri-kesintisi",
-   "baslik": "Pick n Pay asap! back online after six-day cyberattack shutdown",
-   "link": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown",
-   "kaynak": "IOL",
-   "tarih": "2026-12-19",
-   "ozet": "Güney Afrikalı perakendeci Pick n Pay, otomatik bir siber saldırı nedeniyle altı gün kapalı kalan teslimat uygulamasını ve çevrim içi mağazasını yeniden açtı; 34 müşterinin kişisel verilerine erişildi.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Pick n Pay"
-   ],
-   "ulkeler": [
-    "ZA"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "IOL",
-     "link": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown"
-    }
-   ],
-   "bulundu": "2026-12-19T12:13:00Z"
   }
  ]
 }
