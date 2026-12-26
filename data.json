@@ -2,19 +2,107 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-26T10:07:25Z",
+  "sonTarama": "2026-12-26T12:18:00Z",
   "sonDurum": "22 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-26T10:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de bir kripto varlık platformuna yönelik saldırı, turizm sektöründe müşteri verilerini etkileyen bir ihlal ve kamuya açık dijital ekranlarda yetkisiz içerik yayımlanması gibi olaylar yaşanmış, kişisel verilerin yasa dışı satışına ve çevrim içi dolandırıcılığa yönelik operasyonlar sürdürülmüştür; bu tablo, kurumlar açısından mali kayıp, hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğini göstermektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız kazandığı, yaygın kullanılan kurumsal yazılımlardaki kritik açıkların yama yayımlanmadan istismar edildiği, ödeme sistemleri ile kamu hizmetlerinin sıklıkla hedef alındığı ve büyük veri ihlallerinin önemli bir bölümünün tedarikçiler üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin artması, ele geçirilmiş kullanıcı bilgileriyle hesaplara erişim ve oltalama yoluyla dolandırıcılık girişimlerinin yoğunlaşması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve müşteri verisine erişimi bulunan tedarikçilerin yetkilerinin gözden geçirilmesi önerilmektedir.",
+  "guncellendi": "2026-12-26T12:16:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kamu ve savunma kurumlarını hedef alan siber casusluk faaliyetleri, bir kripto varlık platformuna yönelik saldırı ve turizm sektöründe müşteri verilerini etkileyen bir ihlal tespit edilmiş; birçok ilde eş zamanlı yürütülen bilişim dolandırıcılığı ve kişisel veri ticareti operasyonları ise organize suç faaliyetlerinin yoğun biçimde sürdüğünü göstermektedir; bu tablo, kurumlar açısından mali kayıp, hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğine işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve kapsam kazandığı, finans sektörü ile kamu hizmetlerinin sıklıkla hedef alındığı, büyük veri ihlallerinin önemli bir bölümünün tedarikçiler üzerinden gerçekleştiği ve yaygın kullanılan kurumsal yazılımlardaki kritik açıkların kısa sürede istismar edildiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve oltalama yoluyla dolandırıcılık vakalarının artması beklenmektedir. Bu çerçevede internete açık kritik sistemlere ilişkin güvenlik güncellemelerinin önceliklendirilmesi, tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin belirlenmesi ve kurum verilerine erişimi bulunan tedarikçilerin yetkilerinin gözden geçirilmesi önerilmektedir.",
   "one": [
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
-   "istanbul-dijital-reklam-ekranlari-yetkisiz-icerik",
-   "istanbul-12-ilde-sorgu-paneli-kisisel-veri-20-gozalti"
+   "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
+   "sanliurfa-merkezli-11-ilde-bilisim-dolandiriciligi-16-tutuklama"
   ]
  },
  "haberler": [
+  {
+   "id": "sanliurfa-merkezli-11-ilde-bilisim-dolandiriciligi-16-tutuklama",
+   "baslik": "Şanlıurfa merkezli 11 ilde dolandırıcılık operasyonu: 24 gözaltı, 16 tutuklama",
+   "link": "https://haberton.com/sanliurfa-merkezli-11-ilde-dolandiricilik-operasyonu-24-gozalti-16-tutuklama/",
+   "kaynak": "Haberton",
+   "tarih": "2026-12-26",
+   "ozet": "Jandarma, Şanlıurfa merkezli 11 ilde bilişim sistemleri aracılığıyla nitelikli dolandırıcılık operasyonu düzenledi; 24 şüpheliden 16'sı tutuklandı, hesaplarda 10 milyar liralık para hareketi tespit edildi.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Jandarma Genel Komutanlığı",
+    "MASAK",
+    "Siverek Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Haberton",
+     "link": "https://haberton.com/sanliurfa-merkezli-11-ilde-dolandiricilik-operasyonu-24-gozalti-16-tutuklama/"
+    },
+    {
+     "ad": "Ensonhaber",
+     "link": "https://www.ensonhaber.com/sanliurfa-merkezli-siber-dolandiricilik-operasyonu-16-tutuklama-h1594510"
+    },
+    {
+     "ad": "Net Haber",
+     "link": "https://www.nethaber.com.tr/haber/sanliurfa-merkezli-11-ilde-dolandiricilik-operasyonu-24-gozalti-1078287"
+    }
+   ],
+   "bulundu": "2026-12-26T12:13:00Z"
+  },
+  {
+   "id": "mersin-arac-kaporasi-internet-dolandiriciligi-12-tutuklama",
+   "baslik": "Mersin Merkezli Dolandırıcılık Operasyonunda 12 Tutuklama",
+   "link": "https://www.nethaber.com.tr/haber/mersin-merkezli-dolandiricilik-operasyonunda-12-tutuklama-1078151",
+   "kaynak": "Net Haber",
+   "tarih": "2026-12-26",
+   "ozet": "Mersin'de Siber Suçlarla Mücadele Şube Müdürlüğünce yürütülen operasyonda, internet üzerinden araç kaporası bahanesiyle 28 ilden 60 kişiyi yaklaşık 3,8 milyon lira dolandırdığı belirlenen 12 şüpheli tutuklandı.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Mersin Emniyet Müdürlüğü",
+    "Siber Suçlarla Mücadele Şube Müdürlüğü"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Net Haber",
+     "link": "https://www.nethaber.com.tr/haber/mersin-merkezli-dolandiricilik-operasyonunda-12-tutuklama-1078151"
+    }
+   ],
+   "bulundu": "2026-12-26T12:13:00Z"
+  },
+  {
+   "id": "aa-yz-siber-kaygilar-kagit-mikrofilm-yeniden-gundemde",
+   "baslik": "Yapay zeka kaynaklı siber güvenlik kaygıları kağıt ve mikrofilmi yeniden gündeme taşıdı",
+   "link": "https://aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "",
+   "ozet": "Yapay zekâ destekli siber saldırılara ilişkin kaygılar, kritik kayıtların korunması için kâğıt ve mikrofilm gibi çevrim dışı arşivleme yöntemlerini yeniden gündeme getirdi.",
+   "onem": 2,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569"
+    }
+   ],
+   "bulundu": "2026-12-26T10:17:00Z"
+  },
   {
    "id": "fransa-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesi",
    "baslik": "Fransa'da trafik cezası ödeme sistemi siber saldırı şüphesiyle devre dışı bırakıldı",
@@ -37,29 +125,6 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://aa.com.tr/tr/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808"
-    }
-   ],
-   "bulundu": "2026-12-26T10:17:00Z"
-  },
-  {
-   "id": "aa-yz-siber-kaygilar-kagit-mikrofilm-yeniden-gundemde",
-   "baslik": "Yapay zeka kaynaklı siber güvenlik kaygıları kağıt ve mikrofilmi yeniden gündeme taşıdı",
-   "link": "https://aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "",
-   "ozet": "Yapay zekâ destekli siber saldırılara ilişkin kaygılar, kritik kayıtların korunması için kâğıt ve mikrofilm gibi çevrim dışı arşivleme yöntemlerini yeniden gündeme getirdi.",
-   "onem": 2,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569"
     }
    ],
    "bulundu": "2026-12-26T10:17:00Z"
@@ -2978,7 +3043,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-21",
-   "ozet": "Belçika'da Federal Maliye İdaresi, Bpost, Carrefour, Argenta Bankası ve 3.500'den fazla okula hizmet veren Signpost dahil çok sayıda kurum siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
+   "ozet": "Belçika'da Federal Maliye İdaresi, Bpost, Carrefour, Argenta Bankası, Signpost ve iktidar ortağı MR partisi dâhil çok sayıda kurum siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -2987,9 +3052,9 @@
    "varliklar": [
     "Federal Maliye İdaresi",
     "Bpost",
-    "Carrefour",
-    "Argenta",
-    "Signpost"
+    "Signpost",
+    "MR",
+    "Carrefour"
    ],
    "ulkeler": [
     "BE"
@@ -4324,60 +4389,6 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-    }
-   ],
-   "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
-   "id": "servicenow-yz-platformu-kritik-acik-aktif-istismar",
-   "baslik": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-18",
-   "ozet": "ServiceNow'un yapay zekâ platformundaki kritik açık, kimlik doğrulaması gerektirmeden kod çalıştırılmasına olanak tanıyor; sıfırıncı gün olarak istismar edilen açık için CISA acil yama çağrısı yaptı.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ServiceNow"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
-    }
-   ],
-   "bulundu": "2026-12-19T14:07:24Z"
-  },
-  {
-   "id": "suomirat-rust-arka-kapi-clickfix",
-   "baslik": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-18",
-   "ozet": "Rust diliyle yazılan ve kendini yayabilen yeni SUOMIRAT arka kapısı, ele geçirilmiş WordPress sitelerindeki ClickFix tuzaklarıyla kullanıcılara bulaştırılıyor.",
-   "onem": 2,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "SUOMIRAT",
-    "WordPress"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
     }
    ],
    "bulundu": "2026-12-19T14:07:24Z"
