@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-27T11:27:00Z",
-  "sonDurum": "29 arama, 5 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-27T13:18:00Z",
+  "sonDurum": "21 arama, yeni olay yok"
  },
  "brifing": {
-  "guncellendi": "2026-12-27T11:25:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformunda, bir kripto varlık platformunda ve tanınmış bir mobilya markasında yaşanan ihlaller ile kamu ve savunma kurumlarını hedef alan casusluk faaliyetleri, kurumların veri güvenliği, mali kayıp ve itibar açısından yüksek risk altında olduğunu göstermektedir; birçok ilde sürdürülen bilişim dolandırıcılığı operasyonları da organize suç faaliyetlerinin yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların sağlık, finans, eğitim ve kamu hizmetlerinde operasyonel kesintilere yol açtığı, veri ihlallerinin önemli bir bölümünün ise tedarikçiler ve ele geçirilen çalışan hesapları üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-27T13:17:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformunda, bir kripto varlık platformunda ve tanınmış bir mobilya markasında yaşanan ihlaller, kurumların veri güvenliği, mali kayıp ve itibar açısından yüksek risk altında olduğunu göstermektedir; birçok ilde eş zamanlı yürütülen bilişim dolandırıcılığı operasyonları da organize suç faaliyetlerinin yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların finans, eğitim, sağlık ve kamu hizmetlerinde operasyonel kesintilere yol açtığı, veri ihlallerinin önemli bir bölümünün ise tedarikçiler ve ele geçirilen çalışan hesapları üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -1791,35 +1791,6 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -2623,6 +2594,35 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
