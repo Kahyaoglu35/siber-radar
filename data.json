@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-27T06:20:00Z",
-  "sonDurum": "22 arama, 6 yeni"
+  "sonTarama": "2026-12-27T11:27:00Z",
+  "sonDurum": "29 arama, 5 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-27T06:18:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformunu, bir kripto varlık platformunu ve tanınmış bir mobilya markasını etkileyen saldırılar ile kamu ve savunma kurumlarına yönelik casusluk faaliyetleri tespit edilmiş, birçok ilde yürütülen bilişim dolandırıcılığı operasyonları ise organize suç faaliyetlerinin yoğunluğunu ortaya koymuştur; bu durum, kurumlar açısından mali kayıp, hukuki sorumluluk ve itibar risklerinin yüksek seyrettiğine işaret etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların finans, telekomünikasyon ve kamu hizmetleri gibi sektörlerde hız ve kapsam kazandığı, veri ihlallerinin önemli bir bölümünün ise tedarikçiler, iç sistemler ve ele geçirilen çalışan hesapları üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen dolandırıcılık amaçlı sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-27T11:25:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformunda, bir kripto varlık platformunda ve tanınmış bir mobilya markasında yaşanan ihlaller ile kamu ve savunma kurumlarını hedef alan casusluk faaliyetleri, kurumların veri güvenliği, mali kayıp ve itibar açısından yüksek risk altında olduğunu göstermektedir; birçok ilde sürdürülen bilişim dolandırıcılığı operasyonları da organize suç faaliyetlerinin yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların sağlık, finans, eğitim ve kamu hizmetlerinde operasyonel kesintilere yol açtığı, veri ihlallerinin önemli bir bölümünün ise tedarikçiler ve ele geçirilen çalışan hesapları üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince olaylara müdahale için yetkili bir nöbet düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -15,6 +15,138 @@
   ]
  },
  "haberler": [
+  {
+   "id": "blackboard-ogrenme-platformu-dunya-genelinde-cevrim-disi",
+   "baslik": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+   "link": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+   "kaynak": "DataBreaches.net",
+   "tarih": "2026-12-26",
+   "ozet": "Eğitim teknolojisi şirketi Blackboard, yaşanan bir güvenlik olayı nedeniyle öğrenme platformunu dünya genelinde çevrim dışı bıraktı; birçok üniversitenin platforma erişimi kesildi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Blackboard"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "DataBreaches.net",
+     "link": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+    }
+   ],
+   "bulundu": "2026-12-27T11:22:00Z"
+  },
+  {
+   "id": "erzincan-refahiye-siber-dolandiricilik-2-tutuklama",
+   "baslik": "Siber dolandırıcılara eşzamanlı operasyon",
+   "link": "https://www.sabah.com.tr/yasam/siber-dolandiricilara-eszamanli-operasyon-7730472",
+   "kaynak": "Sabah",
+   "tarih": "2026-12-27",
+   "ozet": "Erzincan'ın Refahiye ilçesinde jandarmanın 10 ay süren teknik takibi sonucunda düzenlenen siber dolandırıcılık operasyonunda 4 şüpheli gözaltına alındı, bunlardan 2'si tutuklandı.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Erzincan İl Jandarma Komutanlığı",
+    "Refahiye Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Sabah",
+     "link": "https://www.sabah.com.tr/yasam/siber-dolandiricilara-eszamanli-operasyon-7730472"
+    }
+   ],
+   "bulundu": "2026-12-27T11:22:00Z"
+  },
+  {
+   "id": "kuzey-kore-kripto-saldirilari-yz-sosyal-muhendislik",
+   "baslik": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "kaynak": "TechCrunch",
+   "tarih": "2026-12-26",
+   "ozet": "Raporlara göre Kuzey Koreli hacker grupları, kripto para kuruluşlarına yönelik saldırılarda yapay zekâ araçlarını sosyal mühendislik yöntemleriyle birleştirerek daha etkili operasyonlar yürütüyor.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Kuzey Kore"
+   ],
+   "ulkeler": [
+    "KP"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ],
+   "bulundu": "2026-12-27T11:22:00Z"
+  },
+  {
+   "id": "linux-tcp-iki-eski-cekirdek-hatasi-uzaktan-kok-erisimi",
+   "baslik": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+   "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-26",
+   "ozet": "Bir güvenlik araştırmacısı, Linux çekirdeğindeki bir TCP yarış durumu ile bilgi sızıntısı hatasını zincirleyerek kimlik doğrulaması olmadan uzaktan kök yetkisi elde edilebildiğini gösterdi ve kavram kanıtı kodunu yayımladı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Linux"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html"
+    }
+   ],
+   "bulundu": "2026-12-27T11:22:00Z"
+  },
+  {
+   "id": "vail-resorts-inception-yetkisiz-erisim-270-gb",
+   "baslik": "Vail Resorts Got Hacked: What Epic Pass Holders Should Know",
+   "link": "https://www.tetongravity.com/vail-resorts-cyberattack-epic-pass/",
+   "kaynak": "Teton Gravity Research",
+   "tarih": "2026-12-26",
+   "ozet": "ABD'li kayak tesisi işletmecisi Vail Resorts, sistemlerinin bir bölümüne yetkisiz erişim sağlandığını doğruladı; Inception adlı şantaj grubu 270 GB çalışan ve müşteri verisi ele geçirdiğini iddia ediyor.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Vail Resorts",
+    "Inception"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Teton Gravity Research",
+     "link": "https://www.tetongravity.com/vail-resorts-cyberattack-epic-pass/"
+    }
+   ],
+   "bulundu": "2026-12-27T11:22:00Z"
+  },
   {
    "id": "aslan-neferler-tim-israil-ordusu-sitesi-erisim-disi",
    "baslik": "Türk hackerlar İsrail ordusunun resmi sitesini kapattı!",
@@ -211,6 +343,14 @@
     {
      "ad": "Para Limanı",
      "link": "https://www.paralimani.com/guncel-haberler/eksi-sozluke-siber-saldiri-kullanicilarin-ip-bilgileri-ve-ozel-mesajlari-ele-gecirildi-93136"
+    },
+    {
+     "ad": "Halk TV",
+     "link": "https://halktv.com.tr/turkiye/eksi-sozluk-hacklendi-yasal-surec-basladi-1066609h"
+    },
+    {
+     "ad": "NTV",
+     "link": "https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178"
     }
    ],
    "bulundu": "2026-12-26T14:22:00Z"
@@ -516,6 +656,14 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129"
     }
    ],
    "bulundu": "2026-12-26T06:17:30Z"
@@ -1643,6 +1791,35 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -2205,7 +2382,7 @@
    "link": "https://cybersecuritynews.com/usps-cyberattack-data-breach/",
    "kaynak": "Cyber Security News",
    "tarih": "2026-12-22",
-   "ozet": "ABD Posta Servisi, The Cabal adlı grubun iş postası sistemine ait veritabanlarını çaldığını iddia etmesinin ardından siber saldırıya ilişkin soruşturma başlattı; veri sızıntısı henüz doğrulanmadı.",
+   "ozet": "ABD Posta Servisi, The Cabal adlı şantaj grubunun müşteri, çalışan ve mali kayıtları çaldığını iddia etmesinin ardından siber güvenlik olayını doğruladı; veri çalınıp çalınmadığı henüz teyit edilmedi.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -2223,6 +2400,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/usps-cyberattack-data-breach/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
     }
    ],
    "bulundu": "2026-12-22T15:18:00Z"
@@ -2442,35 +2623,6 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -2820,11 +2972,12 @@
    "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event",
    "kaynak": "Central Florida Public Media",
    "tarih": "2026-12-21",
-   "ozet": "ABD'nin Florida eyaletindeki Orlando Health sağlık kuruluşunda yaşanan siber olay, hasta portalları ve telefon hatları dâhil elektronik sistemlerde kesintiye yol açtı; acil sağlık hizmetlerinin etkilenmediği bildirildi.",
-   "onem": 2,
+   "ozet": "ABD'nin Florida eyaletindeki Orlando Health, sistemlerini günlerdir etkileyen siber saldırının yapay zekâ destekli bir araçla gerçekleştirildiğini doğruladı; hasta hizmetlerinde aksama yaşandığı ve veri hırsızlığı iddiasıyla davalar açıldığı bildirildi.",
+   "onem": 3,
    "tur": "saldiri",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
     "Orlando Health"
@@ -2840,6 +2993,14 @@
     {
      "ad": "WDBO",
      "link": "https://www.wdbo.com/news/local/orlando-health-reports-cyber-event-impacting-systems/5NFQGOAD4ZDGJCN25DBYTBBIAY/"
+    },
+    {
+     "ad": "Infobae",
+     "link": "https://infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas"
+    },
+    {
+     "ad": "FOX 35 Orlando",
+     "link": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
@@ -4218,173 +4379,6 @@
     }
    ],
    "bulundu": "2026-12-20T10:25:00Z"
-  },
-  {
-   "id": "cds-superstores-the-range-wilko-homebase-veri-ihlali",
-   "baslik": "The Range, Wilko and Homebase customer data accessed in cyberattack",
-   "link": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack",
-   "kaynak": "ITV News",
-   "tarih": "2026-12-15",
-   "ozet": "The Range, Wilko ve Homebase markalarının sahibi CDS Superstores, siber saldırıda müşterilerin ad, iletişim ve sipariş bilgilerine erişildiğini, The Range'de bazı kart bilgilerinin de etkilendiğini açıkladı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CDS Superstores",
-    "The Range",
-    "Wilko",
-    "Homebase"
-   ],
-   "ulkeler": [
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "ITV News",
-     "link": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack"
-    },
-    {
-     "ad": "Retail Gazette",
-     "link": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
-    },
-    {
-     "ad": "SC Media",
-     "link": "https://www.scworld.com/brief/cds-superstores-discloses-cyberattack-affecting-customer-data"
-    }
-   ],
-   "bulundu": "2026-12-20T08:12:00Z"
-  },
-  {
-   "id": "guney-kore-woori-sc-bank-yz-destekli-veri-ihlalleri",
-   "baslik": "Woori Bank hit by suspected AI-powered cyberattack, over 14,000 data records exposed",
-   "link": "https://www.koreaherald.com/article/10972833",
-   "kaynak": "The Korea Herald",
-   "tarih": "2026-12-17",
-   "ozet": "Güney Kore'de Woori Bank'ın yardımcı sistemine yapay zekâ destekli olduğundan şüphelenilen saldırıda 14.175 kayıt ele geçirildi; böylece beş büyük ticari bankanın dördünde ihlal doğrulanmış oldu.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Woori Bank",
-    "SC Bank Korea",
-    "Güney Kore"
-   ],
-   "ulkeler": [
-    "KR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Korea Herald",
-     "link": "https://www.koreaherald.com/article/10972833"
-    },
-    {
-     "ad": "The Herald Business",
-     "link": "https://biz.heraldcorp.com/article/10972834"
-    },
-    {
-     "ad": "Voice of Emirates",
-     "link": "https://www.voiceofemirates.com/en/science-and-tech/2026/12/18/breaches-hit-south-koreas-four-largest-banks-financial-sector-on-high-alert/"
-    }
-   ],
-   "bulundu": "2026-12-20T08:12:00Z"
-  },
-  {
-   "id": "kaspersky-dropping-elephant-turkiye-kamu-savunma-casusluk",
-   "baslik": "Türkiye'yi hedef alan kamu ve savunma kuruluşlarına yönelik siber casusluk faaliyetleri tespit edildi",
-   "link": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi",
-   "kaynak": "Para Dergi",
-   "tarih": "2026-12-18",
-   "ozet": "Kaspersky, 2026 başından bu yana Türkiye, Pakistan ve Bangladeş'teki kamu ve savunma kuruluşlarını hedef alan, Dropping Elephant grubuyla ilişkilendirilen bir siber casusluk kampanyası tespit etti.",
-   "onem": 5,
-   "tur": "saldiri",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Kaspersky",
-    "Dropping Elephant",
-    "Zimbra",
-    "TEKNOFEST"
-   ],
-   "ulkeler": [
-    "TR",
-    "PK",
-    "BD"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Para Dergi",
-     "link": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi"
-    }
-   ],
-   "bulundu": "2026-12-20T08:12:00Z"
-  },
-  {
-   "id": "wockhardt-fidye-yazilimi-saldirisi",
-   "baslik": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
-   "link": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656",
-   "kaynak": "Medical Dialogues",
-   "tarih": "2026-12-19",
-   "ozet": "Hindistanlı ilaç şirketi Wockhardt, 7 Aralık'ta bilgi işlem altyapısına yönelik bir fidye yazılımı saldırısı tespit ettiğini doğruladı; sistemleri geri yükleme çalışmaları sürüyor.",
-   "onem": 2,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Wockhardt"
-   ],
-   "ulkeler": [
-    "IN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Medical Dialogues",
-     "link": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656"
-    }
-   ],
-   "bulundu": "2026-12-20T08:12:00Z"
-  },
-  {
-   "id": "yeni-zelanda-hanelere-siber-saldiri-hazirlik-cagrisi",
-   "baslik": "New Zealand Government urges citizens to prepare for major cyberattacks",
-   "link": "https://www.intelligentcio.com/apac/2026/12/16/new-zealand-government-urges-citizens-to-prepare-for-major-cyberattacks/",
-   "kaynak": "Intelligent CIO",
-   "tarih": "2026-12-16",
-   "ozet": "Yeni Zelanda hükümeti, artan siber saldırı riskine karşı ilk kez hanelere en az üç günlük yiyecek, su ve nakit bulundurmaları çağrısında bulundu.",
-   "onem": 3,
-   "tur": "diger",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Yeni Zelanda",
-    "NEMA"
-   ],
-   "ulkeler": [
-    "NZ"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Intelligent CIO",
-     "link": "https://www.intelligentcio.com/apac/2026/12/16/new-zealand-government-urges-citizens-to-prepare-for-major-cyberattacks/"
-    },
-    {
-     "ad": "Business Today",
-     "link": "https://www.businesstoday.in/world/story/from-food-to-cash-new-zealanders-told-to-keep-3-days-essentials-ready-amid-cyber-threats-574097-2026-12-17"
-    },
-    {
-     "ad": "Cybersecurity News",
-     "link": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning"
-    }
-   ],
-   "bulundu": "2026-12-20T08:12:00Z"
   }
  ]
 }
