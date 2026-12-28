@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-27T14:25:00Z",
-  "sonDurum": "30 arama, 3 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-28T06:17:00Z",
+  "sonDurum": "21 arama, 2 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-27T14:24:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformunda, bir kripto varlık platformunda ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri kurban olarak ilan etmeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından yüksek risk altında olduğunu göstermektedir; birçok ilde eş zamanlı yürütülen bilişim dolandırıcılığı operasyonları da organize suç faaliyetlerinin yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazanarak finans, sağlık, kolluk ve kamu hizmetlerinde operasyonel kesintilere yol açtığı, veri ihlallerinin önemli bir bölümünün ise tedarikçiler ve ele geçirilen hesaplar üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması, yedeklerin çevrim dışı saklanarak geri yükleme testlerinin yapılması ve tatil süresince yetkili bir nöbet düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-28T06:15:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformunda, bir kripto varlık platformunda ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri kurban olarak ilan etmeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermektedir; birçok ilde eş zamanlı yürütülen bilişim dolandırıcılığı operasyonları ise organize dolandırıcılık faaliyetlerinin yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazanarak finans, telekomünikasyon, eğitim ve kamu hizmetlerinde veri kayıplarına ve hizmet kesintilerine yol açtığı, ihlallerin önemli bir bölümünün de tedarikçiler ve ele geçirilen hesaplar üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -15,6 +15,65 @@
   ]
  },
  "haberler": [
+  {
+   "id": "vim-modeline-acigi-metin-dosyasi-komut-calistirma",
+   "baslik": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Vim metin düzenleyicisinde, sıkı denetimlere rağmen kullanıcının yalnızca bir metin dosyasını açmasıyla sistemde komut çalıştırılmasına olanak tanıyan bir güvenlik açığı tespit edildi.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Vim"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    }
+   ],
+   "bulundu": "2026-12-28T06:13:00Z"
+  },
+  {
+   "id": "vodafone-uk-siber-saldiri-25-bin-musteri",
+   "baslik": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+   "link": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2026-12-27",
+   "ozet": "Vodafone, 22 Aralık'ta yetkisiz bir üçüncü tarafın sistemlerine eriştiğini ve İngiltere'deki 25 binden az müşterinin sınırlı bilgilerinin ele geçirildiğini açıkladı; iletişim hizmetleri etkilenmedi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Vodafone",
+    "VodafoneThree"
+   ],
+   "ulkeler": [
+    "GB"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html"
+    },
+    {
+     "ad": "Haberler.com",
+     "link": "https://www.haberler.com/ekonomi/vodafone-uk-siber-saldirida-25-binden-az-20567181-haberi/"
+    },
+    {
+     "ad": "Dijitaliyidir",
+     "link": "https://dijitaliyidir.com/vodafone-hacklendi-ingilterede-25-bine-kadar-musteri-etkilendi-banka-bilgileri-de-var/"
+    }
+   ],
+   "bulundu": "2026-12-28T06:13:00Z"
+  },
   {
    "id": "apple-tls-acigi-iphone-mac-trafik-dinleme",
    "baslik": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
@@ -183,6 +242,10 @@
     {
      "ad": "DataBreaches.net",
      "link": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+    },
+    {
+     "ad": "Escudo Digital",
+     "link": "https://www.escudodigital.com/en/cybersecurity/students-worldwide-lose-access-to-course-materials-and-exams-following-blackboard-cyberattack.html"
     }
    ],
    "bulundu": "2026-12-27T11:22:00Z"
@@ -4336,68 +4399,6 @@
     }
    ],
    "bulundu": "2026-12-20T14:07:00Z"
-  },
-  {
-   "id": "jugged-sesli-oltalama-kiti-40-banka",
-   "baslik": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-   "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-18",
-   "ozet": "Urlscan araştırmacıları, ABD ve İngiltere'deki yaklaşık 40 bankanın müşterilerini hedef alan, canlı telefon dolandırıcılığı sırasında operatör onayıyla devreye giren Jugged adlı oltalama kitini tespit etti.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Jugged",
-    "urlscan",
-    "Chase",
-    "Barclays"
-   ],
-   "ulkeler": [
-    "US",
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
-    }
-   ],
-   "bulundu": "2026-12-20T12:20:00Z"
-  },
-  {
-   "id": "malezya-siber-tehdit-seviyesi-banka-islem-limiti",
-   "baslik": "Malezya'da siber saldırı: Bankalar işlem limiti getirdi",
-   "link": "https://trthaber.com/haber/dunya/malezyada-siber-saldiri-bankalar-islem-limiti-getirdi-967216.html",
-   "kaynak": "TRT Haber",
-   "tarih": "2026-12-20",
-   "ozet": "Malezya Ulusal Güvenlik Konseyi'nin siber tehdit seviyesini yükseltmesinin ardından bankalar ve ödeme ağı PayNet, bireysel ve kurumsal işlemlere geçici olarak 10 bin ringgitlik limit getirdi.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Malezya Ulusal Güvenlik Konseyi",
-    "PayNet",
-    "Malezya Bankalar Birliği"
-   ],
-   "ulkeler": [
-    "MY"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "TRT Haber",
-     "link": "https://trthaber.com/haber/dunya/malezyada-siber-saldiri-bankalar-islem-limiti-getirdi-967216.html"
-    },
-    {
-     "ad": "Free Malaysia Today",
-     "link": "https://freemalaysiatoday.com/category/nation/2026/12/18/malaysia-goes-on-alert-for-cybersecurity-threats"
-    }
-   ],
-   "bulundu": "2026-12-20T12:20:00Z"
   }
  ]
 }
