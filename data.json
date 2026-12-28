@@ -2,16 +2,16 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-28T15:20:00Z",
-  "sonDurum": "20 arama, 2 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-28T14:18:00Z",
+  "sonDurum": "24 arama, 5 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-28T15:18:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; birçok ilde eş zamanlı yürütülen bilişim dolandırıcılığı operasyonları ise organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, sağlık ve perakende sektörlerinde hizmet kesintilerinin yaşandığı, ihlallerin önemli bir bölümünün tedarikçiler, bulut hizmetleri ve ele geçirilen hesaplar üzerinden gerçekleştiği ve devlet kaynaklı olduğundan şüphelenilen konum sinyali karıştırma faaliyetlerinin ulaşım güvenliğini de etkilediği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-28T14:17:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; son günlerde on altı ilde eş zamanlı yürütülen ve sahte internet siteleri üzerinden yapılan dolandırıcılığı hedef alan operasyonlar ise organize siber dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim ve kamu hizmetlerinde kesintilerin yaşandığı, ihlallerin önemli bir bölümünün tedarikçiler, bulut hizmetleri ve ele geçirilen hesaplar üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
-   "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
-   "noel-haftasi-kuresel-finans-sektoru-siber-saldiri-dalgasi"
+   "16-ilde-siber-operasyon-80-tutuklama",
+   "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar"
   ]
  },
  "haberler": [
@@ -77,6 +77,173 @@
     }
    ],
    "bulundu": "2026-12-28T15:16:00Z"
+  },
+  {
+   "id": "16-ilde-siber-operasyon-80-tutuklama",
+   "baslik": "İçişleri Bakanlığı açıkladı! Oltalama siteleri ve yasa dışı bahise ağır darbe",
+   "link": "https://gzt.com/gundem/icisleri-bakanligi-acikladi-oltalama-siteleri-ve-yasa-disi-bahise-agir-darbe-4294098",
+   "kaynak": "GZT",
+   "tarih": "2026-12-28",
+   "ozet": "İçişleri Bakanlığı, 16 ilde son beş günde yürütülen siber suç operasyonlarında 114 şüphelinin yakalandığını, 80'inin tutuklandığını açıkladı; şüphelilerin oltalama siteleri ve sosyal medya üzerinden dolandırıcılık yaptığı belirtildi.",
+   "onem": 5,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "İçişleri Bakanlığı",
+    "Emniyet Genel Müdürlüğü",
+    "MASAK"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "GZT",
+     "link": "https://gzt.com/gundem/icisleri-bakanligi-acikladi-oltalama-siteleri-ve-yasa-disi-bahise-agir-darbe-4294098"
+    },
+    {
+     "ad": "Döviz.com Haber",
+     "link": "https://haber.doviz.com/gundem-haberleri/16-ilde-siber-operasyon-80-kisi-tutuklandi/975460"
+    },
+    {
+     "ad": "Yeni Akit",
+     "link": "https://www.yeniakit.com.tr/haber/16-ilde-siber-operasyon-cok-sayida-gozalti-var-2041281.html"
+    }
+   ],
+   "bulundu": "2026-12-28T14:15:00Z"
+  },
+  {
+   "id": "caixa-geral-de-depositos-siber-saldiri-cevrim-ici-bankacilik",
+   "baslik": "Portugal's largest bank suspends online services after cyberattack",
+   "link": "https://aa.com.tr/en/europe/portugal-s-largest-bank-suspends-online-services-after-cyberattack/4166203",
+   "kaynak": "Anadolu Agency",
+   "tarih": "2026-12-21",
+   "ozet": "Portekiz'in en büyük bankası Caixa Geral de Depósitos, siber saldırı nedeniyle çevrim içi ve mobil bankacılık hizmetlerini askıya aldı; yaklaşık 2,6 milyon müşteri etkilendi, veri ihlali bildirilmedi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Caixa Geral de Depósitos",
+    "Portekiz"
+   ],
+   "ulkeler": [
+    "PT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Agency",
+     "link": "https://aa.com.tr/en/europe/portugal-s-largest-bank-suspends-online-services-after-cyberattack/4166203"
+    },
+    {
+     "ad": "Gulf News",
+     "link": "https://gulfnews.com/business/banking/portugals-largest-bank-hit-by-cyberattack-disrupting-digital-banking-for-26-million-customers-1.500794616"
+    },
+    {
+     "ad": "Portugal Resident",
+     "link": "https://portugalresident.com/state-owned-bank-hit-by-cyberattack"
+    }
+   ],
+   "bulundu": "2026-12-28T14:15:00Z"
+  },
+  {
+   "id": "safepay-apple-ic-veriler-calindi-iddiasi",
+   "baslik": "Hackers threaten Apple design leak, claim thousands of internal bug reports",
+   "link": "https://cybernews.com/security/safepay-alleged-apple-product-designs-bug-reports/",
+   "kaynak": "Cybernews",
+   "tarih": "",
+   "ozet": "SafePay fidye yazılımı grubu, Apple'dan gizli ürün tasarımları, çalışan e-postaları ve binlerce iç hata kaydını çaldığını iddia ederek sızıntı tehdidinde bulundu; Apple iddiayı doğrulamadı.",
+   "onem": 3,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "SafePay",
+    "Apple"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cybernews",
+     "link": "https://cybernews.com/security/safepay-alleged-apple-product-designs-bug-reports/"
+    },
+    {
+     "ad": "Android Headlines",
+     "link": "https://www.androidheadlines.com/2026/12/safepay-extorts-apple-stolen-product-designs.html"
+    },
+    {
+     "ad": "Silicon UK",
+     "link": "https://www.silicon.co.uk/cybersecurity/safepay-apple-security-632779"
+    }
+   ],
+   "bulundu": "2026-12-28T14:15:00Z"
+  },
+  {
+   "id": "samba-15-acik-kritik-etki-alani-ele-gecirme",
+   "baslik": "Samba Discloses Vulnerabilities, Including Critical Flaws Enabling Domain Takeover",
+   "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+   "kaynak": "Cyber Security News",
+   "tarih": "",
+   "ozet": "Samba, etki alanı denetleyicilerinde tam etki alanı ele geçirilmesine yol açabilen ikisi kritik düzeyde olmak üzere 15 güvenlik açığını gideren güncellemeler yayımladı; kullanıcılara hızla güncelleme yapmaları önerildi.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Samba",
+    "CVE-2026-135113",
+    "CVE-2026-125632"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/"
+    },
+    {
+     "ad": "SecurityOnline",
+     "link": "https://securityonline.info/samba-security-updates-15-flaws-cve-2026-135113/"
+    }
+   ],
+   "bulundu": "2026-12-28T14:15:00Z"
+  },
+  {
+   "id": "zerotier-ihlali-denetleyici-anahtarlari-ag-yenileme",
+   "baslik": "ZeroTier tells users to rebuild their networks after a break-in to its systems",
+   "link": "https://cyberinsider.com/zerotier-data-breach-network-security/",
+   "kaynak": "CyberInsider",
+   "tarih": "",
+   "ozet": "Ağ sanallaştırma hizmeti ZeroTier, iç sistemlerine yetkisiz erişim tespit ettiğini açıkladı; denetleyici anahtarlarının açığa çıkmış olabileceği gerekçesiyle müşterilerden ağlarını yeniden oluşturmalarını ve çok faktörlü doğrulamayı sıfırlamalarını istedi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ZeroTier"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "CyberInsider",
+     "link": "https://cyberinsider.com/zerotier-data-breach-network-security/"
+    },
+    {
+     "ad": "Runtime Wire",
+     "link": "https://runtimewire.com/article/zerotier-tells-users-to-rebuild-their-networks-after-intruders-got-into-its"
+    }
+   ],
+   "bulundu": "2026-12-28T14:15:00Z"
   },
   {
    "id": "cacti-kritik-acik-oturumsuz-yonetici-hesabi",
@@ -2347,35 +2514,6 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -3179,6 +3317,35 @@
     {
      "ad": "Hürriyet",
      "link": "https://hurriyet.com.tr/gundem/kisisel-verileri-paraya-ceviren-siber-sebekeye-darbe-12-ilde-es-zamanli-panel-baskini-43422418"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
    "bulundu": "2026-12-22T10:15:00Z"
@@ -4013,7 +4180,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-21",
-   "ozet": "Belçika'da Federal Maliye İdaresi, Bpost, Carrefour, Argenta Bankası, Signpost, iktidar ortağı MR partisi ve üniversiteler dâhil çok sayıda kurum siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
+   "ozet": "Belçika'da Federal Maliye İdaresi, Bpost, Carrefour, Argenta Bankası, Signpost, MR partisi, üniversiteler ve son olarak Valonya-Brüksel Federasyonu siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -4287,164 +4454,6 @@
     }
    ],
    "bulundu": "2026-12-21T08:45:23Z"
-  },
-  {
-   "id": "advancedmd-65-bin-saglik-saglayicisi-sistem-kapatildi",
-   "baslik": "AdvancedMD takes software used by 65,000 providers offline over a security concern",
-   "link": "https://cryptobriefing.com/advancedmd-healthcare-software-offline-security-concern/",
-   "kaynak": "Crypto Briefing",
-   "tarih": "2026-12-18",
-   "ozet": "Sağlık yazılımı sağlayıcısı AdvancedMD, bir güvenlik endişesi nedeniyle 65 bin sağlık hizmeti sağlayıcısının kullandığı yazılımını çevrim dışı bıraktı; Redox da şirketle bağlantılarını kesti.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "AdvancedMD",
-    "Redox"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Crypto Briefing",
-     "link": "https://cryptobriefing.com/advancedmd-healthcare-software-offline-security-concern/"
-    },
-    {
-     "ad": "Runtime Wire",
-     "link": "https://runtimewire.com/article/advancedmd-expects-security-shutdown-to-last-into-friday-as-redox-cuts"
-    }
-   ],
-   "bulundu": "2026-12-21T08:23:00Z"
-  },
-  {
-   "id": "eurostar-tedarikci-yazilimi-ihlali-yolcu-verileri",
-   "baslik": "Eurostar Hacked - Customer's Personal Data Exposed in Cyber Attack",
-   "link": "https://cybersecuritynews.com/eurostar-hacked/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-20",
-   "ozet": "Eurostar, bir tedarikçisine ait yazılımda yaşanan güvenlik olayında yolcuların ad, e-posta, seyahat tarihi ve rezervasyon bilgilerinin açığa çıkmış olabileceğini açıkladı; ödeme ve pasaport verileri etkilenmedi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Eurostar"
-   ],
-   "ulkeler": [
-    "GB",
-    "FR",
-    "BE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/eurostar-hacked/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:23:00Z"
-  },
-  {
-   "id": "lowes-jsdelivr-cdn-webrtc-kart-kopyalama",
-   "baslik": "Hackers Abuse jsDelivr and Lowe's CDNs to Serve WebRTC Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Saldırganlar jsDelivr ve Lowe's içerik dağıtım ağlarını kötüye kullanarak ödeme sayfalarına kart kopyalama kodları yerleştirdi; kampanyanın DigiCert, Gap ve Barnes & Noble sitelerini de etkilediği bildirildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Lowe's",
-    "jsDelivr",
-    "Magecart",
-    "DigiCert",
-    "Barnes & Noble"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-    },
-    {
-     "ad": "Report URI",
-     "link": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:23:00Z"
-  },
-  {
-   "id": "mercor-ihlali-openai-google-veri-etiketleme",
-   "baslik": "Mercor hack fallout: Google pauses work with AI data-labeling startup",
-   "link": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/",
-   "kaynak": "Forbes",
-   "tarih": "2026-12-15",
-   "ozet": "Yapay zekâ veri etiketleme şirketi Mercor'un kasım ayında ele geçirilmesi OpenAI ve Google gibi müşterilerini etkiledi; Google, şirketle yürüttüğü çalışmaları askıya aldı.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Mercor",
-    "OpenAI",
-    "Google"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Forbes",
-     "link": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:23:00Z"
-  },
-  {
-   "id": "rolex-avustralya-musteri-verisi-ihlali",
-   "baslik": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
-   "link": "https://cybersecuritynews.com/rolex-australia-data-breach/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Rolex Avustralya, İsviçre merkezli Rolex SA sistemlerine yetkisiz erişim sonucunda müşterilerin ad, telefon, adres ve e-posta bilgilerinin kopyalandığını bildirdi; oltalama girişimlerine karşı uyarıda bulundu.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Rolex SA",
-    "Rolex Avustralya"
-   ],
-   "ulkeler": [
-    "AU",
-    "CH"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/rolex-australia-data-breach/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:23:00Z"
   }
  ]
 }
