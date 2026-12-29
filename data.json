@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-29T13:22:00Z",
-  "sonDurum": "21 arama, 5 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-29T15:27:00Z",
+  "sonDurum": "29 arama, 1 yeni, 6 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-29T13:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları ve oltalama sitelerine getirilen erişim engelleri de sahte ilan ve sahte yatırım yoluyla yapılan organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim, sanayi ve kamu hizmetlerinde kesintilerin yaşandığı, bulut hizmet sağlayıcıları ve yazılım dağıtım platformları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmekte; bu durumun kurumların güvenlik bütçeleri üzerinde de artış baskısı oluşturduğu değerlendirilmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-29T15:26:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları ve dolandırıcılık amaçlı sitelere getirilen erişim engelleri de sahte ilan ve sahte yatırım yoluyla yapılan organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı; finans, telekomünikasyon, eğitim, sanayi ve kamu yönetiminde hizmet kesintilerinin yaşandığı, bulut hizmet sağlayıcıları ve yazılım dağıtım platformları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -15,6 +15,31 @@
   ]
  },
  "haberler": [
+  {
+   "id": "microsoft-defender-iphone-zararli-siteleri-engelleyemiyor",
+   "baslik": "Microsoft Defender fails to block malicious sites on iPhones",
+   "link": "https://bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
+   "kaynak": "BleepingComputer",
+   "tarih": "",
+   "ozet": "Microsoft Defender'ın iPhone'larda kötü amaçlı siteleri engellemede başarısız olduğu bildirildi; bu durum, mobil cihaz korumasına güvenen kurumlar için ek risk oluşturmaktadır.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Microsoft",
+    "Apple"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones"
+    }
+   ],
+   "bulundu": "2026-12-29T15:22:00Z"
+  },
   {
    "id": "aa-yz-siber-saldirilar-guvenlik-harcamalari-artis",
    "baslik": "Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor",
@@ -220,6 +245,10 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
     }
    ],
    "bulundu": "2026-12-29T08:13:00Z"
@@ -809,6 +838,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     }
    ],
    "bulundu": "2026-12-28T10:13:00Z"
@@ -1216,6 +1249,10 @@
     {
      "ad": "Security Affairs",
      "link": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+    },
+    {
+     "ad": "Bloomberg HT",
+     "link": "https://www.bloomberght.com/cinli-bankalar-siber-saldiri-teyakkuzunda-3799154"
     }
    ],
    "bulundu": "2026-12-27T06:16:00Z"
@@ -1299,6 +1336,10 @@
     {
      "ad": "CP24",
      "link": "https://www.cp24.com/news/canada/2026/12/27/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
     }
    ],
    "bulundu": "2026-12-27T06:16:00Z"
@@ -1399,8 +1440,8 @@
   {
    "id": "springer-nature-siber-guvenlik-olayi-sistemler-askida",
    "baslik": "Springer Nature neden açılmıyor? Nature ve SpringerLink 503 hatası veriyor",
-   "link": "https://www.bolgegazetesivan.com/springer-nature-neden-acilmiyor-site-ne-zaman-duzelecek-siber-saldiri-mi-oldu-nature-ve-springerlink-neden-503-hatasi-veriyor-makale-gonderimi-yapilabiliyor-mu-veriler-calindi-mi",
-   "kaynak": "Van Bölge Gazetesi",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "kaynak": "BleepingComputer",
    "tarih": "2026-12-26",
    "ozet": "Akademik yayıncı Springer Nature, bir siber güvenlik olayı nedeniyle bazı sistemlerini önlem amacıyla askıya aldı; nature.com ve SpringerLink 24 Aralık'tan bu yana erişilemiyor.",
    "onem": 3,
@@ -1416,6 +1457,10 @@
     "GB"
    ],
    "kaynaklar": [
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
     {
      "ad": "Van Bölge Gazetesi",
      "link": "https://www.bolgegazetesivan.com/springer-nature-neden-acilmiyor-site-ne-zaman-duzelecek-siber-saldiri-mi-oldu-nature-ve-springerlink-neden-503-hatasi-veriyor-makale-gonderimi-yapilabiliyor-mu-veriler-calindi-mi"
@@ -4446,31 +4491,6 @@
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
-  },
-  {
-   "id": "kaspersky-ics-cert-2026-ucuncu-ceyrek-endustriyel-bilgisayar-zararli",
-   "baslik": "Kaspersky Finds Malware on 19.17% of Monitored Industrial Computers in Q3 2026",
-   "link": "https://cyberpress.org/industrial-malware-detections-rise",
-   "kaynak": "Cyber Press",
-   "tarih": "2026-12-21",
-   "ozet": "Kaspersky ICS CERT raporuna göre 2026'nın üçüncü çeyreğinde izlenen endüstriyel kontrol sistemi bilgisayarlarının yüzde 19,17'sinde zararlı nesneler engellendi; artış en çok Doğu Asya'da görüldü.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Kaspersky",
-    "XRed"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Press",
-     "link": "https://cyberpress.org/industrial-malware-detections-rise"
-    }
-   ],
-   "bulundu": "2026-12-21T11:54:07Z"
   }
  ]
 }
