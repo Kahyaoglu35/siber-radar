@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-29T08:16:00Z",
-  "sonDurum": "19 arama, 3 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-29T13:22:00Z",
+  "sonDurum": "21 arama, 5 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-29T08:15:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim ve kamu hizmetlerinde kesintilerin yaşandığı, bulut hizmet sağlayıcıları ve iş yönetim yazılımları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-29T13:20:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları ve oltalama sitelerine getirilen erişim engelleri de sahte ilan ve sahte yatırım yoluyla yapılan organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim, sanayi ve kamu hizmetlerinde kesintilerin yaşandığı, bulut hizmet sağlayıcıları ve yazılım dağıtım platformları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmekte; bu durumun kurumların güvenlik bütçeleri üzerinde de artış baskısı oluşturduğu değerlendirilmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -15,6 +15,148 @@
   ]
  },
  "haberler": [
+  {
+   "id": "aa-yz-siber-saldirilar-guvenlik-harcamalari-artis",
+   "baslik": "Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-siber-saldirilarin-hizlanmasinin-kurumlarin-guvenlik-harcamalarini-artirmasi-bekleniyor/4174269",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-29",
+   "ozet": "Uluslararası raporlara göre yapay zekâ ile hızlanan siber saldırılar kurumların güvenlik bütçelerini artırıyor; küresel siber güvenlik harcamasının 2026'da yaklaşık 310 milyar dolara ulaşması bekleniyor.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Gartner",
+    "IDC",
+    "IBM",
+    "ENISA"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-siber-saldirilarin-hizlanmasinin-kurumlarin-guvenlik-harcamalarini-artirmasi-bekleniyor/4174269"
+    }
+   ],
+   "bulundu": "2026-12-29T13:17:00Z"
+  },
+  {
+   "id": "ankara-jandarma-395-internet-sitesine-erisim-engeli",
+   "baslik": "395 internet sitesine erişim engeli getirildi",
+   "link": "https://www.aa.com.tr/tr/gundem/395-internet-sitesine-erisim-engeli-getirildi/4174183",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-29",
+   "ozet": "Ankara İl Jandarma Komutanlığının 21-27 Aralık'taki siber devriye çalışmalarında yasa dışı bahis, oltalama ve müstehcen içerik barındıran 395 internet sitesi tespit edildi ve Siber Güvenlik Başkanlığı aracılığıyla erişime kapatıldı.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Ankara İl Jandarma Komutanlığı",
+    "Siber Güvenlik Başkanlığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/gundem/395-internet-sitesine-erisim-engeli-getirildi/4174183"
+    }
+   ],
+   "bulundu": "2026-12-29T13:17:00Z"
+  },
+  {
+   "id": "bytedance-ui-tars-kritik-acik-npm-paketleri-istismar",
+   "baslik": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "ByteDance'in UI-TARS yapay zekâ ajanı yazılımındaki en yüksek önem derecesine sahip bir açığın saldırılarda kullanıldığı ve açığın üç npm paketinde hâlâ yamanmadığı bildirildi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "ByteDance",
+    "UI-TARS",
+    "npm"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    }
+   ],
+   "bulundu": "2026-12-29T13:17:00Z"
+  },
+  {
+   "id": "phoenix-contact-siber-saldiri-veri-hirsizligi",
+   "baslik": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-29",
+   "ozet": "Alman endüstriyel otomasyon şirketi Phoenix Contact, veri hırsızlığına ve iş aksamalarına yol açan bir siber saldırıya uğradığını açıkladı; şirket, saldırı örüntüsünün fidye yazılımı hazırlığına işaret ettiğini belirtti.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Phoenix Contact",
+    "Almanya"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+    }
+   ],
+   "bulundu": "2026-12-29T13:17:00Z"
+  },
+  {
+   "id": "sivas-7-ilde-sahte-satis-ilani-dolandiriciligi-4-tutuklama",
+   "baslik": "Sahte satış ilanlarıyla 2,2 milyon TL’lik dolandırıcılık! 7 ilde operasyon: 4 tutuklama",
+   "link": "https://haberton.com/sahte-satis-ilanlariyla-22-milyon-tllik-dolandiricilik-7-ilde-operasyon-4-tutuklama/",
+   "kaynak": "Haberton",
+   "tarih": "2026-12-29",
+   "ozet": "Sivas merkezli 7 ilde sanal medyada sahte satış ilanlarıyla 40 kişiyi yaklaşık 2,2 milyon TL dolandırdığı belirlenen şüphelilere operasyon düzenlendi; 14 gözaltından 4'ü tutuklandı.",
+   "onem": 4,
+   "tur": "operasyon",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Emniyet Genel Müdürlüğü",
+    "Sivas Cumhuriyet Başsavcılığı"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Haberton",
+     "link": "https://haberton.com/sahte-satis-ilanlariyla-22-milyon-tllik-dolandiricilik-7-ilde-operasyon-4-tutuklama/"
+    },
+    {
+     "ad": "Net Haber",
+     "link": "https://www.nethaber.com.tr/haber/sivas-merkezli-6-ilde-milyonluk-dolandiricilik-operasyonu-4-tutuklama-1080092"
+    }
+   ],
+   "bulundu": "2026-12-29T13:17:00Z"
+  },
   {
    "id": "ansible-galaxy-ihlali-github-oauth-belirtecleri",
    "baslik": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
@@ -37,6 +179,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
     }
    ],
    "bulundu": "2026-12-29T08:13:00Z"
@@ -70,6 +216,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/citrix-cloud-breach/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
     }
    ],
    "bulundu": "2026-12-29T08:13:00Z"
@@ -128,6 +278,10 @@
     {
      "ad": "IPCrime",
      "link": "https://www.ipcrime.com/2026/12/28/cisa-kev-2026-12-28-3-exploited-vulnerabilities/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
     }
    ],
    "bulundu": "2026-12-29T06:13:00Z"
@@ -2117,6 +2271,10 @@
     {
      "ad": "The Hacker News (acil yamalar)",
      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
     }
    ],
    "bulundu": "2026-12-25T06:15:00Z"
@@ -4313,180 +4471,6 @@
     }
    ],
    "bulundu": "2026-12-21T11:54:07Z"
-  },
-  {
-   "id": "mopsstealer-sahte-yz-kodlama-becerileri-20-github-deposu",
-   "baslik": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
-   "link": "https://cybersecuritynews.com/password-stealing-malware-fake/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Saldırganlar, parola çalan MopsStealer zararlısını sahte yapay zekâ kodlama becerilerine gizledi ve çalınan bir erişim anahtarıyla 20 meşru GitHub deposuna zararlı değişiklikler gönderdi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "MopsStealer",
-    "GitHub",
-    "Notepad++"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/password-stealing-malware-fake/"
-    }
-   ],
-   "bulundu": "2026-12-21T11:54:07Z"
-  },
-  {
-   "id": "belcika-kamu-kurumlari-sirketler-ardisik-siber-saldirilar",
-   "baslik": "Belçika'da kamu kurumları ve şirketler peş peşe siber saldırıların hedefi oldu",
-   "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-21",
-   "ozet": "Belçika'da Federal Maliye İdaresi, Bpost, Carrefour, Argenta Bankası, Signpost, MR partisi, üniversiteler ve son olarak Valonya-Brüksel Federasyonu siber saldırıya uğradı; Maliye'de yaklaşık 600 bin kişinin verileri çalındı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Federal Maliye İdaresi",
-    "Bpost",
-    "Signpost",
-    "MR",
-    "Carrefour"
-   ],
-   "ulkeler": [
-    "BE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781"
-    },
-    {
-     "ad": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125"
-    },
-    {
-     "ad": "Anadolu Ajansı (Signpost)",
-     "link": "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291"
-    },
-    {
-     "ad": "Anadolu Ajansı (Avrupa değerlendirmesi)",
-     "link": "https://www.aa.com.tr/tr/dunya/yapay-zekayla-artan-siber-saldirilar-avrupanin-guvenligini-tehdit-ediyor/4168248"
-    }
-   ],
-   "bulundu": "2026-12-21T10:16:00Z"
-  },
-  {
-   "id": "guitar-center-veri-ihlali-4-4-milyon",
-   "baslik": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-21",
-   "ozet": "ABD'li müzik aleti perakendecisi Guitar Center, 27 Kasım'da tespit edilen güvenlik olayında ödeme kartı bilgileri dahil verileri açığa çıkan yaklaşık 4,4 milyon kişinin etkilenebileceğini bildirdi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Guitar Center"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
-    },
-    {
-     "ad": "ClaimDepot",
-     "link": "https://www.claimdepot.com/data-breach/guitar-center-2026-12"
-    }
-   ],
-   "bulundu": "2026-12-21T10:16:00Z"
-  },
-  {
-   "id": "lavazza-siteleri-darksword-iphone-istismar-kiti",
-   "baslik": "DarkSword iPhone Exploit Kit Hid on Lavazza's Websites. Volvo May Be Next",
-   "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-21",
-   "ozet": "DarkSword ve Coruna bağlantılı iPhone istismar kitleri, Lavazza ile çok sayıda şirket ve haber sitesine yerleştirilerek eski iOS sürümlü cihazlardan parola, mesaj ve kripto cüzdan verisi çalmak için kullanıldı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Lavazza",
-    "DarkSword",
-    "Coruna",
-    "Apple",
-    "Volvo"
-   ],
-   "ulkeler": [
-    "IT",
-    "US",
-    "IN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
-    },
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/"
-    },
-    {
-     "ad": "VirusTotal Blog",
-     "link": "https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-    }
-   ],
-   "bulundu": "2026-12-21T10:16:00Z"
-  },
-  {
-   "id": "fbi-kuzey-kore-sahte-sirket-cita-lab-binance",
-   "baslik": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-21",
-   "ozet": "FBI, Kuzey Kore bağlantılı TraderTraitor grubunun kripto çalışanlarını sahte iş görüşmeleriyle hedef alan CITA Lab adlı sahte şirketi işlettiğini açıkladı; şirketin 6,3 milyar dolarlık Binance soygunuyla bağlantılı olduğu bildiriliyor.",
-   "onem": 3,
-   "tur": "operasyon",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "FBI",
-    "TraderTraitor",
-    "CITA Lab",
-    "Binance",
-    "Kuzey Kore"
-   ],
-   "ulkeler": [
-    "US",
-    "KP"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
-    }
-   ],
-   "bulundu": "2026-12-21T08:51:00Z"
   }
  ]
 }
