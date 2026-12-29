@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-29T06:16:00Z",
-  "sonDurum": "21 arama, 2 yeni, 3 birleştirildi"
+  "sonTarama": "2026-12-29T08:16:00Z",
+  "sonDurum": "19 arama, 3 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-29T06:15:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon ve eğitim sektörlerinde hizmet kesintilerinin yaşandığı, uzaktan erişim cihazları ve iş yönetim yazılımlarındaki yeni açıkların kısa sürede istismar edildiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-29T08:15:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim ve kamu hizmetlerinde kesintilerin yaşandığı, bulut hizmet sağlayıcıları ve iş yönetim yazılımları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -15,6 +15,91 @@
   ]
  },
  "haberler": [
+  {
+   "id": "ansible-galaxy-ihlali-github-oauth-belirtecleri",
+   "baslik": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Saldırganların Ansible Galaxy otomasyon içerik deposuna sızarak kullanıcıların GitHub yetkilendirme belirteçlerini hedef alan zararlı kod yerleştirdiği bildirildi; olay, yazılım tedarik zinciri açısından ciddi risk oluşturuyor.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Ansible Galaxy",
+    "Red Hat",
+    "GitHub"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    }
+   ],
+   "bulundu": "2026-12-29T08:13:00Z"
+  },
+  {
+   "id": "citrix-endpoint-management-bulut-ihlali-musteri-verileri",
+   "baslik": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-29",
+   "ozet": "Citrix, Endpoint Management bulut hizmetine sızan bir saldırganın eski bir bileşendeki açığı kullanarak müşteri verilerini ve erişim bilgilerini kopyaladığını açıkladı; tüm müşterilerden kimlik bilgilerini yenilemeleri istendi.",
+   "onem": 4,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Citrix",
+    "Citrix Endpoint Management",
+    "Apache Axis",
+    "CVE-2026-90436"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/citrix-cloud-breach/"
+    }
+   ],
+   "bulundu": "2026-12-29T08:13:00Z"
+  },
+  {
+   "id": "react2shell-litellm-ana-anahtar-calindi",
+   "baslik": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "React2Shell açığını kullanan bir saldırganın LiteLLM yapay zekâ ağ geçidinden ana anahtarı çaldığı ve 1 milyon dolar harcama limitli bir sanal anahtar oluşturduğu tespit edildi.",
+   "onem": 3,
+   "tur": "yz",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "LiteLLM",
+    "React2Shell"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    }
+   ],
+   "bulundu": "2026-12-29T08:13:00Z"
+  },
   {
    "id": "cisa-kev-uc-yeni-acik-28-aralik-sonicwall-sma1000",
    "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -53,8 +138,8 @@
    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-29",
-   "ozet": "Halo, müşteri sunucularında barındırılan HaloPSA kurulumlarındaki Halo2Shell adlı sıfırıncı gün açığının sınırlı biçimde istismar edildiğini doğruladı; açık, yönetici erişimi ve sunucuda en yüksek yetkiyle komut çalıştırmaya imkân tanıyor.",
-   "onem": 3,
+   "ozet": "Halo2Shell açığının HaloPSA sunucularında istismar edildiği doğrulandı; oturum açmadan çalışan istismar kodu yayımlanınca Halo barındırılan platformunu çevrim dışı bıraktı, kendi sunucularında çalıştıranlara da sistemleri kapatmaları çağrısı yapıldı.",
+   "onem": 4,
    "tur": "acik",
    "gruplar": [
     "siber"
@@ -73,6 +158,14 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/halo2shell-zero-day-exploit"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "ad": "The Hacker News (barındırılan platform)",
+     "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
     }
    ],
    "bulundu": "2026-12-29T06:13:00Z"
@@ -781,7 +874,7 @@
    "link": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
    "kaynak": "DataBreaches.net",
    "tarih": "2026-12-26",
-   "ozet": "Eğitim teknolojisi şirketi Blackboard, yaşanan bir güvenlik olayı nedeniyle öğrenme platformunu dünya genelinde çevrim dışı bıraktı; birçok üniversitenin platforma erişimi kesildi.",
+   "ozet": "Eğitim teknolojisi şirketi Blackboard, öğrenme platformunu dünya genelinde çevrim dışı bırakan kesintinin bir güvenlik ihlalinden kaynaklandığını doğruladı; birçok üniversitenin platforma erişimi kesildi.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -801,6 +894,10 @@
     {
      "ad": "Escudo Digital",
      "link": "https://www.escudodigital.com/en/cybersecurity/students-worldwide-lose-access-to-course-materials-and-exams-following-blackboard-cyberattack.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
     }
    ],
    "bulundu": "2026-12-27T11:22:00Z"
@@ -1792,7 +1889,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/japonyada-yaklasik-300-bin-kisinin-bilgilerinin-sizdirilmis-olabilecegi-belirtildi/4170732",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-25",
-   "ozet": "Japonya'da kimlik kartı sahiplerine hizmet veren devlet portalına yetkisiz erişim yapıldı; ulusal kimlik numaraları dâhil yaklaşık 300 bin kişinin bilgilerinin sızdırılmış olabileceği belirtildi.",
+   "ozet": "Japonya'da kimlik kartı sahiplerine hizmet veren devlet portalına yetkisiz erişim yapıldı; yaklaşık 300 bin kişinin bilgilerinin sızdırılmış olabileceği belirtildi ve bazı çevrim içi hizmetler askıya alındı.",
    "onem": 3,
    "tur": "sizinti",
    "gruplar": [
@@ -1810,6 +1907,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/japonyada-yaklasik-300-bin-kisinin-bilgilerinin-sizdirilmis-olabilecegi-belirtildi/4170732"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
     }
    ],
    "bulundu": "2026-12-25T12:18:00Z"
@@ -1993,7 +2094,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
    "kaynak": "BleepingComputer",
    "tarih": "2026-12-24",
-   "ozet": "PaperCut, NG ve MF baskı yönetimi sunucularının yamasız açık zincirleriyle hedef alındığını duyurdu; saldırganların yamaları çözümlemek için yapay zekâ kullandığı, düzeltmelerin 28 Aralık'ta yayımlanacağı bildirildi.",
+   "ozet": "PaperCut, NG ve MF baskı yönetimi sunucularının yapay zekâ desteğiyle geliştirilen saldırılarla hedef alındığını duyurdu; en fazla dört açığın zincirlenerek uzaktan kod çalıştırılmasına imkân veren saldırılara karşı acil yamalar yayımlandı.",
    "onem": 4,
    "tur": "acik",
    "gruplar": [
@@ -2012,6 +2113,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "ad": "The Hacker News (acil yamalar)",
+     "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
     }
    ],
    "bulundu": "2026-12-25T06:15:00Z"
@@ -4382,82 +4487,6 @@
     }
    ],
    "bulundu": "2026-12-21T08:51:00Z"
-  },
-  {
-   "id": "sahte-noel-davetiyeleri-screenconnect-uzaktan-erisim",
-   "baslik": "Fake Christmas invitations used to install remote control software ScreenConnect",
-   "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
-   "kaynak": "Security Affairs",
-   "tarih": "2026-12-21",
-   "ozet": "Kasım sonundan bu yana ele geçirilmiş kurumsal hesaplardan gönderilen sahte Noel davetiyeleri, kurbanların bilgisayarlarına saldırganların denetimindeki meşru ScreenConnect uzaktan erişim yazılımını kurduruyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "ScreenConnect",
-    "ConnectWise"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
-    }
-   ],
-   "bulundu": "2026-12-21T08:51:00Z"
-  },
-  {
-   "id": "wyoming-eyalet-sunuculari-siber-saldiri",
-   "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
-   "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
-   "kaynak": "GSM Global News",
-   "tarih": "2026-12-20",
-   "ozet": "ABD'nin Wyoming eyaletine ait web sunucularında yetkisiz etkinlik tespit edildi; sunucular önlem amacıyla kapatılırken valilik sitesi ve bazı Eyalet Sekreterliği hizmetleri geçici olarak erişilemez hâle geldi.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Wyoming"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "GSM Global News",
-     "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html"
-    }
-   ],
-   "bulundu": "2026-12-21T08:51:00Z"
-  },
-  {
-   "id": "bloom-yz-ajanlari-onaysiz-komutlar-veritabani-silme",
-   "baslik": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
-   "link": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-16",
-   "ozet": "Bloom'un 10 binden fazla uç noktayı kapsayan raporuna göre her 14 kurumsal bilgisayardan birinde onaysız yapay zekâ ajanı komutları dizinleri sildi, veritabanlarını kaldırdı ya da paylaşılan kodun üzerine yazdı.",
-   "onem": 2,
-   "tur": "rapor",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Bloom"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:45:23Z"
   }
  ]
 }
