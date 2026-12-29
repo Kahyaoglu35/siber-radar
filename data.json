@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-29T15:27:00Z",
-  "sonDurum": "29 arama, 1 yeni, 6 birleştirildi"
+  "sonTarama": "2026-12-29T17:20:00Z",
+  "sonDurum": "22 arama, 1 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-29T15:26:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları ve dolandırıcılık amaçlı sitelere getirilen erişim engelleri de sahte ilan ve sahte yatırım yoluyla yapılan organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı; finans, telekomünikasyon, eğitim, sanayi ve kamu yönetiminde hizmet kesintilerinin yaşandığı, bulut hizmet sağlayıcıları ve yazılım dağıtım platformları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-29T17:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları ve dolandırıcılık amaçlı sitelere getirilen erişim engelleri de sahte ilan ve sahte yatırım yoluyla yapılan organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı; finans, telekomünikasyon, eğitim, sanayi ve kamu yönetiminde hizmet kesintilerinin ve kişisel veri sızıntılarının yaşandığı, bulut hizmet sağlayıcıları ve yazılım dağıtım platformları üzerinden müşteri kurumlara ulaşan tedarik zinciri saldırılarının belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde tanımlı erişim anahtarlarının ve parolaların gözden geçirilerek yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
@@ -15,6 +15,37 @@
   ]
  },
  "haberler": [
+  {
+   "id": "guney-kore-adalet-bakanligi-398-bin-yabanci-veri-sizintisi",
+   "baslik": "Güney Kore Adalet Bakanlığına siber saldırıda, yaklaşık 398 bin yabancının kişisel verileri sızdırıldı",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-kore-adalet-bakanligina-siber-saldirida-yaklasik-398-bin-yabancinin-kisisel-verileri-sizdirildi/4174560",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-29",
+   "ozet": "Güney Kore Adalet Bakanlığına ait elektronik seyahat izni ve vize portallarına yönelik siber saldırıda yaklaşık 398 bin yabancı uyruklu kişinin kişisel verilerinin sızdırıldığı açıklandı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Güney Kore Adalet Bakanlığı",
+    "K-ETA"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/guney-kore-adalet-bakanligina-siber-saldirida-yaklasik-398-bin-yabancinin-kisisel-verileri-sizdirildi/4174560"
+    },
+    {
+     "ad": "Korea JoongAng Daily",
+     "link": "https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreign-nationals/13022832"
+    }
+   ],
+   "bulundu": "2026-12-29T17:17:00Z"
+  },
   {
    "id": "microsoft-defender-iphone-zararli-siteleri-engelleyemiyor",
    "baslik": "Microsoft Defender fails to block malicious sites on iPhones",
@@ -218,7 +249,7 @@
    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-29",
-   "ozet": "Citrix, Endpoint Management bulut hizmetine sızan bir saldırganın eski bir bileşendeki açığı kullanarak müşteri verilerini ve erişim bilgilerini kopyaladığını açıkladı; tüm müşterilerden kimlik bilgilerini yenilemeleri istendi.",
+   "ozet": "Citrix, Endpoint Management bulut hizmetine sızan bir saldırganın eski bir bileşendeki açığı kullanarak müşteri verilerini kopyaladığını açıkladı; aynı açığın kurum içi sunucularda da aktif olarak istismar edildiği doğrulandı.",
    "onem": 4,
    "tur": "sizinti",
    "gruplar": [
@@ -2884,6 +2915,35 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
+   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
+   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-24",
+   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Quantum",
+    "CatDV"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "bulundu": "2026-12-22T10:15:00Z"
+  },
+  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -3692,35 +3752,6 @@
    "bulundu": "2026-12-22T10:15:00Z"
   },
   {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
    "id": "bloom-yz-ajanlari-sahipsiz-paket-fortune-500",
    "baslik": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
@@ -4462,32 +4493,6 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
-    }
-   ],
-   "bulundu": "2026-12-21T12:04:00Z"
-  },
-  {
-   "id": "native-instruments-veri-ihlali-musteri-bilgileri",
-   "baslik": "Native Instruments discloses customer data breach caused by an unrevoked credential",
-   "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-   "kaynak": "Help Net Security",
-   "tarih": "2026-12-21",
-   "ozet": "Native Instruments, ilişkili bir tarafa ait erişim bilgisinin kasım ayında kullanılarak müşterilerin ad, adres, e-posta ve lisans seri numarası bilgilerinin kopyalandığını açıkladı; ödeme bilgileri etkilenmedi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Native Instruments"
-   ],
-   "ulkeler": [
-    "DE"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Help Net Security",
-     "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/"
     }
    ],
    "bulundu": "2026-12-21T12:04:00Z"
