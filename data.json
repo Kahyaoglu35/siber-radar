@@ -2,19 +2,81 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-28T14:18:00Z",
-  "sonDurum": "24 arama, 5 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-29T06:16:00Z",
+  "sonDurum": "21 arama, 2 yeni, 3 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-28T14:17:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; son günlerde on altı ilde eş zamanlı yürütülen ve sahte internet siteleri üzerinden yapılan dolandırıcılığı hedef alan operasyonlar ise organize siber dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim ve kamu hizmetlerinde kesintilerin yaşandığı, ihlallerin önemli bir bölümünün tedarikçiler, bulut hizmetleri ve ele geçirilen hesaplar üzerinden gerçekleştiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık kritik sistemlerin güvenlik güncellemelerinin önceliklendirilmesi, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-29T06:15:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde eş zamanlı yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon ve eğitim sektörlerinde hizmet kesintilerinin yaşandığı, uzaktan erişim cihazları ve iş yönetim yazılımlarındaki yeni açıkların kısa sürede istismar edildiği görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık uzaktan erişim ve yönetim sistemlerinin güvenlik güncellemelerinin gecikmeksizin tamamlanması, çalışan ve tedarikçi hesaplarında çok aşamalı kimlik doğrulamanın zorunlu tutulması ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
-   "16-ilde-siber-operasyon-80-tutuklama",
-   "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar"
+   "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
+   "16-ilde-siber-operasyon-80-tutuklama"
   ]
  },
  "haberler": [
+  {
+   "id": "cisa-kev-uc-yeni-acik-28-aralik-sonicwall-sma1000",
+   "baslik": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "kaynak": "CISA",
+   "tarih": "2026-12-28",
+   "ozet": "CISA, SonicWall SMA1000 uzaktan erişim cihazları, Movable Type ve Rocket Terminal Emulator ürünlerindeki üç açığı aktif istismar edilen açıklar kataloğuna ekledi; federal kurumlara 31 Aralık'a kadar süre verildi.",
+   "onem": 4,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "CISA",
+    "SonicWall",
+    "CVE-2026-152654",
+    "Movable Type",
+    "Rocket Software"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "ad": "IPCrime",
+     "link": "https://www.ipcrime.com/2026/12/28/cisa-kev-2026-12-28-3-exploited-vulnerabilities/"
+    }
+   ],
+   "bulundu": "2026-12-29T06:13:00Z"
+  },
+  {
+   "id": "halo2shell-halopsa-sifir-gun-aktif-istismar",
+   "baslik": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-29",
+   "ozet": "Halo, müşteri sunucularında barındırılan HaloPSA kurulumlarındaki Halo2Shell adlı sıfırıncı gün açığının sınırlı biçimde istismar edildiğini doğruladı; açık, yönetici erişimi ve sunucuda en yüksek yetkiyle komut çalıştırmaya imkân tanıyor.",
+   "onem": 3,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Halo",
+    "HaloPSA",
+    "Halo2Shell"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/halo2shell-zero-day-exploit"
+    }
+   ],
+   "bulundu": "2026-12-29T06:13:00Z"
+  },
   {
    "id": "electrolux-avustralya-cevrim-ici-magazalar-siber-saldiri",
    "baslik": "Electrolux'ün Avustralya'daki çevrim içi mağazalarına siber saldırı",
@@ -534,7 +596,7 @@
    "link": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
    "kaynak": "Security Affairs",
    "tarih": "2026-12-27",
-   "ozet": "Vodafone, 22 Aralık'ta yetkisiz bir üçüncü tarafın sistemlerine eriştiğini ve İngiltere'deki 25 binden az müşterinin sınırlı bilgilerinin ele geçirildiğini açıkladı; iletişim hizmetleri etkilenmedi.",
+   "ozet": "Vodafone, 22 Aralık'ta yetkisiz bir üçüncü tarafın sistemlerine eriştiğini ve İngiltere'deki 25 binden az müşterinin banka bilgileri dâhil sınırlı verilerinin ele geçirildiğini açıkladı; iletişim hizmetleri etkilenmedi.",
    "onem": 3,
    "tur": "sizinti",
    "gruplar": [
@@ -4393,64 +4455,6 @@
     {
      "ad": "Help Net Security",
      "link": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:45:23Z"
-  },
-  {
-   "id": "jpcert-artex-yz-saldirilari-altyapi-hizli-degisim",
-   "baslik": "AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days",
-   "link": "https://cybersecuritynews.com/ai-cyberattack-warning/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-14",
-   "ozet": "Japonya'nın siber olaylara müdahale merkezi JPCERT/CC, saldırganların ARTEX gibi yapay zekâ destekli araçlarla veri çaldığını ve sunucularını iki üç gün içinde kapatarak iz sürmeyi zorlaştırdığını bildirdi.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "JPCERT/CC",
-    "ARTEX"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ai-cyberattack-warning/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:45:23Z"
-  },
-  {
-   "id": "n0n-fidye-grubu-amazon-102-milyon-kayit-iddiasi",
-   "baslik": "Ransomware group n0n claims to have breached Amazon and other major corporations",
-   "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
-   "kaynak": "SC Media",
-   "tarih": "2026-12-20",
-   "ozet": "Fidye yazılımı grubu n0n, Amazon hizmetlerine ait 102 milyondan fazla kaydı çaldığını iddia etti; Amazon sistemlerinin güvende olduğunu açıklarken grup, Accenture, Ford ve CVS Health'i de hedef gösterdi.",
-   "onem": 3,
-   "tur": "fidye",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "n0n",
-    "Amazon",
-    "Accenture",
-    "Ford",
-    "CVS Health"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SC Media",
-     "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations"
     }
    ],
    "bulundu": "2026-12-21T08:45:23Z"
