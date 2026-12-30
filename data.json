@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-30T10:20:00Z",
-  "sonDurum": "20 arama, 3 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-30T12:18:00Z",
+  "sonDurum": "20 arama, 2 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-30T10:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, bankacılık, sağlık, perakende, telekomünikasyon ve kamu hizmetlerinde kesintiler ile kişisel veri sızıntılarının sürdüğü, yazılım geliştirme platformları, bulut hizmet sağlayıcıları ve mobil cihazlar üzerinden kurumlara ulaşan saldırıların belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sunucu ve uygulamaların güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde ve yazılım geliştirme ortamlarında tanımlı erişim anahtarlarının ve parolaların yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-30T12:17:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, Avrupa ve Asya'da birçok bankanın çevrim içi hizmetlerini geçici olarak durdurmak zorunda kaldığı, sağlık, perakende, telekomünikasyon ve kamu hizmetlerinde kesintiler ile kişisel veri sızıntılarının sürdüğü ve bulut hizmet sağlayıcıları ile yazılım geliştirme platformları üzerinden kurumlara ulaşan saldırıların belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sunucu ve uygulamaların güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde ve yazılım geliştirme ortamlarında tanımlı erişim anahtarlarının ve parolaların yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "16-ilde-siber-operasyon-80-tutuklama",
@@ -15,6 +15,59 @@
   ]
  },
  "haberler": [
+  {
+   "id": "malta-bank-of-valletta-cevrim-ici-bankacilik-siber-saldiri",
+   "baslik": "Malta merkezli Bank of Valletta siber saldırı şüphesiyle 3 gündür çevrim içi hizmet veremiyor",
+   "link": "https://www.aa.com.tr/tr/dunya/malta-merkezli-bank-of-valletta-siber-saldiri-suphesiyle-3-gundur-cevrim-ici-hizmet-veremiyor/4175659",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-30",
+   "ozet": "Malta'nın en büyük bankalarından Bank of Valletta, 27 Aralık'ta şüpheli hareketlilik tespit etmesinin ardından internet ve mobil bankacılığı durdurdu; bazı temel müşteri verilerinin etkilendiği bildirildi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Bank of Valletta",
+    "Malta Merkez Bankası"
+   ],
+   "ulkeler": [
+    "MT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/malta-merkezli-bank-of-valletta-siber-saldiri-suphesiyle-3-gundur-cevrim-ici-hizmet-veremiyor/4175659"
+    }
+   ],
+   "bulundu": "2026-12-30T12:15:00Z"
+  },
+  {
+   "id": "macos-rpg-stealer-sahte-chrome-guncellemesi",
+   "baslik": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Chrome güncellemesi kılığına giren yeni bir macOS zararlı yazılımı, kullanıcıların kayıtlı parolalarını çalıyor ve tarayıcı oturumlarını ele geçiriyor.",
+   "onem": 2,
+   "tur": "diger",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "RPG Stealer",
+    "Apple",
+    "Google Chrome"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    }
+   ],
+   "bulundu": "2026-12-30T12:15:00Z"
+  },
   {
    "id": "bunkerbuster-linux-cekirdegi-ipv6-guvenlik-duvari-acigi",
    "baslik": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -144,6 +197,32 @@
    "bulundu": "2026-12-30T11:17:00Z"
   },
   {
+   "id": "eztaxreturn-veri-ihlali-2-6-milyon-kisi",
+   "baslik": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "kaynak": "SecurityWeek",
+   "tarih": "",
+   "ozet": "ABD'li çevrim içi vergi beyannamesi hizmeti ezTaxReturn'de yaşanan veri ihlalinin yaklaşık 2,6 milyon kişiyi etkilediği bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ezTaxReturn"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+    }
+   ],
+   "bulundu": "2026-12-30T10:17:00Z"
+  },
+  {
    "id": "oscar-health-uc-veri-ihlali-8-1-milyon-kisi",
    "baslik": "Oscar Health Data Breaches Impact 8.1 Million People",
    "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
@@ -199,32 +278,6 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
-    }
-   ],
-   "bulundu": "2026-12-30T10:17:00Z"
-  },
-  {
-   "id": "eztaxreturn-veri-ihlali-2-6-milyon-kisi",
-   "baslik": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-   "kaynak": "SecurityWeek",
-   "tarih": "",
-   "ozet": "ABD'li çevrim içi vergi beyannamesi hizmeti ezTaxReturn'de yaşanan veri ihlalinin yaklaşık 2,6 milyon kişiyi etkilediği bildirildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "ezTaxReturn"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
     }
    ],
    "bulundu": "2026-12-30T10:17:00Z"
@@ -2136,7 +2189,7 @@
    "link": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
    "kaynak": "Security Affairs",
    "tarih": "2026-12-25",
-   "ozet": "Saldırganlar, Coinbase'in para yatırma işlemlerini yürüten yazılımındaki bir hatayı istismar ederek şirkete ait fonları ele geçirdi; kaybın 85 milyon dolar olduğu bildirildi ve açık kapatıldı.",
+   "ozet": "Saldırganlar, Coinbase'in para yatırma yazılımındaki bir hatayı istismar ederek şirkete ait yaklaşık 85 milyon dolarlık fonu ele geçirdi; şirket, müşteri fonlarının etkilenmediğini açıkladı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -4391,70 +4444,6 @@
     }
    ],
    "bulundu": "2026-12-22T08:07:00Z"
-  },
-  {
-   "id": "apple-ios-mobilebackup-sifir-gun-acigi-hedefli-saldiri",
-   "baslik": "Apple Confirms iPhone Zero-Day May Have Been Exploited in Targeted Spyware Attacks",
-   "link": "https://cybersecuritynews.com/iphone-zero-day/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-22",
-   "ozet": "Apple, iPhone ve iPad cihazlarının yedekleme bileşenindeki sıfır gün açığını kapatan acil güncelleme yayımladı; açığın son derece gelişmiş hedefli saldırılarda istismar edilmiş olabileceği bildirildi.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Apple",
-    "CVE-2026-145459",
-    "Citizen Lab"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/iphone-zero-day/"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "banglades-25-banka-dijital-hizmet-kisitlama-siber-tehdit",
-   "baslik": "Bangladeş'te çok sayıda banka, siber saldırı endişesiyle dijital hizmetlerini kısıtladı",
-   "link": "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-21",
-   "ozet": "Bangladeş'te bazı banka müşterilerinin hesaplarından izinsiz para çekildiği iddiaları ve siber saldırı tehdidi üzerine en az 25 banka, dijital bankacılık hizmetlerini geçici olarak durdurdu veya kısıtladı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Bangladeş Merkez Bankası"
-   ],
-   "ulkeler": [
-    "BD"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
   }
  ]
 }
