@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-30T11:21:00Z",
-  "sonDurum": "23 arama, 5 yeni, 4 birleştirildi"
+  "sonTarama": "2026-12-30T10:20:00Z",
+  "sonDurum": "20 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-30T11:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, bankacılık, perakende, telekomünikasyon ve kamu hizmetlerinde kesintiler ile kişisel veri sızıntılarının sürdüğü, yazılım geliştirme platformları ve bulut hizmet sağlayıcıları üzerinden müşteri kurumlara ulaşan saldırıların belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sunucu ve uygulamaların güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde ve yazılım geliştirme ortamlarında tanımlı erişim anahtarlarının ve parolaların yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-30T10:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, bankacılık, sağlık, perakende, telekomünikasyon ve kamu hizmetlerinde kesintiler ile kişisel veri sızıntılarının sürdüğü, yazılım geliştirme platformları, bulut hizmet sağlayıcıları ve mobil cihazlar üzerinden kurumlara ulaşan saldırıların belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sunucu ve uygulamaların güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde ve yazılım geliştirme ortamlarında tanımlı erişim anahtarlarının ve parolaların yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "16-ilde-siber-operasyon-80-tutuklama",
@@ -142,6 +142,92 @@
     }
    ],
    "bulundu": "2026-12-30T11:17:00Z"
+  },
+  {
+   "id": "oscar-health-uc-veri-ihlali-8-1-milyon-kisi",
+   "baslik": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "kaynak": "SecurityWeek",
+   "tarih": "2026-12-30",
+   "ozet": "ABD'li sağlık sigortası şirketi Oscar Health, üç ayrı veri ihlalinde yaklaşık 8,1 milyon kişinin kimlik, iletişim, sosyal güvenlik ve klinik bilgilerinin etkilendiğini açıkladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Oscar Health",
+    "Texas Attorney General"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+    }
+   ],
+   "bulundu": "2026-12-30T10:17:00Z"
+  },
+  {
+   "id": "p7-veri-hirsizi-binlerce-iphone-logo-c2",
+   "baslik": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-30",
+   "ozet": "iVerify, sahte bir video sitesi üzerinden iOS istismar kitiyle yayılan P7 adlı veri hırsızı zararlının aralık sonunda 90'dan fazla ülkede binlerce iPhone'a bulaştığını tespit etti.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "iVerify",
+    "P7",
+    "Apple"
+   ],
+   "ulkeler": [
+    "MX",
+    "FR",
+    "DE",
+    "NG",
+    "EG",
+    "CN"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    }
+   ],
+   "bulundu": "2026-12-30T10:17:00Z"
+  },
+  {
+   "id": "eztaxreturn-veri-ihlali-2-6-milyon-kisi",
+   "baslik": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "kaynak": "SecurityWeek",
+   "tarih": "",
+   "ozet": "ABD'li çevrim içi vergi beyannamesi hizmeti ezTaxReturn'de yaşanan veri ihlalinin yaklaşık 2,6 milyon kişiyi etkilediği bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ezTaxReturn"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+    }
+   ],
+   "bulundu": "2026-12-30T10:17:00Z"
   },
   {
    "id": "anthropic-claude-masaustu-gizli-parmak-izi-modulu",
@@ -4366,118 +4452,6 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "ivanti-bulut-itsm-askiya-alindi-calinan-kimlik-bilgileri",
-   "baslik": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-21",
-   "ozet": "Ivanti, çalınan entegrasyon kimlik bilgileriyle bazı Microsoft 365 ortamlarına erişilmesi üzerine bulut hizmet yönetimi platformunu kapattı; Microsoft, saldırıyı yapay zekâ destekli otomatik araçlar kullanan Storm-3429 kampanyasına bağladı.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Ivanti",
-    "Microsoft 365",
-    "Storm-3429",
-    "ARTEX"
-   ],
-   "ulkeler": [
-    "US",
-    "GB"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-    },
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/"
-    },
-    {
-     "ad": "The Hacker News (Storm-3429)",
-     "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "orlando-health-siber-olay-sistem-kesintisi",
-   "baslik": "Orlando Health hit with system outage in 'cyber event'",
-   "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event",
-   "kaynak": "Central Florida Public Media",
-   "tarih": "2026-12-21",
-   "ozet": "ABD'nin Florida eyaletindeki Orlando Health, sistemlerini günlerdir etkileyen siber saldırının yapay zekâ destekli bir araçla gerçekleştirildiğini doğruladı; hasta hizmetlerinde aksama yaşandığı ve veri hırsızlığı iddiasıyla davalar açıldığı bildirildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Orlando Health"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Central Florida Public Media",
-     "link": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event"
-    },
-    {
-     "ad": "WDBO",
-     "link": "https://www.wdbo.com/news/local/orlando-health-reports-cyber-event-impacting-systems/5NFQGOAD4ZDGJCN25DBYTBBIAY/"
-    },
-    {
-     "ad": "Infobae",
-     "link": "https://infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas"
-    },
-    {
-     "ad": "FOX 35 Orlando",
-     "link": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "silver-fox-valleyrat-belarus-telegram-oltalama",
-   "baslik": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-21",
-   "ozet": "Kaspersky, Çin bağlantılı olduğu değerlendirilen Silver Fox grubunun Telegram üzerinden sahte sipariş belgeleriyle Belarus'taki hedeflere ValleyRAT uzaktan erişim Truva atı yaydığını tespit etti.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Silver Fox",
-    "ValleyRAT",
-    "Kaspersky",
-    "Telegram"
-   ],
-   "ulkeler": [
-    "BY",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
