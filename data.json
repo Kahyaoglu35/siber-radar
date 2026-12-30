@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-30T06:20:00Z",
-  "sonDurum": "22 arama, 6 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-30T11:21:00Z",
+  "sonDurum": "23 arama, 5 yeni, 4 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-30T06:18:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, finans, telekomünikasyon, eğitim ve kamu hizmetlerinde kesintiler ile kişisel veri sızıntılarının yaşandığı, yapay zekâ geliştiricilerinin ve açık kaynak yazılım kuruluşlarının sistemleri ile bulut hizmet sağlayıcıları üzerinden müşteri kurumlara ulaşan saldırıların belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde ve yazılım geliştirme ortamlarında tanımlı erişim anahtarlarının ve parolaların yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-30T11:19:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de yaygın kullanılan bir sosyal içerik platformu, bir kripto varlık platformu ve tanınmış bir mobilya markasında yaşanan ihlaller ile fidye yazılımı gruplarının yerli şirketleri hedef göstermeyi sürdürmesi, kurumların veri güvenliği, mali kayıp ve itibar açısından ciddi risk altında olduğunu göstermekte; çok sayıda ilde yürütülen siber dolandırıcılık operasyonları da organize dolandırıcılığın yoğunluğunu teyit etmektedir. Küresel ölçekte yapay zekâ destekli saldırıların hız ve ölçek kazandığı, bankacılık, perakende, telekomünikasyon ve kamu hizmetlerinde kesintiler ile kişisel veri sızıntılarının sürdüğü, yazılım geliştirme platformları ve bulut hizmet sağlayıcıları üzerinden müşteri kurumlara ulaşan saldırıların belirgin biçimde arttığı görülmektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sunucu ve uygulamaların güvenlik güncellemelerinin gecikmeksizin tamamlanması, bulut hizmetlerinde ve yazılım geliştirme ortamlarında tanımlı erişim anahtarlarının ve parolaların yenilenmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
    "16-ilde-siber-operasyon-80-tutuklama",
@@ -16,21 +16,149 @@
  },
  "haberler": [
   {
-   "id": "google-gemini-4-model-kodu-calindi",
-   "baslik": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "id": "bunkerbuster-linux-cekirdegi-ipv6-guvenlik-duvari-acigi",
+   "baslik": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
    "kaynak": "The Hacker News",
    "tarih": "2026-12-29",
-   "ozet": "Google, 24-25 Aralık'ta bir çalışan kimlik bilgisindeki zafiyetten yararlanan saldırganın bulut test ortamına sızarak Gemini 4 yapay zekâ modellerine ait kodları kopyaladığını doğruladı; müşteri verilerine erişim tespit edilmedi.",
-   "onem": 4,
+   "ozet": "Linux çekirdeğinde keşfedilen ve BunkerBuster adı verilen açık, güvenlik duvarı kurallarıyla engellenen hizmetlere IPv6 üzerinden erişime imkân tanıyor; büyük dağıtımlar henüz yama yayımlamadı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Linux",
+    "CVE-2026-157642"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    }
+   ],
+   "bulundu": "2026-12-30T11:17:00Z"
+  },
+  {
+   "id": "hirvatistan-bankalar-market-zinciri-siber-saldiri",
+   "baslik": "Hırvatistan'da bankalara ve market zincirine yönelik siber saldırı düzenlendi",
+   "link": "https://www.aa.com.tr/tr/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi/4175385",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-30",
+   "ozet": "Hırvatistan'da bazı bankalar ile büyük bir market zinciri siber saldırıya uğradı; müşterilerin kimlik numarası ve e-posta gibi kişisel verilerine erişildi, finansal bilgilerin etkilenmediği açıklandı.",
+   "onem": 2,
    "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "AZOP",
+    "HRT"
+   ],
+   "ulkeler": [
+    "HR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi/4175385"
+    }
+   ],
+   "bulundu": "2026-12-30T11:17:00Z"
+  },
+  {
+   "id": "lantern-vpn-ihlali-imzalama-anahtarlari",
+   "baslik": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-29",
+   "ozet": "Lantern VPN'deki ihlalde Android ve Linux imzalama anahtarlarının açığa çıktığı, doğrudan indirilen Android uygulamasının hâlâ sızan anahtarlardan biriyle imzalandığı bildirildi.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Lantern"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+    }
+   ],
+   "bulundu": "2026-12-30T11:17:00Z"
+  },
+  {
+   "id": "laravel-livewire-kritik-kimliksiz-kod-calistirma",
+   "baslik": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-29",
+   "ozet": "Laravel Livewire, 4.3.2–4.4.13 sürümlerini etkileyen ve kimlik doğrulaması olmadan uzaktan PHP kodu çalıştırılmasına olanak tanıyan kritik bir açığı yamaladı.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Laravel",
+    "Livewire"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    }
+   ],
+   "bulundu": "2026-12-30T11:17:00Z"
+  },
+  {
+   "id": "qemu-sanal-makine-kacis-acigi-netcup",
+   "baslik": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2026-12-29",
+   "ozet": "QEMU'daki sanal makineden kaçışa imkân veren açık nedeniyle Alman barındırma sağlayıcısı netcup, müşterilerinden sunucularını tamamen kapatıp yeniden başlatmalarını istedi; yazılımsal yeniden başlatma yeterli görülmüyor.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "QEMU",
+    "netcup"
+   ],
+   "ulkeler": [
+    "DE"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+    }
+   ],
+   "bulundu": "2026-12-30T11:17:00Z"
+  },
+  {
+   "id": "anthropic-claude-masaustu-gizli-parmak-izi-modulu",
+   "baslik": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Anthropic, Claude masaüstü uygulamasındaki gizli cihaz parmak izi modülünü kaldırdı; şirket, Claude Code'daki gizli veri toplayıcının kullanıcıların yüzde 10'undan azını etkilediğini açıkladı.",
+   "onem": 2,
+   "tur": "yz",
    "gruplar": [
     "siber",
     "yapay_zeka"
    ],
    "varliklar": [
-    "Google",
-    "Gemini 4"
+    "Anthropic",
+    "Claude"
    ],
    "ulkeler": [
     "US"
@@ -38,19 +166,35 @@
    "kaynaklar": [
     {
      "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+     "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
     },
     {
      "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
+     "link": "https://bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
+    }
+   ],
+   "bulundu": "2026-12-30T06:15:00Z"
+  },
+  {
+   "id": "apache-activemq-kritik-acik-kimliksiz-kod-calistirma",
+   "baslik": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "kaynak": "The Hacker News",
+   "tarih": "",
+   "ozet": "Apache ActiveMQ ileti aracısında, WebSocket desteği etkin sunucularda kimlik doğrulaması olmadan uzaktan kod çalıştırılmasına imkân veren kritik bir açık bulundu.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Apache ActiveMQ"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
     {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html"
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
     }
    ],
    "bulundu": "2026-12-30T06:15:00Z"
@@ -87,7 +231,7 @@
    "baslik": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
    "kaynak": "The Hacker News",
-   "tarih": "",
+   "tarih": "2026-12-29",
    "ozet": "CISA, GLPI, CAREL ve W3C ihlalinde kullanılan Nu Validator yazılımlarındaki aktif olarak istismar edilen dört açığı kataloğuna ekleyerek kurumları acilen yama uygulamaya çağırdı.",
    "onem": 4,
    "tur": "acik",
@@ -107,6 +251,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "ad": "CISA",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
    ],
    "bulundu": "2026-12-30T06:15:00Z"
@@ -139,45 +287,21 @@
    "bulundu": "2026-12-30T06:15:00Z"
   },
   {
-   "id": "apache-activemq-kritik-acik-kimliksiz-kod-calistirma",
-   "baslik": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "id": "google-gemini-4-model-kodu-calindi",
+   "baslik": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
    "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Apache ActiveMQ ileti aracısında, WebSocket desteği etkin sunucularda kimlik doğrulaması olmadan uzaktan kod çalıştırılmasına imkân veren kritik bir açık bulundu.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Apache ActiveMQ"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-    }
-   ],
-   "bulundu": "2026-12-30T06:15:00Z"
-  },
-  {
-   "id": "anthropic-claude-masaustu-gizli-parmak-izi-modulu",
-   "baslik": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "kaynak": "The Hacker News",
-   "tarih": "",
-   "ozet": "Anthropic, Claude masaüstü uygulamasında bulunan gizli cihaz parmak izi modülünü kaldırdığını ve Android ile iOS uygulamalarındaki benzer kodu devre dışı bıraktığını açıkladı.",
-   "onem": 2,
-   "tur": "yz",
+   "tarih": "2026-12-29",
+   "ozet": "Google, 24-25 Aralık'ta bir çalışan kimlik bilgisindeki zafiyetten yararlanan saldırganın bulut test ortamına sızarak Gemini 4 yapay zekâ modellerine ait kodları kopyaladığını doğruladı; müşteri verilerine erişim tespit edilmedi.",
+   "onem": 4,
+   "tur": "sizinti",
    "gruplar": [
     "siber",
     "yapay_zeka"
    ],
    "varliklar": [
-    "Anthropic",
-    "Claude"
+    "Google",
+    "Gemini 4"
    ],
    "ulkeler": [
     "US"
@@ -185,7 +309,19 @@
    "kaynaklar": [
     {
      "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    },
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html"
     }
    ],
    "bulundu": "2026-12-30T06:15:00Z"
@@ -414,6 +550,10 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
     }
    ],
    "bulundu": "2026-12-29T08:13:00Z"
@@ -517,6 +657,10 @@
     {
      "ad": "BleepingComputer",
      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     }
    ],
    "bulundu": "2026-12-29T06:13:00Z"
@@ -4337,161 +4481,6 @@
     }
    ],
    "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "skills-sh-4000-zararli-yz-becerisi-bilgi-hirsizi",
-   "baslik": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
-   "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Saldırganlar, skills.sh dizinine 9.000'i aşkın sahte yapay zekâ ajan becerisi yükleyerek Windows sistemlerinde parola, çerez ve kripto cüzdan verilerini çalan bir bilgi hırsızı yazılım yaydı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "skills.sh",
-    "JFrog",
-    "GitHub"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-    }
-   ],
-   "bulundu": "2026-12-22T06:18:00Z"
-  },
-  {
-   "id": "abd-senatosu-yz-cip-ihracat-kontrol-yasalari",
-   "baslik": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-21",
-   "ozet": "ABD Senatosu, Nvidia çiplerinin kısıtlamalara rağmen Çin'e ulaştığı yönündeki haberlerin ardından gelişmiş yapay zekâ çiplerinin ihracatını sıkılaştıran ve konum doğrulamasını zorunlu kılan üç yasa tasarısını oy birliğiyle kabul etti.",
-   "onem": 2,
-   "tur": "mevzuat",
-   "gruplar": [
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ABD Senatosu",
-    "Nvidia",
-    "Çin"
-   ],
-   "ulkeler": [
-    "US",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
-    }
-   ],
-   "bulundu": "2026-12-21T14:17:00Z"
-  },
-  {
-   "id": "carnegie-mellon-universitesi-yz-destekli-siber-saldiri",
-   "baslik": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
-   "link": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
-   "kaynak": "WPXI",
-   "tarih": "2026-12-20",
-   "ozet": "Carnegie Mellon Üniversitesi, geçen hafta başlayan ve yapay zekâ destekli olduğundan şüphelenilen siber saldırının yayılması üzerine bazı ağlarını çevrim dışı bıraktı; saldırganın kimlik bilgilerini ele geçirmeye çalıştığı değerlendiriliyor.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Carnegie Mellon University"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "WPXI",
-     "link": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/"
-    }
-   ],
-   "bulundu": "2026-12-21T14:17:00Z"
-  },
-  {
-   "id": "abd-bankalari-cin-yz-destekli-saldiri-degerlendirmesi",
-   "baslik": "Banks suspect China behind AI-fueled cyberattacks",
-   "link": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/",
-   "kaynak": "Implicator",
-   "tarih": "2026-12-17",
-   "ozet": "ABD'nin büyük bankaları, yapay zekâ ajanlarıyla hızlandırılan saldırıların önemli bölümünün arkasında yüksek olasılıkla Çin ve diğer devlet aktörlerinin bulunduğunu değerlendirdi; ABD Hazine Bakanlığına bağlı FinCEN de sızma yaşadığını açıkladı.",
-   "onem": 4,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "ARTEX",
-    "FinCEN",
-    "Çin"
-   ],
-   "ulkeler": [
-    "US",
-    "CN"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Implicator",
-     "link": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/"
-    },
-    {
-     "ad": "Gizmodo",
-     "link": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089"
-    },
-    {
-     "ad": "SecNews",
-     "link": "https://www.secnews.gr/en/760533/trapezes-ipa-kina-kyvernoepitheseis-ai/"
-    }
-   ],
-   "bulundu": "2026-12-21T12:20:00Z"
-  },
-  {
-   "id": "google-gemini-ozel-sohbet-basliklari-acigi",
-   "baslik": "Google Gemini Flaw Let Anyone See Other Users' Private Chat Titles Without Login",
-   "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-21",
-   "ozet": "Google, Gemini web uygulamasında oturum açmamış kişilerin diğer kullanıcıların özel sohbet başlıklarını canlı görev bildirimleri üzerinden görebilmesine yol açan açığı giderdi; tam sohbet içeriklerinin etkilenmediği bildirildi.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Google",
-    "Gemini"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability"
-    }
-   ],
-   "bulundu": "2026-12-21T12:20:00Z"
   }
  ]
 }
