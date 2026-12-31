@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2026-12-31T08:22:00Z",
-  "sonDurum": "27 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2026-12-31T10:18:00Z",
+  "sonDurum": "26 arama, 1 yeni, 5 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2026-12-31T08:20:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarının çevresinde para karşılığı keşif faaliyeti yürüten bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformu ile bir kripto varlık platformunda yaşanan ihlaller ve çok sayıda ilde yürütülen dolandırıcılık operasyonları, kurumların casusluk, mali kayıp ve itibar riskleri karşısında yüksek dikkat göstermesi gerektiğini ortaya koymaktadır. Küresel ölçekte Avrupa'da kamu kurumlarına ve bankalara yönelik saldırıların yoğunlaştığı, önde gelen yapay zekâ şirketlerinin de hedef alındığı ve büyük bir perakende şirketinin saldırılar nedeniyle bir ayda yaklaşık 1 milyar Avustralya doları satış kaybına uğradığı görülmekte olup bu tablo, siber olayların iş sürekliliğini ve gelirleri doğrudan tehdit ettiğini göstermektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin tamamlanması, tedarikçilerin kurum sistemlerine erişim yetkilerinin gözden geçirilmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
+  "guncellendi": "2026-12-31T10:17:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarının çevresinde para karşılığı keşif faaliyeti yürüten bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformu ile bir kripto varlık platformunda yaşanan ihlaller ve çok sayıda ilde yürütülen dolandırıcılık operasyonları, kurumların casusluk, mali kayıp ve itibar riskleri karşısında yüksek dikkat göstermesi gerektiğini ortaya koymaktadır. Küresel ölçekte Fransa ve İtalya başta olmak üzere Avrupa'da kamu kurumlarına ve finans sektörüne yönelik saldırıların belirgin biçimde yoğunlaştığı, yapay zekânın saldırıların hızını ve ölçeğini artırdığı ve büyük bir perakende şirketinin saldırılar nedeniyle yaklaşık 1 milyar Avustralya doları satış kaybına uğradığı görülmektedir; bu tablo, siber olayların iş sürekliliğini ve gelirleri doğrudan tehdit ettiğini göstermektedir. Yılbaşı tatil döneminde azalan personel kapasitesinden yararlanılarak saldırı girişimlerinin ve sızdırılan verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin tamamlanması, tedarikçilerin kurum sistemlerine erişim yetkilerinin gözden geçirilmesi ve tatil süresince yetkili bir nöbet ve olay müdahale düzeninin işletilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
@@ -15,6 +15,80 @@
   ]
  },
  "haberler": [
+  {
+   "id": "italya-1-ekim-28-aralik-1422-siber-saldiri",
+   "baslik": "İtalya'da 1 Ekim-28 Aralık'ta 1422 siber saldırı oldu, durumun kötüleştiği bildirildi",
+   "link": "https://www.haberler.com/guncel/italya-da-1-ekim-28-aralik-ta-1422-siber-saldiri-20578650-haberi/",
+   "kaynak": "Haberler.com",
+   "tarih": "2026-12-31",
+   "ozet": "İtalya'da 1 Ekim-28 Aralık döneminde 1422 siber saldırı kaydedildiği, vaka sayısının on kattan fazla arttığı ve durumun kötüleştiği bildirildi.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "İtalya"
+   ],
+   "ulkeler": [
+    "IT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Haberler.com",
+     "link": "https://www.haberler.com/guncel/italya-da-1-ekim-28-aralik-ta-1422-siber-saldiri-20578650-haberi/"
+    },
+    {
+     "ad": "Karar",
+     "link": "https://www.karar.com/dunya-haberleri/italyada-siber-saldirilar-10-kat-artti-2093844"
+    },
+    {
+     "ad": "A Haber",
+     "link": "https://www.ahaber.com.tr/dunya/2026/12/31/italyada-siber-saldiri-vakalari-bir-yilda-10-kati-asti"
+    }
+   ],
+   "bulundu": "2026-12-31T10:15:00Z"
+  },
+  {
+   "id": "anthropic-google-benzeri-siber-saldiri-girisimleri-engellendi",
+   "baslik": "Google'ın ardından Claude'un geliştiricisi Anthropic'e de siber saldırı",
+   "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/googlein-ardindan-claudeun-gelistiricisi-anthropice-de-siber-saldiri-haberi-852732",
+   "kaynak": "Dünya Gazetesi",
+   "tarih": "2026-12-31",
+   "ozet": "Reuters'ın haberine göre Anthropic, Google'a yönelik saldırılara benzeyen siber saldırı girişimlerini tespit edip engelledi; model ağırlıkları ile müşteri ve çalışan verilerinin etkilenmediği bildirildi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic",
+    "Google"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/googlein-ardindan-claudeun-gelistiricisi-anthropice-de-siber-saldiri-haberi-852732"
+    },
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "ad": "Euronews",
+     "link": "https://tr.euronews.com/2026/12/31/anthropic-googleun-yapay-zeka-kodu-hirsizliginin-ardindan-siber-saldiri-engellendi"
+    },
+    {
+     "ad": "Hürriyet",
+     "link": "https://www.hurriyet.com.tr/dunya/yapay-zekaya-siber-saldiri-43432609"
+    }
+   ],
+   "bulundu": "2026-12-31T08:18:00Z"
+  },
   {
    "id": "samsung-electronics-tedarikci-uzerinden-ihlal-calisan-verileri",
    "baslik": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
@@ -41,34 +115,6 @@
     {
      "ad": "The Star",
      "link": "https://www.thestar.com.my/tech/tech-news/2026/12/28/hackers-breached-samsung-electronics039-systems-by-infiltrating-vendor-mp-says"
-    }
-   ],
-   "bulundu": "2026-12-31T08:18:00Z"
-  },
-  {
-   "id": "anthropic-google-benzeri-siber-saldiri-girisimleri-engellendi",
-   "baslik": "Google'ın ardından Claude'un geliştiricisi Anthropic'e de siber saldırı",
-   "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/googlein-ardindan-claudeun-gelistiricisi-anthropice-de-siber-saldiri-haberi-852732",
-   "kaynak": "Dünya Gazetesi",
-   "tarih": "2026-12-31",
-   "ozet": "Reuters'ın haberine göre Anthropic, Google'a yönelik saldırılara benzeyen siber saldırı girişimlerini tespit edip engelledi; model ağırlıkları ile müşteri ve çalışan verilerinin etkilenmediği bildirildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Anthropic",
-    "Google"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Dünya Gazetesi",
-     "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/googlein-ardindan-claudeun-gelistiricisi-anthropice-de-siber-saldiri-haberi-852732"
     }
    ],
    "bulundu": "2026-12-31T08:18:00Z"
@@ -318,11 +364,12 @@
    "link": "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-30",
-   "ozet": "Fransa Ulusal Meclisi'nin internet sitesi ile seçim portalı \"0xRuby\" imzalı saldırıyla erişime kapatıldı; Başbakan Lecornu, ülkenin benzeri görülmemiş bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı.",
+   "ozet": "Fransa Ulusal Meclisi'nin internet sitesi ile seçim portalı \"0xRuby\" imzalı saldırıyla erişime kapatıldı; Başbakan Lecornu, yapay zekânın da etkili olduğu benzeri görülmemiş bir saldırı dalgası yaşandığını açıkladı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
-    "siber"
+    "siber",
+    "yapay_zeka"
    ],
    "varliklar": [
     "Fransa Ulusal Meclisi",
@@ -344,6 +391,10 @@
     {
      "ad": "Son Dakika",
      "link": "https://www.sondakika.com/dunya/haber-basbakan-lecornu-benzeri-gorulmemis-siber-saldiri-20577459/"
+    },
+    {
+     "ad": "France 24",
+     "link": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
     }
    ],
    "bulundu": "2026-12-30T14:21:00Z"
@@ -788,6 +839,10 @@
     {
      "ad": "CISA",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
     }
    ],
    "bulundu": "2026-12-30T06:15:00Z"
@@ -1797,40 +1852,6 @@
     }
    ],
    "bulundu": "2026-12-28T06:13:00Z"
-  },
-  {
-   "id": "wyoming-eyalet-sunuculari-siber-saldiri",
-   "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
-   "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
-   "kaynak": "GSM Global News",
-   "tarih": "2026-12-28",
-   "ozet": "Wyoming eyaletinde sunuculara yönelik saldırıların ardından siber acil durum ilan edildi ve Ulusal Muhafız göreve hazır tutuldu; kişisel verilerin çalındığı açıklandı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Wyoming"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "GSM Global News",
-     "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
-    },
-    {
-     "ad": "Cowboy State Daily",
-     "link": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:51:00Z"
   },
   {
    "id": "apple-tls-acigi-iphone-mac-trafik-dinleme",
@@ -3074,7 +3095,7 @@
    "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
    "kaynak": "SecurityWeek",
    "tarih": "2026-12-22",
-   "ozet": "Avustralya yetkilileri, Woolworths'ü de etkileyen siber saldırı dalgasının arkasında suç örgütlerinin bulunduğunu açıkladı; şirket, 8-30 Aralık döneminde yaklaşık 1 milyar Avustralya doları satış kaybı bildirdi.",
+   "ozet": "Avustralya yetkilileri, Woolworths'ü de etkileyen siber saldırı dalgasının arkasında suç örgütlerinin bulunduğunu açıkladı; saldırıların şirkete yaklaşık 647 milyon ABD doları (1 milyar Avustralya doları) satış kaybı yaşattığı bildirildi.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -3099,6 +3120,10 @@
     {
      "ad": "Herkes Duysun",
      "link": "https://herkesduysun.com/dunya/woolworths-siber-saldiri-sonrasi-1-milyar-avustralya-dolari-kaybetti-311226005/"
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/siber-saldiri-avustralyali-perakende-sirketi-woolworthsa-647-milyon-dolara-mal-oldu/4176565"
     }
    ],
    "bulundu": "2026-12-25T10:17:00Z"
@@ -3811,35 +3836,6 @@
    "bulundu": "2026-12-24T08:08:01Z"
   },
   {
-   "id": "quantum-catdv-sifir-gun-gizli-yonetici-hesaplari",
-   "baslik": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-   "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Saldırganların, Quantum CatDV medya varlık yönetimi sunucusundaki iki sıfır gün açığını istismar ederek gizli yönetici hesapları oluşturduğu ve dosya yazdığı belirlendi; CISA açıkları kataloğuna ekledi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Quantum",
-    "CatDV"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "bulundu": "2026-12-22T10:15:00Z"
-  },
-  {
    "id": "almanya-genc-yz-destekli-karanlik-ag-uyusturucu-pazari",
    "baslik": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
    "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
@@ -4427,6 +4423,35 @@
     }
    ],
    "bulundu": "2026-12-22T15:18:00Z"
+  },
+  {
+   "id": "mia-yz-kuantum-kriptografik-egemenlik-turkiye",
+   "baslik": "Dijital 'kilitler' büyük risk altında! Ulusal egemenliğe 'kuantum' tehdit",
+   "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916",
+   "kaynak": "Milliyet",
+   "tarih": "2026-12-21",
+   "ozet": "Milli İstihbarat Akademisi analizi, yapay zekâ ve kuantum bilişimdeki gelişmelerin şifrelemeyi zayıflatarak ulusal egemenliği tehdit ettiği uyarısında bulunuyor ve ulusal kuantum sonrası geçiş programı öneriyor.",
+   "onem": 4,
+   "tur": "rapor",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Milli İstihbarat Akademisi",
+    "Türkiye"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Milliyet",
+     "link": "https://www.milliyet.com.tr/gundem/dijital-kilitler-buyuk-risk-altinda-ulusal-egemenlige-kuantum-tehdit-7725916"
+    }
+   ],
+   "bulundu": "2026-12-22T14:10:00Z"
   }
  ]
 }
