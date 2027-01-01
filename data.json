@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-01T08:18:00Z",
-  "sonDurum": "25 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2027-01-01T10:25:00Z",
+  "sonDurum": "22 arama, 3 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-01T08:17:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi, kurum ağlarına erişimlerin suç forumlarında satışa çıkarılması ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu hizmetlerini, finans sektörünü ve büyük teknoloji şirketlerini hedef almakta; bazı ülkelerde kimlik, vergi ve bankacılık gibi hizmetlerin tedbir amacıyla geçici olarak kapatılması ve yazılım sağlayıcıları üzerinden müşteri sistemlerine erişilmesi öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve sahte ses ya da görüntü içeren dolandırıcılık girişimlerinin artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, yazılım ve hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
+  "guncellendi": "2027-01-01T10:23:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu hizmetlerini, finans sektörünü ve teknoloji şirketlerini hedef almakta; bazı ülkelerde kamu hizmetlerinin tedbir amacıyla geçici olarak kapatılması, yazılım sağlayıcıları üzerinden müşteri sistemlerine erişilmesi ve market soğutma sistemleri gibi operasyonel altyapıların hedef alınması öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve enerji gibi kritik sektörlere yönelik saldırıların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, yazılım ve hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
@@ -15,6 +15,97 @@
   ]
  },
  "haberler": [
+  {
+   "id": "enerji-sektoru-dijitallesme-siber-guvenlik-ihtiyaci-artiyor",
+   "baslik": "Enerji sektöründe dijitalleşmenin yaygınlaşmasıyla siber güvenlik ihtiyacı artıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-sektorunde-dijitallesmenin-yayginlasmasiyla-siber-guvenlik-ihtiyaci-artiyor/4177730",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2027-01-01",
+   "ozet": "Global Enerji Derneği Başkanı Murat Dilek, enerji sektöründe dijitalleşmeyle siber risklerin arttığını, yapay zekânın hem tehdit hem savunma aracı olduğunu ve güvenliğin şebeke operasyonlarını da kapsaması gerektiğini vurguladı.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "turkiye",
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Global Enerji Derneği",
+    "Murat Dilek",
+    "IEA"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/ekonomi/enerji-sektorunde-dijitallesmenin-yayginlasmasiyla-siber-guvenlik-ihtiyaci-artiyor/4177730"
+    }
+   ],
+   "bulundu": "2027-01-01T10:21:00Z"
+  },
+  {
+   "id": "noname05716-avrupa-market-sogutma-sistemleri-bka-aranan",
+   "baslik": "Yüzlerce noktaya sızdılar! Milyonluk zararın perde arkası: Rus hacker her yerde aranıyor",
+   "link": "https://milliyet.com.tr/dunya/son-dakika-yuzlerce-noktaya-sizdilar-milyonluk-zararin-perde-arkasi-rus-hacker-her-yerde-araniyor-7837488",
+   "kaynak": "Milliyet",
+   "tarih": "2027-01-01",
+   "ozet": "Almanya Federal Kriminal Dairesi, Avrupa'da yüzlerce marketin soğutma sistemlerine yönelik saldırılarla bağlantılı NoName057(16) grubundan beş kişiyi arıyor; Fransa'da gıda bozulması nedeniyle milyonlarca dolarlık zarar oluştu.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "NoName057(16)",
+    "BKA",
+    "Fransa",
+    "Almanya",
+    "Rusya"
+   ],
+   "ulkeler": [
+    "FR",
+    "DE",
+    "RU"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Milliyet",
+     "link": "https://milliyet.com.tr/dunya/son-dakika-yuzlerce-noktaya-sizdilar-milyonluk-zararin-perde-arkasi-rus-hacker-her-yerde-araniyor-7837488"
+    }
+   ],
+   "bulundu": "2027-01-01T10:21:00Z"
+  },
+  {
+   "id": "projectdiscovery-nuclei-kirmizi-takim-testi-belirtec-sizintisi",
+   "baslik": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes",
+   "link": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2027-01-01",
+   "ozet": "ProjectDiscovery'nin iç kırmızı takım testinde herkese açık bir iş akışı günlüğüne sızan erişim belirteci, imzalı deneme şablonlarının incelenmeden Nuclei sürümüne eklenmesine yol açtı; kullanıcıların kimlik bilgilerini yenilemesi önerilmektedir.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "ProjectDiscovery",
+    "Nuclei",
+    "GitHub",
+    "StepSecurity"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/"
+    }
+   ],
+   "bulundu": "2027-01-01T10:21:00Z"
+  },
   {
    "id": "fransa-france-titres-kimlik-pasaport-sitesi-veri-hirsizligi",
    "baslik": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
@@ -1178,7 +1269,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-30",
-   "ozet": "Fransa Ulusal Meclisi'nin internet sitesi ile seçim portalı \"0xRuby\" imzalı saldırıyla erişime kapatıldı; Başbakan Lecornu, yapay zekânın da etkili olduğu benzeri görülmemiş bir saldırı dalgası yaşandığını açıkladı.",
+   "ozet": "Fransa Ulusal Meclisi'nin internet sitesi ile çok sayıda kamu hizmeti \"0xRuby\" imzalı saldırılarla hedef alındı; Başbakan Lecornu, yapay zekânın da etkili olduğu benzeri görülmemiş bir saldırı dalgası yaşandığını açıkladı.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -1199,7 +1290,7 @@
      "link": "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593"
     },
     {
-     "ad": "Anadolu Ajansı (hükümet açıklaması)",
+     "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya/4176016"
     },
     {
@@ -2670,40 +2761,6 @@
     }
    ],
    "bulundu": "2026-12-28T06:13:00Z"
-  },
-  {
-   "id": "wyoming-eyalet-sunuculari-siber-saldiri",
-   "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
-   "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
-   "kaynak": "GSM Global News",
-   "tarih": "2026-12-28",
-   "ozet": "Wyoming eyaletinde sunuculara yönelik saldırıların ardından siber acil durum ilan edildi ve Ulusal Muhafız göreve hazır tutuldu; kişisel verilerin çalındığı açıklandı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Wyoming"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "GSM Global News",
-     "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
-    },
-    {
-     "ad": "Cowboy State Daily",
-     "link": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
-    }
-   ],
-   "bulundu": "2026-12-21T08:51:00Z"
   },
   {
    "id": "apple-tls-acigi-iphone-mac-trafik-dinleme",
@@ -4453,72 +4510,6 @@
     }
    ],
    "bulundu": "2026-12-24T09:17:00Z"
-  },
-  {
-   "id": "credit-mutuel-arkea-bt-saglayicisi-220-milyon-avro-soygun",
-   "baslik": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
-   "link": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-23",
-   "ozet": "Fransız bankası Crédit Mutuel Arkéa'ya bir dış BT hizmet sağlayıcısı üzerinden düzenlenen siber saldırıda kaybın 220 milyon avroya ulaşabileceği açıklandı; dokuz kişi hakkında soruşturma başlatıldı.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Crédit Mutuel Arkéa",
-    "Paris Savcılığı"
-   ],
-   "ulkeler": [
-    "FR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/"
-    },
-    {
-     "ad": "BleepingComputer",
-     "link": "https://bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider"
-    },
-    {
-     "ad": "Cybernews",
-     "link": "https://cybernews.com/news/credit-mutuel-arkea-hack-preliminary-loss-estimate/"
-    }
-   ],
-   "bulundu": "2026-12-24T09:17:00Z"
-  },
-  {
-   "id": "anthropic-yz-tarayici-21337-acik-yamalandi",
-   "baslik": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-23",
-   "ozet": "Anthropic, yapay zekâ tabanlı açık kaynak tarayıcısının Ekim 2026'dan bu yana tespit ettiği 21.337 güvenlik açığının proje geliştiricileri tarafından giderildiğini açıkladı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Anthropic"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
   }
  ]
 }
