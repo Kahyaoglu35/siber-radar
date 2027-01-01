@@ -2,19 +2,135 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-01T10:25:00Z",
-  "sonDurum": "22 arama, 3 yeni, 1 birleştirildi"
+  "sonTarama": "2027-01-01T12:24:00Z",
+  "sonDurum": "20 arama, 4 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-01T10:23:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu hizmetlerini, finans sektörünü ve teknoloji şirketlerini hedef almakta; bazı ülkelerde kamu hizmetlerinin tedbir amacıyla geçici olarak kapatılması, yazılım sağlayıcıları üzerinden müşteri sistemlerine erişilmesi ve market soğutma sistemleri gibi operasyonel altyapıların hedef alınması öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve enerji gibi kritik sektörlere yönelik saldırıların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, yazılım ve hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
+  "guncellendi": "2027-01-01T12:21:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar başta Avrupa ve Asya olmak üzere çok sayıda bankanın çevrim içi hizmetlerini kısıtlamasına yol açmış; yazılım ve hizmet sağlayıcıları üzerinden müşteri verilerine erişilmesi ile kullanıcı verilerinin üçüncü taraflarla istenmeden paylaşılması tedarik zinciri riskini öne çıkarmıştır. Yeni yılın ilk haftalarında finans ve enerji gibi kritik sektörlere yönelik saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına tanınan erişim yetkilerinin ve veri paylaşım uygulamalarının gözden geçirilmesi ile ödeme ve yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
-   "16-ilde-siber-operasyon-80-tutuklama"
+   "noel-haftasi-kuresel-finans-sektoru-siber-saldiri-dalgasi"
   ]
  },
  "haberler": [
+  {
+   "id": "anthropic-sohbet-basliklari-sift-ile-paylasildi",
+   "baslik": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "kaynak": "The Hacker News",
+   "tarih": "2027-01-01",
+   "ozet": "Anthropic, Claude kullanıcılarına ait sohbet ve proje başlıklarının iki yılı aşkın süre boyunca istemeden dolandırıcılık önleme firması Sift ile paylaşıldığını kabul etti; tam konuşmaların paylaşılmadığı ve verilerin silineceği açıklandı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "Anthropic",
+    "Claude",
+    "Sift"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Hacker News",
+     "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/claude-shared-private-chat-titles"
+    }
+   ],
+   "bulundu": "2027-01-01T12:18:00Z"
+  },
+  {
+   "id": "hanzala-israil-ordusu-gizli-askeri-merkez-goruntuleri",
+   "baslik": "İran medyası: Hanzala hacker grubu, İsrail ordusuna ait gizli askeri merkezlerin görüntülerini yayımladı",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-medyasi-hanzala-hacker-grubu-israil-ordusuna-ait-gizli-askeri-merkezlerin-goruntulerini-yayimladi-/4177907",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2027-01-01",
+   "ozet": "İran medyası, İran bağlantılı Hanzala hacker grubunun İsrail ordusuna ait gizli askerî merkezlerin görüntülerini yayımladığını duyurdu; iddialar bağımsız olarak doğrulanmadı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Hanzala",
+    "İsrail ordusu",
+    "İran"
+   ],
+   "ulkeler": [
+    "IL",
+    "IR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/iran-medyasi-hanzala-hacker-grubu-israil-ordusuna-ait-gizli-askeri-merkezlerin-goruntulerini-yayimladi-/4177907"
+    }
+   ],
+   "bulundu": "2027-01-01T12:18:00Z"
+  },
+  {
+   "id": "seul-ulusal-universitesi-siber-saldiri-kisisel-veri",
+   "baslik": "Güney Kore'de Seul Ulusal Üniversitesine yönelik siber saldırıda kişisel veriler sızdırıldı",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi/4177915",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2027-01-01",
+   "ozet": "Güney Kore'nin önde gelen üniversitelerinden Seul Ulusal Üniversitesine yönelik siber saldırıda kişisel verilerin sızdırıldığı bildirildi; ülkede kamu kurumlarına ve üniversitelere yönelik saldırılar sürüyor.",
+   "onem": 2,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Seul Ulusal Üniversitesi",
+    "Güney Kore"
+   ],
+   "ulkeler": [
+    "KR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi/4177915"
+    }
+   ],
+   "bulundu": "2027-01-01T12:18:00Z"
+  },
+  {
+   "id": "zapier-calisan-hesabi-ic-analiz-araci-musteri-verileri",
+   "baslik": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+   "link": "https://cybersecuritynews.com/zapier-data-breach",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-31",
+   "ozet": "Zapier, yetkisiz bir kişinin bir çalışan hesabını kullanarak iç analiz aracına eriştiğini ve Mart-Temmuz 2026 arasında müşteri adları, e-posta adresleri, parola özetleri ile iş akışı ayarlarının sorgulandığını doğruladı.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Zapier",
+    "Looker"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/zapier-data-breach"
+    }
+   ],
+   "bulundu": "2027-01-01T12:18:00Z"
+  },
   {
    "id": "enerji-sektoru-dijitallesme-siber-guvenlik-ihtiyaci-artiyor",
    "baslik": "Enerji sektöründe dijitalleşmenin yaygınlaşmasıyla siber güvenlik ihtiyacı artıyor",
@@ -2563,8 +2679,8 @@
    "link": "https://www.sozcu.com.tr/dunya-genelinde-siber-saldiri-alarmi-para-transferi-durdu-internet-bankaciligi-kapatildi-p394063",
    "kaynak": "Sözcü",
    "tarih": "2026-12-27",
-   "ozet": "Noel haftasında Çin, Hindistan, Japonya, Güney Kore, İtalya ve Belçika başta olmak üzere birçok ülkede bankalar ve ödeme kuruluşları siber saldırılar nedeniyle hizmetlerini kısıtladı; koordineli bir saldırıya dair kanıt bulunmuyor.",
-   "onem": 3,
+   "ozet": "Noel haftasından yeni yıla uzanan dönemde Asya ve Avrupa'da, özellikle İtalya ve Hollanda'da onlarca banka siber saldırılar nedeniyle çevrim içi hizmetlerini kısıtladı; olayların bağlantılı olup olmadığı henüz netleşmedi.",
+   "onem": 4,
    "tur": "saldiri",
    "gruplar": [
     "siber",
@@ -2582,8 +2698,11 @@
     "JP",
     "KR",
     "IT",
+    "NL",
     "BE",
-    "NL"
+    "DE",
+    "FR",
+    "MT"
    ],
    "kaynaklar": [
     {
@@ -4390,126 +4509,6 @@
     }
    ],
    "bulundu": "2026-12-24T10:07:00Z"
-  },
-  {
-   "id": "hugging-face-40-depo-yz-altyapisi-saldiri-denemesi",
-   "baslik": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-24",
-   "ozet": "JFrog, yapay zekâ modeli işleme altyapısına yönelik saldırıları denemek için kullanılan, zararlı yükler ve sahte model dosyaları içeren 40'tan fazla Hugging Face deposu tespit etti.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "JFrog",
-    "Hugging Face",
-    "fal.ai"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-    }
-   ],
-   "bulundu": "2026-12-24T10:07:00Z"
-  },
-  {
-   "id": "itch-io-2015-oncesi-hesaplar-veri-ihlali",
-   "baslik": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-23",
-   "ozet": "Bağımsız oyun platformu itch.io, eski bir sunucudan 2015 öncesine ait hesap bilgileri, parola özetleri ve kaynak kodunun çalındığını açıkladı; yaklaşık 43 bin hesabın eski parolaları devre dışı bırakıldı.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "itch.io"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-    }
-   ],
-   "bulundu": "2026-12-24T10:07:00Z"
-  },
-  {
-   "id": "microsoft-yz-ajanlari-19-milyon-finans-kaydi",
-   "baslik": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
-   "link": "https://gbhackers.com/agentic-ai-attack",
-   "kaynak": "GBHackers",
-   "tarih": "2026-12-24",
-   "ozet": "Microsoft, internete açık saldırgan sunucularında otonom yapay zekâ ajanlarının finans kuruluşlarından yaklaşık 19,25 milyon müşteri kaydını dakikalar içinde dışarı aktardığını tespit etti.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "ARTEX",
-    "CyberStrikeAI"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "GBHackers",
-     "link": "https://gbhackers.com/agentic-ai-attack"
-    }
-   ],
-   "bulundu": "2026-12-24T10:07:00Z"
-  },
-  {
-   "id": "cisa-kev-dort-yeni-acik-23-aralik",
-   "baslik": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "kaynak": "CISA",
-   "tarih": "2026-12-23",
-   "ozet": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Quantum CatDV ve Movable Type yazılımlarındaki aktif olarak istismar edilen dört açığı kataloğuna ekleyerek kurumlara hızla yama uygulamalarını önerdi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "CISA",
-    "Quantum CatDV",
-    "Movable Type"
-   ],
-   "ulkeler": [
-    "US"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "CISA",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    },
-    {
-     "ad": "Security Affairs",
-     "link": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
-    }
-   ],
-   "bulundu": "2026-12-24T09:17:00Z"
   }
  ]
 }
