@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-01T12:24:00Z",
-  "sonDurum": "20 arama, 4 yeni, 1 birleştirildi"
+  "sonTarama": "2027-01-01T14:25:00Z",
+  "sonDurum": "20 arama, 2 yeni, 0 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-01T12:21:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar başta Avrupa ve Asya olmak üzere çok sayıda bankanın çevrim içi hizmetlerini kısıtlamasına yol açmış; yazılım ve hizmet sağlayıcıları üzerinden müşteri verilerine erişilmesi ile kullanıcı verilerinin üçüncü taraflarla istenmeden paylaşılması tedarik zinciri riskini öne çıkarmıştır. Yeni yılın ilk haftalarında finans ve enerji gibi kritik sektörlere yönelik saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına tanınan erişim yetkilerinin ve veri paylaşım uygulamalarının gözden geçirilmesi ile ödeme ve yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
+  "guncellendi": "2027-01-01T14:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar çok sayıda bankanın ve kamu hizmetinin kesintiye uğramasına, bazı yönetimlerin olağanüstü tedbirlere başvurmasına yol açmış; yazılım ve hizmet sağlayıcıları üzerinden müşteri verilerine erişilmesi ise tedarik zinciri riskini öne çıkarmıştır. Yeni yılın ilk haftalarında finans, enerji ve kamu hizmetleri gibi kritik sektörlere yönelik saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
@@ -15,6 +15,62 @@
   ]
  },
  "haberler": [
+  {
+   "id": "virginia-siber-olaganustu-hal-gida-yardimi-kart-verileri",
+   "baslik": "Virginia declares a cyber emergency after hackers reach food aid card data",
+   "link": "https://thenextweb.com/news/virginia-cyber-emergency-food-benefit-cards-national-guard",
+   "kaynak": "The Next Web",
+   "tarih": "2027-01-01",
+   "ozet": "ABD'nin Virginia eyaletinde gıda yardımı kartı verilerine ve bazı kişisel bilgilere erişilmesinin ardından vali, 45 gün sürecek siber olağanüstü hâl ilan ederek Ulusal Muhafız siber birimlerini görevlendirdi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Virginia",
+    "Abigail Spanberger",
+    "Brandt Information Services"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "The Next Web",
+     "link": "https://thenextweb.com/news/virginia-cyber-emergency-food-benefit-cards-national-guard"
+    }
+   ],
+   "bulundu": "2027-01-01T14:20:00Z"
+  },
+  {
+   "id": "brunello-cucinelli-kurumsal-veri-hirsizligi-fidye-talebi",
+   "baslik": "Brunello Cucinelli Data Breach: Dec. 30 Ransom Demand",
+   "link": "https://tech-insider.org/brunello-cucinelli-data-breach-dec-30-ransom-demand-emperador/",
+   "kaynak": "Tech Insider",
+   "tarih": "2027-01-01",
+   "ozet": "İtalyan lüks moda markası Brunello Cucinelli, siber saldırıda kurumsal verilerin çalındığını ve verilerin ifşa edilmemesi karşılığında ödeme talebi aldığını doğruladı; saldırı Emperador fidye grubuyla ilişkilendiriliyor.",
+   "onem": 2,
+   "tur": "fidye",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Brunello Cucinelli",
+    "Emperador",
+    "Loro Piana"
+   ],
+   "ulkeler": [
+    "IT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Tech Insider",
+     "link": "https://tech-insider.org/brunello-cucinelli-data-breach-dec-30-ransom-demand-emperador/"
+    }
+   ],
+   "bulundu": "2027-01-01T14:20:00Z"
+  },
   {
    "id": "anthropic-sohbet-basliklari-sift-ile-paylasildi",
    "baslik": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -4445,70 +4501,6 @@
     }
    ],
    "bulundu": "2026-12-24T12:21:00Z"
-  },
-  {
-   "id": "paribu-sicak-cuzdan-siber-saldiri-13-6-milyon-dolar",
-   "baslik": "Paribu’ya siber saldırı: 13,6 milyon dolarlık kaybı şirket karşılayacak",
-   "link": "https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak",
-   "kaynak": "egirişim",
-   "tarih": "2026-12-23",
-   "ozet": "Türkiye merkezli kripto platformu Paribu'nun sıcak cüzdanlarından 22 Aralık gecesi yaklaşık 13,6 milyon dolarlık varlık çekildi; şirket, kaybı karşılayacağını ve kullanıcıların etkilenmeyeceğini açıkladı.",
-   "onem": 5,
-   "tur": "saldiri",
-   "gruplar": [
-    "turkiye",
-    "siber"
-   ],
-   "varliklar": [
-    "Paribu"
-   ],
-   "ulkeler": [
-    "TR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "egirişim",
-     "link": "https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak"
-    },
-    {
-     "ad": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
-    },
-    {
-     "ad": "CoinStats",
-     "link": "https://coinstats.app/news/38a817d5aa2268c82e17c253ce9b82cb1b68faf581cac8bd46688e74a26f719e_Was-Paribu-Hacked-Alleged-Transfer-of-128-Million-in-115-Minutes/"
-    },
-    {
-     "ad": "Siber Bülten",
-     "link": "https://siberbulten.com/sektorel/trky/ceo-kucuk-capli-guvenlik-hadisesi-dedi-13-milyon-dolar-calindi/"
-    }
-   ],
-   "bulundu": "2026-12-24T12:21:00Z"
-  },
-  {
-   "id": "cloudflare-mudahale-cagrilari-yuzde-3000-artis",
-   "baslik": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "kaynak": "TechCrunch",
-   "tarih": "2026-12-23",
-   "ozet": "Cloudflare, otonom yapay zekâ araçlarının yaygınlaşmasıyla aralık başından bu yana siber saldırı müdahale ekibine gelen çağrıların yaklaşık yüzde 3.000 arttığını, devlet destekli aktörlerin de bu araçları kullandığını açıkladı.",
-   "onem": 3,
-   "tur": "yz",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "Cloudflare"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "TechCrunch",
-     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    }
-   ],
-   "bulundu": "2026-12-24T10:07:00Z"
   }
  ]
 }
