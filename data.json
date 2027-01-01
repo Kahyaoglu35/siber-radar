@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-01T07:47:25Z",
-  "sonDurum": "25 arama, 3 yeni, 6 birleştirildi"
+  "sonTarama": "2027-01-01T08:18:00Z",
+  "sonDurum": "21 arama, 2 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-01T07:49:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi, kurum ağlarına erişimlerin suç forumlarında satışa çıkarılması ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu hizmetlerini, finans sektörünü ve büyük teknoloji şirketlerini hedef almakta; bazı ülkelerde devlet hizmetlerinin tedbir amacıyla geçici olarak kapatılması ve yazılım sağlayıcıları üzerinden müşteri sistemlerine erişilmesi öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve sahte ses ya da görüntü içeren dolandırıcılık girişimlerinin artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, yazılım ve hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
+  "guncellendi": "2027-01-01T08:17:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi, kurum ağlarına erişimlerin suç forumlarında satışa çıkarılması ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu hizmetlerini, finans sektörünü ve büyük teknoloji şirketlerini hedef almakta; bazı ülkelerde kimlik, vergi ve bankacılık gibi hizmetlerin tedbir amacıyla geçici olarak kapatılması ve yazılım sağlayıcıları üzerinden müşteri sistemlerine erişilmesi öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve sahte ses ya da görüntü içeren dolandırıcılık girişimlerinin artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, yazılım ve hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
@@ -15,6 +15,58 @@
   ]
  },
  "haberler": [
+  {
+   "id": "fransa-france-titres-kimlik-pasaport-sitesi-veri-hirsizligi",
+   "baslik": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429",
+   "kaynak": "Anadolu Ajansı",
+   "tarih": "2026-12-31",
+   "ozet": "Fransa İçişleri Bakanlığına bağlı kimlik, pasaport ve ehliyet işlemleri sitesi France Titres, kişisel verilerin ele geçirildiğinin belirlenmesi üzerine üç günlüğüne kapatıldı; saldırgan 70 bin kimlik verisi çaldığını iddia ediyor.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "France Titres",
+    "Fransa İçişleri Bakanlığı",
+    "OxRuby"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429"
+    }
+   ],
+   "bulundu": "2027-01-01T08:15:00Z"
+  },
+  {
+   "id": "peckshield-aralik-2026-kripto-saldirilarinin-en-yogun-ayi",
+   "baslik": "Crypto Hackers Ended 2026 With Their Busiest Month of the Year",
+   "link": "https://beincrypto.com/crypto-hacks-december-2026-peckshield",
+   "kaynak": "BeInCrypto",
+   "tarih": "2027-01-01",
+   "ozet": "PeckShield verilerine göre kripto para sektöründe aralık, 2026 yılının en yoğun saldırı ayı oldu; yıl sonunda bilgisayar korsanlarının faaliyetleri belirgin biçimde arttı.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "PeckShield"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "BeInCrypto",
+     "link": "https://beincrypto.com/crypto-hacks-december-2026-peckshield"
+    }
+   ],
+   "bulundu": "2027-01-01T08:15:00Z"
+  },
   {
    "id": "disnyloggerr-20-kurumsal-ag-erisimi-satista",
    "baslik": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale",
@@ -2620,6 +2672,40 @@
    "bulundu": "2026-12-28T06:13:00Z"
   },
   {
+   "id": "wyoming-eyalet-sunuculari-siber-saldiri",
+   "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
+   "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
+   "kaynak": "GSM Global News",
+   "tarih": "2026-12-28",
+   "ozet": "Wyoming eyaletinde sunuculara yönelik saldırıların ardından siber acil durum ilan edildi ve Ulusal Muhafız göreve hazır tutuldu; kişisel verilerin çalındığı açıklandı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Wyoming"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "GSM Global News",
+     "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+     "ad": "Cowboy State Daily",
+     "link": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+    }
+   ],
+   "bulundu": "2026-12-21T08:51:00Z"
+  },
+  {
    "id": "apple-tls-acigi-iphone-mac-trafik-dinleme",
    "baslik": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
    "link": "https://cybersecuritynews.com/apple-tls-vulnerability/",
@@ -4430,80 +4516,6 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "dnssec-dogrulama-acigi-bind-knot-powerdns",
-   "baslik": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-23",
-   "ozet": "BIND, Knot Resolver ve PowerDNS Recursor'daki bir DNSSEC doğrulama hatası, var olmayan alan adları için sahte yanıtların doğrulanmış olarak işaretlenmesine yol açabiliyordu.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "BIND",
-    "Knot Resolver",
-    "PowerDNS"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "grafana-sql-ifadeleri-kritik-kod-calistirma-acigi",
-   "baslik": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-23",
-   "ozet": "Grafana, izleyici yetkisine sahip kullanıcıların tetikleyebildiği ve kod çalıştırmaya ya da hizmet kesintisine yol açabilen kritik bir SQL ifadeleri açığını yamaladı.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Grafana"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "linux-cekirdegi-548-cve-tek-gunde",
-   "baslik": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-23",
-   "ozet": "Linux çekirdeği projesi tek günde 548 güvenlik açığı kaydı yayımladı; bunlar arasında yerel kullanıcıların çekirdek belleğini okumasına imkân veren 14 yıllık bir açık da bulunuyor.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Linux"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     }
    ],
    "bulundu": "2026-12-24T08:08:01Z"
