@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-01T06:27:00Z",
-  "sonDurum": "19 arama, 14 yeni, 2 birleştirildi"
+  "sonTarama": "2027-01-01T07:47:25Z",
+  "sonDurum": "25 arama, 3 yeni, 6 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-01T06:25:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarının dijital altyapısını haritalamaya yönelik bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu kurumlarını, finans sektörünü ve büyük teknoloji şirketlerini hedef almakta; yaygın kullanılan iş yazılımlarındaki açıkların kısa sürede istismar edilmesi ve dış hizmet sağlayıcılar üzerinden çok sayıda kuruluşu etkileyen ihlaller öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve sahte ses ya da görüntü içeren dolandırıcılık girişimlerinin artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, dış hizmet sağlayıcıların erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
+  "guncellendi": "2027-01-01T07:49:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi, kurum ağlarına erişimlerin suç forumlarında satışa çıkarılması ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar kamu hizmetlerini, finans sektörünü ve büyük teknoloji şirketlerini hedef almakta; bazı ülkelerde devlet hizmetlerinin tedbir amacıyla geçici olarak kapatılması ve yazılım sağlayıcıları üzerinden müşteri sistemlerine erişilmesi öne çıkmaktadır. Yeni yılın ilk haftalarında sızdırılmış verilerle desteklenen sahte mesajların ve sahte ses ya da görüntü içeren dolandırıcılık girişimlerinin artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, yazılım ve hizmet sağlayıcılarına tanınan erişim yetkilerinin gözden geçirilerek kimlik bilgilerinin yenilenmesi ve ödeme ile yetki taleplerinin ikinci bir kanaldan doğrulanmasının zorunlu hâle getirilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
@@ -15,6 +15,98 @@
   ]
  },
  "haberler": [
+  {
+   "id": "disnyloggerr-20-kurumsal-ag-erisimi-satista",
+   "baslik": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale",
+   "link": "https://cybersecuritynews.com/corporate-networks/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-31",
+   "ozet": "DisnyLoggerr takma adlı bir saldırgan, aralarında Türkiye'deki kurumların da bulunduğu iddia edilen 20 kuruluşun ağ erişimini ve 996 oturumlu bir komuta panelini satışa çıkardı; iddialar doğrulanmadı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "DisnyLoggerr",
+    "ThreatMon",
+    "BreachForums"
+   ],
+   "ulkeler": [
+    "US",
+    "DE",
+    "FR",
+    "TR",
+    "BR",
+    "SV"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/corporate-networks/"
+    }
+   ],
+   "bulundu": "2027-01-01T07:46:06Z"
+  },
+  {
+   "id": "flashpoint-devlet-baglantili-hacktivistler-su-enerji",
+   "baslik": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027",
+   "link": "https://cybersecuritynews.com/state-linked-hacktivists/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-31",
+   "ozet": "Flashpoint'in yıl sonu raporuna göre Rusya ve İran bağlantılı hacktivist gruplar, 2026'da ABD ve Avrupa'daki su ve enerji sistemlerini hedef aldı; iddiaların bir kısmı doğrulanamadı.",
+   "onem": 2,
+   "tur": "rapor",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Flashpoint",
+    "NoName057(16)",
+    "CyberAv3ngers"
+   ],
+   "ulkeler": [
+    "US",
+    "RU",
+    "IR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/state-linked-hacktivists/"
+    }
+   ],
+   "bulundu": "2027-01-01T07:46:06Z"
+  },
+  {
+   "id": "foxit-yonetim-konsolu-ihlali-entra-id-uygulamalari",
+   "baslik": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+   "link": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2027-01-01",
+   "ozet": "Saldırganlar, Foxit'in yönetim konsolundan ele geçirdikleri dizin eşitleme ve tek oturum açma gizli anahtarlarıyla müşterilerin Microsoft Entra ID uygulamalarına giriş yaptı; 75 başarılı oturum açma tespit edildi.",
+   "onem": 3,
+   "tur": "sizinti",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Foxit",
+    "Microsoft",
+    "Huntress"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/"
+    }
+   ],
+   "bulundu": "2027-01-01T07:46:06Z"
+  },
   {
    "id": "abd-myanmar-dolandiricilik-merkezi-laos-mobile-yaptirim",
    "baslik": "DOJ charges Chinese national over Burma scam compound; OFAC sanctions Laos Mobile",
@@ -570,7 +662,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/fransadaki-siber-saldirilara-karsi-tedbir-amaciyla-vergi-kurumunun-sitesi-bakima-alindi/4176969",
    "kaynak": "Anadolu Ajansı",
    "tarih": "2026-12-31",
-   "ozet": "Fransa Kamu Maliyesi Genel Müdürlüğü, artan siber saldırılara karşı tedbir olarak internet sitesini 4 Ocak'a kadar bakıma aldı; İçişleri Bakanlığının ehliyet sitesi de saldırı şüphesiyle kapatıldı.",
+   "ozet": "Fransa'da vergi portalı tedbiren 4 Ocak'a kadar kapatıldı; İçişleri Bakanlığı, pasaport, kimlik ve ehliyet başvurularını yürüten sisteme sızıldığını doğruladı. Bir kişi 120 milyon kayıt ele geçirdiğini iddia ediyor.",
    "onem": 3,
    "tur": "saldiri",
    "gruplar": [
@@ -588,6 +680,10 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/fransadaki-siber-saldirilara-karsi-tedbir-amaciyla-vergi-kurumunun-sitesi-bakima-alindi/4176969"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/"
     }
    ],
    "bulundu": "2026-12-31T12:23:00Z"
@@ -650,6 +746,10 @@
     {
      "ad": "GBHackers",
      "link": "https://gbhackers.com/cyberattack-on-italian-financial-firms"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/xchanging-cyberattack/"
     }
    ],
    "bulundu": "2026-12-31T12:23:00Z"
@@ -787,6 +887,10 @@
     {
      "ad": "SecurityWeek",
      "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
     }
    ],
    "bulundu": "2026-12-31T06:18:00Z"
@@ -1381,6 +1485,10 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/"
     }
    ],
    "bulundu": "2026-12-30T10:17:00Z"
@@ -2776,8 +2884,8 @@
    "link": "https://www.tetongravity.com/vail-resorts-cyberattack-epic-pass/",
    "kaynak": "Teton Gravity Research",
    "tarih": "2026-12-26",
-   "ozet": "ABD'li kayak tesisi işletmecisi Vail Resorts, sistemlerinin bir bölümüne yetkisiz erişim sağlandığını doğruladı; Inception adlı şantaj grubu 270 GB çalışan ve müşteri verisi ele geçirdiğini iddia ediyor.",
-   "onem": 2,
+   "ozet": "ABD'li kayak tesisi işletmecisi Vail Resorts, sistemlerine yetkisiz erişim sağlandığını doğruladı; Inception grubunun ele geçirdiği verilerde yaklaşık 8,9 milyon e-posta adresinin bulunduğu bildirildi.",
+   "onem": 3,
    "tur": "sizinti",
    "gruplar": [
     "siber"
@@ -2793,6 +2901,10 @@
     {
      "ad": "Teton Gravity Research",
      "link": "https://www.tetongravity.com/vail-resorts-cyberattack-epic-pass/"
+    },
+    {
+     "ad": "The420",
+     "link": "https://the420.in/vail-resorts-data-breach-inception-cyberattack"
     }
    ],
    "bulundu": "2026-12-27T11:22:00Z"
@@ -4392,80 +4504,6 @@
     {
      "ad": "The Hacker News",
      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "microsoft-smb-imzalama-yamasiz-acik-windows",
-   "baslik": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-24",
-   "ozet": "Microsoft, Windows 11 ve Windows Server'daki SMB imzalama korumasını etkisiz kılan ve henüz yaması bulunmayan bir açık için uyarı yayımladı; geçici önlemler önerildi.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Microsoft",
-    "Windows Server"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "mongodb-ops-manager-kritik-acik-yonetici-parolasi",
-   "baslik": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-23",
-   "ozet": "MongoDB Ops Manager'daki kritik bir açık, açık kayıt özelliği etkin kurulumlarda kimlik doğrulaması olmayan saldırganların yönetici parolalarını sıfırlamasına imkân tanıyordu.",
-   "onem": 2,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "MongoDB"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
-    }
-   ],
-   "bulundu": "2026-12-24T08:08:01Z"
-  },
-  {
-   "id": "wa-sync-zararlisi-whatsapp-web-oturum-hirsizligi",
-   "baslik": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-23",
-   "ozet": "Asya-Pasifik'teki küçük işletmeleri sahte faturalarla hedef alan WA Sync zararlısı, WhatsApp Web oturumlarını, tarayıcı çerezlerini ve kayıtlı parolaları çalıyor.",
-   "onem": 2,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "WA Sync",
-    "WhatsApp"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
     }
    ],
    "bulundu": "2026-12-24T08:08:01Z"
