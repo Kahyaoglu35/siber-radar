@@ -2,44 +2,140 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-02T10:20:00Z",
-  "sonDurum": "21 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2027-01-02T12:24:00Z",
+  "sonDurum": "22 arama, 4 yeni, 1 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-02T10:19:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren bilişim dolandırıcılığı operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar bankalarda, kamu hizmetlerinde ve büyük sanayi şirketlerinde kesintilere yol açmış; bir Avrupa ülkesinin e-devlet altyapısından milyonlarca hesaba ait verilerin ele geçirilmesi, yaygın kullanılan iş yazılımı ve bulut hizmeti sağlayıcılarındaki ihlaller ile mobil cihazları hedef alan yeni saldırı araçları, hem kamu hizmetlerinin hem de tedarik zincirinin doğrudan hedefte olduğunu ortaya koymuştur. Kış aylarında enerji, finans ve kamu hizmetlerine yönelik yıkıcı saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin ve mobil cihazların güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına ve uzaktan erişime tanınan yetkilerin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
+  "guncellendi": "2027-01-02T12:22:00Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, büyük bir sigorta şirketi ile bir holding dâhil yerli kuruluşların fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren bilişim dolandırıcılığı operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar bankalarda, enerji şirketlerinde ve kamu hizmetlerinde kesintilere ve müşteri verisi kayıplarına yol açmış; e-devlet altyapılarının, iş yazılımı ve bulut hizmeti sağlayıcılarının ve mobil cihazların hedef alınması, hem kamu hizmetlerinin hem de tedarik zincirinin doğrudan risk altında olduğunu ortaya koymuştur. Kış aylarında enerji, finans ve kamu hizmetlerine yönelik yıkıcı saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin ve mobil cihazların güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına ve uzaktan erişime tanınan yetkilerin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
-   "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
+   "axa-sigorta-wasp-fidye-sizinti-sitesi",
    "litvanya-e-devlet-kapisi-ihlali-2-9-milyon-hesap"
   ]
  },
  "haberler": [
   {
-   "id": "ubiquiti-unifi-os-kritik-giris-atlatma-acigi",
-   "baslik": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
-   "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-30",
-   "ozet": "Ubiquiti, UniFi OS'te ağ üzerinden hesap gerektirmeden kimlik doğrulamanın atlatılmasına imkân tanıyan kritik bir açığı da içeren on güvenlik açığını giderdi; cihazların güncellenmesi önerilmektedir.",
-   "onem": 2,
-   "tur": "acik",
+   "id": "a2a-italya-yz-destekli-saldiri-musteri-verisi",
+   "baslik": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+   "link": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+   "kaynak": "Security Affairs",
+   "tarih": "2027-01-02",
+   "ozet": "İtalyan enerji ve hizmet şirketi A2A, saldırganların 23-24 Aralık gecesi yapay zekâ sistemleri kullanarak bir veritabanına eriştiğini ve müşterilerin kimlik, iletişim ve bazı banka bilgilerini kopyaladığını doğruladı.",
+   "onem": 3,
+   "tur": "sizinti",
    "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "A2A"
+   ],
+   "ulkeler": [
+    "IT"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Security Affairs",
+     "link": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html"
+    }
+   ],
+   "bulundu": "2027-01-02T12:20:00Z"
+  },
+  {
+   "id": "axa-sigorta-wasp-fidye-sizinti-sitesi",
+   "baslik": "Wasp Ransomware Targets AXA Sigorta in Turkey",
+   "link": "https://www.dexpose.io/wasp-ransomware-targets-axa-sigorta-in-turkey/",
+   "kaynak": "DeXpose",
+   "tarih": "2027-01-01",
+   "ozet": "Wasp fidye yazılımı grubu, AXA Sigorta'yı sızıntı sitesinde kurban olarak listeledi ve talepleri 15 Ocak'a kadar karşılanmazsa verileri yayımlamakla tehdit etti; şirket iddiayı henüz doğrulamadı.",
+   "onem": 4,
+   "tur": "fidye",
+   "gruplar": [
+    "turkiye",
     "siber"
    ],
    "varliklar": [
-    "Ubiquiti",
-    "UniFi OS",
-    "CVE-2026-162357"
+    "AXA Sigorta",
+    "Wasp"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "DeXpose",
+     "link": "https://www.dexpose.io/wasp-ransomware-targets-axa-sigorta-in-turkey/"
+    },
+    {
+     "ad": "ransomware.live",
+     "link": "https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA"
+    },
+    {
+     "ad": "RedPacket Security",
+     "link": "https://www.redpacketsecurity.com/wasp-ransomware-victim-axa-sigorta/"
+    }
+   ],
+   "bulundu": "2027-01-02T12:20:00Z"
+  },
+  {
+   "id": "fiba-holding-qilin-fidye-sizinti-sitesi",
+   "baslik": "Fiba Holding A.Ş. – Qilin ransomware threat intelligence",
+   "link": "https://socradar.io/data-breach/fiba-holding-a-qilin-ransomware-threat-intelligence/",
+   "kaynak": "SOCRadar",
+   "tarih": "2026-12-27",
+   "ozet": "Qilin fidye yazılımı grubu, Fiba Holding'i sızıntı sitesinde kurban olarak listeledi; çalınan verilerin kapsamı ve iddianın doğruluğu şirket tarafından henüz açıklanmadı.",
+   "onem": 4,
+   "tur": "fidye",
+   "gruplar": [
+    "turkiye",
+    "siber"
+   ],
+   "varliklar": [
+    "Fiba Holding",
+    "Qilin"
+   ],
+   "ulkeler": [
+    "TR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "SOCRadar",
+     "link": "https://socradar.io/data-breach/fiba-holding-a-qilin-ransomware-threat-intelligence/"
+    },
+    {
+     "ad": "ransomware.live",
+     "link": "https://ransomware.live/map/TR"
+    }
+   ],
+   "bulundu": "2027-01-02T12:20:00Z"
+  },
+  {
+   "id": "siber-kis-uyarisi-yz-saldirilari-kasimda-457",
+   "baslik": "\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide",
+   "link": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+   "kaynak": "CBS News",
+   "tarih": "2027-01-01",
+   "ozet": "Uzmanlar, yapay zekâ destekli saldırıların temmuzdaki beş vakadan kasımda 457'ye yükseldiğini belirterek \"siber kış\" uyarısı yaptı; saldırıların 2027'de yoğunlaşması ve personel açığının sürmesi bekleniyor.",
+   "onem": 3,
+   "tur": "rapor",
+   "gruplar": [
+    "siber",
+    "yapay_zeka"
+   ],
+   "varliklar": [
+    "CrowdStrike",
+    "Palo Alto Networks",
+    "ISC2"
    ],
    "ulkeler": [],
    "kaynaklar": [
     {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+     "ad": "CBS News",
+     "link": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/"
     }
    ],
-   "bulundu": "2027-01-02T10:17:00Z"
+   "bulundu": "2027-01-02T12:20:00Z"
   },
   {
    "id": "gemini-4-neon-2-linux-cekirdegi-kilitlenme-hatasi",
@@ -64,6 +160,32 @@
     {
      "ad": "Cyber Security News",
      "link": "https://cybersecuritynews.com/gemini-4-neon-2/"
+    }
+   ],
+   "bulundu": "2027-01-02T10:17:00Z"
+  },
+  {
+   "id": "ubiquiti-unifi-os-kritik-giris-atlatma-acigi",
+   "baslik": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+   "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2026-12-30",
+   "ozet": "Ubiquiti, UniFi OS'te ağ üzerinden hesap gerektirmeden kimlik doğrulamanın atlatılmasına imkân tanıyan kritik bir açığı da içeren on güvenlik açığını giderdi; cihazların güncellenmesi önerilmektedir.",
+   "onem": 2,
+   "tur": "acik",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Ubiquiti",
+    "UniFi OS",
+    "CVE-2026-162357"
+   ],
+   "ulkeler": [],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
     }
    ],
    "bulundu": "2027-01-02T10:17:00Z"
@@ -4404,128 +4526,6 @@
     }
    ],
    "bulundu": "2026-12-25T12:18:00Z"
-  },
-  {
-   "id": "avustralya-saldiri-dalgasi-suc-orgutleri-woolworths",
-   "baslik": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "kaynak": "SecurityWeek",
-   "tarih": "2026-12-22",
-   "ozet": "Avustralya yetkilileri, Woolworths'ü de etkileyen siber saldırı dalgasının arkasında suç örgütlerinin bulunduğunu açıkladı; saldırıların şirkete yaklaşık 647 milyon ABD doları (1 milyar Avustralya doları) satış kaybı yaşattığı bildirildi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Woolworths",
-    "Avustralya"
-   ],
-   "ulkeler": [
-    "AU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
-    },
-    {
-     "ad": "ABC News",
-     "link": "https://abcnews.com/Technology/wireStory/australia-criminal-groups-state-actors-wave-cyberattacks-139114018"
-    },
-    {
-     "ad": "Herkes Duysun",
-     "link": "https://herkesduysun.com/dunya/woolworths-siber-saldiri-sonrasi-1-milyar-avustralya-dolari-kaybetti-311226005/"
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/dunya/siber-saldiri-avustralyali-perakende-sirketi-woolworthsa-647-milyon-dolara-mal-oldu/4176565"
-    }
-   ],
-   "bulundu": "2026-12-25T10:17:00Z"
-  },
-  {
-   "id": "debian-ubuntu-anacron-arka-kapi-google",
-   "baslik": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "kaynak": "The Hacker News",
-   "tarih": "2026-12-25",
-   "ozet": "Google'ın bir araştırmacısı, Debian ve Ubuntu dağıtımlarındaki anacron görev zamanlayıcısına yaklaşık bir yıl önce eklenmiş arka kapı tespit etti; kod, yerel kullanıcılara kök yetkisiyle işlem yapma imkânı tanıyor.",
-   "onem": 3,
-   "tur": "acik",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Google",
-    "Debian",
-    "Ubuntu",
-    "CVE-2026-159651"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-    }
-   ],
-   "bulundu": "2026-12-25T10:17:00Z"
-  },
-  {
-   "id": "avustralya-supre-giyim-markasi-kart-bilgileri-calindi",
-   "baslik": "Avustralya'da giyim markasına yönelik siber saldırıda binlerce müşterinin kart bilgileri ele geçirildi",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi/4170586",
-   "kaynak": "Anadolu Ajansı",
-   "tarih": "2026-12-25",
-   "ozet": "Avustralyalı giyim markası Supre'nin internet sitesindeki ödeme ekranı sahte bir ekranla değiştirildi; 32 binden fazla müşterinin kart ve kişisel bilgileri ele geçirildi.",
-   "onem": 2,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Supre"
-   ],
-   "ulkeler": [
-    "AU"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi/4170586"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-    }
-   ],
-   "bulundu": "2026-12-25T08:15:00Z"
-  },
-  {
-   "id": "fujifilm-bulut-kimlik-dogrulama-ihlali-15-bin-belirtec",
-   "baslik": "Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets",
-   "link": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2026-12-24",
-   "ozet": "Fujifilm Business Innovation, bulut hizmetlerinin kimlik doğrulama sistemlerine yetkisiz erişim tespit etti; yaklaşık 15.761 erişim belirteci ile 684 istemci sırrının açığa çıkmış olabileceği bildirildi.",
-   "onem": 3,
-   "tur": "sizinti",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Fujifilm Business Innovation"
-   ],
-   "ulkeler": [
-    "JP"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/fujifilm-cloud-breach/"
-    }
-   ],
-   "bulundu": "2026-12-25T08:15:00Z"
   }
  ]
 }
