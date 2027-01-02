@@ -2,12 +2,12 @@
  "ayar": {
   "aktif": true,
   "aralikSaat": 5,
-  "sonTarama": "2027-01-02T06:23:00Z",
-  "sonDurum": "24 arama, 2 yeni, 1 birleştirildi"
+  "sonTarama": "2027-01-02T08:20:00Z",
+  "sonDurum": "23 arama, 0 yeni, 2 birleştirildi"
  },
  "brifing": {
-  "guncellendi": "2027-01-02T06:21:00Z",
-  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar bankalarda, kamu hizmetlerinde ve büyük sanayi şirketlerinde kesintilere yol açmış; bir Avrupa ülkesinin e-devlet altyapısından milyonlarca hesaba ait verilerin ele geçirilmesi ve Avrupa enerji şirketlerinin ağlarına erişimin yasa dışı pazarlarda satışa sunulması, kritik altyapının doğrudan hedefte olduğunu ortaya koymuştur. Kış aylarında enerji, finans ve kamu hizmetlerine yönelik yıkıcı saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına ve uzaktan erişime tanınan yetkilerin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
+  "guncellendi": "2027-01-02T08:18:30Z",
+  "metin": "Değerlendirme dönemi itibarıyla genel siber tehdit seviyesi yüksektir. Türkiye'de kritik kamu ve savunma kurumlarını hedef alan bir casusluk ağının deşifre edilmesi, yaygın kullanılan bir sosyal içerik platformundaki veri ihlali, yerli şirketlerin fidye yazılımı gruplarınca hedef gösterilmesi ve çok sayıda ilde süren dolandırıcılık operasyonları, kurumların casusluk, veri kaybı ve mali dolandırıcılık risklerine karşı tetikte olması gerektiğini göstermektedir. Küresel ölçekte yapay zekâ desteğiyle hızlanan saldırılar bankalarda, kamu hizmetlerinde ve büyük sanayi şirketlerinde kesintilere yol açmış; Amerika Birleşik Devletleri'nde beş eyaletin sosyal yardım sistemlerine yönelik saldırılar nedeniyle olağanüstü hâl ilan etmesi ve bir Avrupa ülkesinin e-devlet altyapısından milyonlarca hesaba ait verilerin ele geçirilmesi, kamu hizmetlerinin ve kritik altyapının doğrudan hedefte olduğunu ortaya koymuştur. Kış aylarında enerji, finans ve kamu hizmetlerine yönelik yıkıcı saldırıların ve sızdırılmış verilerle desteklenen sahte mesajların artması beklenmektedir. Bu çerçevede internete açık sistemlerin güvenlik güncellemelerinin gecikmeksizin uygulanması, hizmet sağlayıcılarına ve uzaktan erişime tanınan yetkilerin gözden geçirilmesi ve olası bir kesintiye karşı iş sürekliliği ile kriz iletişimi planlarının güncellenerek tatbik edilmesi önerilmektedir.",
   "one": [
    "mit-siber-pusu-rus-tacik-ogrenci-kritik-kurum-casusluk",
    "eksi-sozluk-veri-ihlali-ip-adresleri-ozel-mesajlar",
@@ -15,32 +15,6 @@
   ]
  },
  "haberler": [
-  {
-   "id": "michelin-siber-olay-bt-sistemleri-izole-edildi",
-   "baslik": "Michelin Confirms Cybersecurity Incident, Isolates IT Systems as Services Face Disruption Risk",
-   "link": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
-   "kaynak": "Cyber Security News",
-   "tarih": "2027-01-02",
-   "ozet": "Fransız lastik üreticisi Michelin, 27 Aralık'ta tespit ettiği siber olay nedeniyle bazı bilişim sistemlerini izole ettiğini ve hizmetlerde aksama yaşanabileceğini açıkladı; veri çalınıp çalınmadığı belirtilmedi.",
-   "onem": 3,
-   "tur": "saldiri",
-   "gruplar": [
-    "siber"
-   ],
-   "varliklar": [
-    "Michelin"
-   ],
-   "ulkeler": [
-    "FR"
-   ],
-   "kaynaklar": [
-    {
-     "ad": "Cyber Security News",
-     "link": "https://cybersecuritynews.com/michelin-cybersecurity-incident/"
-    }
-   ],
-   "bulundu": "2027-01-02T06:18:00Z"
-  },
   {
    "id": "golden-owl-avrupa-enerji-aglarina-erisim-satisi-iran-riski",
    "baslik": "Europe fears cold winter of Iranian cyber attacks on energy networks",
@@ -69,6 +43,32 @@
     {
      "ad": "The National",
      "link": "https://www.thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks/"
+    }
+   ],
+   "bulundu": "2027-01-02T06:18:00Z"
+  },
+  {
+   "id": "michelin-siber-olay-bt-sistemleri-izole-edildi",
+   "baslik": "Michelin Confirms Cybersecurity Incident, Isolates IT Systems as Services Face Disruption Risk",
+   "link": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+   "kaynak": "Cyber Security News",
+   "tarih": "2027-01-02",
+   "ozet": "Fransız lastik üreticisi Michelin, 27 Aralık'ta tespit ettiği siber olay nedeniyle bazı bilişim sistemlerini izole ettiğini ve hizmetlerde aksama yaşanabileceğini açıkladı; veri çalınıp çalınmadığı belirtilmedi.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Michelin"
+   ],
+   "ulkeler": [
+    "FR"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Cyber Security News",
+     "link": "https://cybersecuritynews.com/michelin-cybersecurity-incident/"
     }
    ],
    "bulundu": "2027-01-02T06:18:00Z"
@@ -226,6 +226,10 @@
     {
      "ad": "Takvim",
      "link": "https://takvim.com.tr/dunya/abdde-siber-saldiri-alarmi-bes-eyalette-ohal-ilan-edildi-6586093"
+    },
+    {
+     "ad": "NTV",
+     "link": "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190"
     }
    ],
    "bulundu": "2027-01-01T14:20:00Z"
@@ -3101,6 +3105,40 @@
    "bulundu": "2026-12-28T06:13:00Z"
   },
   {
+   "id": "wyoming-eyalet-sunuculari-siber-saldiri",
+   "baslik": "Cyberattack Hits Wyoming State Servers, Governor's Website and Secretary of State Services Temporarily Offline",
+   "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html",
+   "kaynak": "GSM Global News",
+   "tarih": "2026-12-28",
+   "ozet": "Wyoming eyaletinde sunuculara yönelik saldırıların ardından siber acil durum ilan edildi ve Ulusal Muhafız göreve hazır tutuldu; kişisel verilerin çalındığı açıklandı.",
+   "onem": 3,
+   "tur": "saldiri",
+   "gruplar": [
+    "siber"
+   ],
+   "varliklar": [
+    "Wyoming"
+   ],
+   "ulkeler": [
+    "US"
+   ],
+   "kaynaklar": [
+    {
+     "ad": "GSM Global News",
+     "link": "https://gsmglobalnews.com/article/d20261220-mail-wycyber1.html"
+    },
+    {
+     "ad": "SecurityWeek",
+     "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+     "ad": "Cowboy State Daily",
+     "link": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+    }
+   ],
+   "bulundu": "2026-12-21T08:51:00Z"
+  },
+  {
    "id": "apple-tls-acigi-iphone-mac-trafik-dinleme",
    "baslik": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
    "link": "https://cybersecuritynews.com/apple-tls-vulnerability/",
@@ -4486,43 +4524,6 @@
     {
      "ad": "Anadolu Ajansı",
      "link": "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006"
-    }
-   ],
-   "bulundu": "2026-12-25T06:15:00Z"
-  },
-  {
-   "id": "papercut-ng-mf-sifir-gun-yz-destekli-saldirilar",
-   "baslik": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "kaynak": "BleepingComputer",
-   "tarih": "2026-12-24",
-   "ozet": "PaperCut, NG ve MF baskı yönetimi sunucularının yapay zekâ desteğiyle geliştirilen saldırılarla hedef alındığını duyurdu; en fazla dört açığın zincirlenerek uzaktan kod çalıştırılmasına imkân veren saldırılara karşı acil yamalar yayımlandı.",
-   "onem": 4,
-   "tur": "acik",
-   "gruplar": [
-    "siber",
-    "yapay_zeka"
-   ],
-   "varliklar": [
-    "PaperCut"
-   ],
-   "ulkeler": [],
-   "kaynaklar": [
-    {
-     "ad": "BleepingComputer",
-     "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-     "ad": "The Hacker News",
-     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    },
-    {
-     "ad": "The Hacker News (acil yamalar)",
-     "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
-    },
-    {
-     "ad": "SecurityWeek",
-     "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
     }
    ],
    "bulundu": "2026-12-25T06:15:00Z"
